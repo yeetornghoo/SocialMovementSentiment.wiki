@@ -1,6 +1,6 @@
 ## Project Plan
 Please see [here](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Project-Plan) for the project plan timeframe
-### Setup Development Environment
+
 ## Configuration
 ### Setup Development Environment
 The technology stack for this project is mainly by using Python. Please refer to this [wiki](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Development-Runtime-Environment) to set up the development environment
