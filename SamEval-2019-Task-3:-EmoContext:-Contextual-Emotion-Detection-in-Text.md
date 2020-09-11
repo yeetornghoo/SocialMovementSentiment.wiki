@@ -1,7 +1,7 @@
 SamEval 2019 Task 3: EmoContext: Contextual Emotion Detection in Text \
 Task Page: https://www.humanizing-ai.com/emocontext.html \
 Dataset: https://aka.ms/emocontextdata  \
-Dataset Size: 30,158 Records
+Dataset Size: 30,158 Records \
 Repository Folder: [dataset/SamEval2019_Task3](https://github.com/yeetornghoo/SocialMovementSentiment/tree/master/dataset/SamEval2019_Task3)
 
 ### Data Cleaning and NLP Tasks
