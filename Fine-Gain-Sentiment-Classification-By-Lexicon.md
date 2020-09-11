@@ -1,0 +1,57 @@
+This article will explain how to use classify the sentiment of the text by using few different **Lexicon Library*
+
+**Python file: /dataset/{BENCHMARK DATASET}/1_label_sentiment.py**
+eg. /dataset/blm_minesota/1_label_sentiment.py
+
+## NRC Lexicon
+NRC Lexicon library provide corpus in 8 file (one mood per file) and each mood will have the word and the intensity score. 
+#### Steps
+    1. Get Unique words (Combined Standard and Lemmatized Form) 
+    2. For-Loop Each Sentence and then For-Loop the words
+    3. Find the Tweet' Word on each Mood Lexicon File and Extract the Score
+    4. Count the number of time the words appear and sum the score
+    5. The mood with higher score will be the final mood for that sentence
+    6. Added 3 new attribute 
+        - nrc_sentiment : Highest Score Mood Name
+        - nrc_sentiment_count: Highest Score Mood Count
+        - nrc_sentiment_score: Highest Score Mood Score
+    7. Save the file to /dataset/blm_minesota/tmp/nrc-processed_dataset.csv
+#### Limitation
+    - TBC
+
+## Depeche Mood ++ Lexicon
+Depeche Mood library provide only 1 files, inside the file with following content the words and the intensity for each mood (AFRAID, AMUSED, ANGRY, ANNOYED, DONT_CARE, HAPPY, INSPIRED, SAD, freq)
+#### Steps
+    1. Get Unique words (Combined Standard and Lemmatized Form) 
+    2. For-Loop Each Sentence and then For-Loop the words
+    3. Find the Tweet' Word on the Mood Lexicon File and Extract the Score/Intensity
+    4. Count the number of time the words appear and sum the score
+    5. The mood with higher score will be the final mood for that sentence
+    6. Added 3 new attribute 
+        - dpm_sentiment : Highest Score Mood Name
+        - dpm_sentiment_count: Highest Score Mood Count
+        - dpm_sentiment_score: Highest Score Mood Score
+    7. Save the file to /dataset/blm_minesota/tmp/dpm-processed_dataset.csv
+#### Limitation
+    - The Corpus was build by using the text from website in Philippenes, some words in the corpus are not english
+    
+## EmoSenticNet Lexicon
+EmoSenticNet provide only 1 files, inside the file with following content the words and 1 (yes) or 0 (no) for the mood (Anger, Disgust, Joy, Sad, Surprise, Fear). 
+#### Steps
+    1. Get Unique words (Combined Standard and Lemmatized Form) 
+    2. For-Loop Each Sentence and then For-Loop the words
+    3. Find the Tweet' Word on the Mood Lexicon File and Extract 1/0. 
+    4. Sum the mood count. *If the sentence have more than 1 mood with same highest count. the Tweet will not be labelled any mood*
+    5. Higher mood count will be the final mood for that sentence
+    6. Added 3 new attribute 
+        - esn_sentiment : Highest Score Mood Name
+        - esn_sentiment_count: Highest Score Mood Count
+        - esn_sentiment_score: Highest Score Mood Score
+    7. Save the file to /dataset/blm_minesota/tmp/esn-processed_dataset.csv
+#### Limitation
+    - A lot of "joy" word, end up most of the tweets are labelled as "Joy"
+    - it is because this lexicon has no intensity / score, where can only use the number of word to determine the mood. However some cases the tweet have same count for more than one mood.     
+    
+
+## Reference
+[1] F. S. Tabak and V. Evrim, "Comparison of emotion lexicons," 2016 HONET-ICT, Nicosia, 2016, pp. 154-158, doi: 10.1109/HONET.2016.7753440. https://ieeexplore.ieee.org/document/7753440
