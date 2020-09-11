@@ -1,4 +1,4 @@
-The tweets were downloaded by using [Python](https://github.com/yeetornghoo/PythonTweetDownload). 
+The tweets were downloaded by using [Python](https://github.com/yeetornghoo/PythonTweetDownload). \
 Dataset : Tweets from 15 May to 15 July, Retweet count and favarioute count larger than 20, From Minnesota. \
 Dataset Size: 16,874 Records \
 Repository Folder: [dataset/blm_minesota](https://github.com/yeetornghoo/SocialMovementSentiment/tree/master/dataset/blm_minesota)
