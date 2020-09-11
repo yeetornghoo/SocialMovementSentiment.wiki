@@ -10,3 +10,10 @@ Following Benchmark [datasets](https://github.com/yeetornghoo/SocialMovementSent
 ### Steps
 - Step 1 - [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
 - Step 2 - [Sentiment Classification](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon)
+
+## Experiment on Real Tweet Dataset
+- [15 May - 15 July 2020 Tweets with Keyword #BlackLivesMetter](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets) (/dataset/blm_minesota)
+
+### Steps
+- Step 1 - [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
+- Step 2 - [Sentiment Classification](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon)
