@@ -11,4 +11,4 @@ Following benchmark datasets are download from various source, to be executed by
 - [SamEval 2019 Task 3: EmoContext: Contextual Emotion Detection in Text](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SamEval-2019-Task-3:-EmoContext:-Contextual-Emotion-Detection-in-Text)
 
 ### Unlabeled Live Dataset
-- [#BlackLivesMetter Tweets (Batch 1)](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets) 
+- [#BlackLivesMetter Tweets (Batch 1)](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-1)) 
