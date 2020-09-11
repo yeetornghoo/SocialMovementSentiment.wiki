@@ -5,7 +5,7 @@ Dataset : Tweets from 01 April to 30 june, Washington D.C.
 
 ## Preliminary Check
 #### Line Chart - Number of Tweets Per Day
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/bml_washington/img/01-raw-dataset-count.jpg)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_washington/img/01-raw-dataset-count.jpg)
 
 ## Process
 ### Data Cleaning and NLP Tasks
