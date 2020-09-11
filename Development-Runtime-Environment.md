@@ -1,6 +1,11 @@
 
+
+## Create Workspace
+- Create a folder C:/workspace"
+
 ## Git
 - Download and installhttps://git-scm.com/downloads
+- Clone this Git Repository https://github.com/yeetornghoo/SocialMovementSentiment.git to C:/workspace
 
 ## Anacondo 
 - Download and Install Anaconda (with Python 3.7)
