@@ -22,7 +22,10 @@ Go to the 1_label_sentiment.py and update the **is_standard_model = False**. The
 
 ## Lexicon Libraries
 ### NRC Lexicon
-NRC Lexicon library provide corpus in 8 file (one mood per file) and each mood will have the word and the intensity score. 
+- URL: https://saifmohammad.com/WebPages/NRC-Emotion-Lexicon.htm 
+- Lexicon Use: NRC-Emotion-Intensity-Lexicon-v1/OneFilePerEmotion/* (All individual mood files) 
+- Mood Class: anger, anticipation, disgust, fear, joy, sadness, surprise, trust
+- NRC Lexicon library provide corpus in 8 file (one mood per file) and each mood will have the word and the intensity score. 
 #### Steps
 1. Get Unique words (Combined Standard and Lemmatized Form) 
 2. For-Loop Each Sentence and then For-Loop the words
@@ -38,7 +41,10 @@ NRC Lexicon library provide corpus in 8 file (one mood per file) and each mood w
 1. TBC
 
 ### Depeche Mood ++ Lexicon
-Depeche Mood library provide only 1 files, inside the file with following content the words and the intensity for each mood (AFRAID, AMUSED, ANGRY, ANNOYED, DONT_CARE, HAPPY, INSPIRED, SAD, freq)
+- URL: https://github.com/marcoguerini/DepecheMood/tree/master/DepecheMood%2B%2B 
+- Lexicon Use: DepecheMood++/DepecheMood_english_token_full.tsv 
+- Mood Class: afraid, amused, angry, annoyed, dontcare, happy, inspired, sad
+- Depeche Mood library provide only 1 files, inside the file with following content the words and the intensity for each mood
 #### Steps
 1. Get Unique words (Combined Standard and Lemmatized Form) 
 2. For-Loop Each Sentence and then For-Loop the words
@@ -54,7 +60,9 @@ Depeche Mood library provide only 1 files, inside the file with following conten
 1. The Corpus was build by using the text from website in Philippenes, some words in the corpus are not english
     
 ### EmoSenticNet Lexicon
-EmoSenticNet provide only 1 files, inside the file with following content the words and 1 (yes) or 0 (no) for the mood (Anger, Disgust, Joy, Sad, Surprise, Fear). 
+- URL: https://sentic.net/downloads/ Lexicon Use: emosenticnet.csv 
+- Mood Class: anger, disgust, fear, joy, sadness, surprise']
+- EmoSenticNet provide only 1 files, inside the file with following content the words and 1 (yes) or 0 (no) for the mood
 #### Steps
 1. Get Unique words (Combined Standard and Lemmatized Form) 
 2. For-Loop Each Sentence and then For-Loop the words
