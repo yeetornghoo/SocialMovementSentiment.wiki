@@ -10,4 +10,4 @@ Following Benchmark [datasets](https://github.com/yeetornghoo/SocialMovementSent
 - [SamEval 2019 Task 3: EmoContext: Contextual Emotion Detection in Text](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SamEval-2019-Task-3:-EmoContext:-Contextual-Emotion-Detection-in-Text)
 
 ## Experiment on Real Tweet Dataset
-- [15 May - 15 July 2020 Tweets with Keyword #BlackLivesMetter](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets) 
+- [Tweets #BlackLivesMetter](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets) 
