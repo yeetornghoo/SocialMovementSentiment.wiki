@@ -1,8 +1,12 @@
-Welcome to the SocialMovementSentiment wiki!
 
+## Configuration
+### Setup Development Environment
+The technology stack for this project is mainly by using Python. Please refer to this [wiki](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Development-Runtime-Environment) to set up the development environment
 
-pip install pandas
-pip install emoji
-pip install googletrans
-pip install pytorch
-pip install stanza
+## Experiment on Benchmark Dataset
+Following Benchmark [datasets](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Benchmark-Datasets) are used to check the accuracy.
+- SamEval 2018 Task 1: Affect in Tweets (/dataset/SemEval2018_Task1)
+- SamEval 2019 Task 3: EmoContext: Contextual Emotion Detection in Text (/dataset/SemEval2019_Task3)
+### Steps
+- Step 1 [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
+- Step 2 [Sentiment Classification](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon)
