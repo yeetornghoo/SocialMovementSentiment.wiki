@@ -8,5 +8,5 @@ Following Benchmark [datasets](https://github.com/yeetornghoo/SocialMovementSent
 - SamEval 2018 Task 1: Affect in Tweets (/dataset/SemEval2018_Task1)
 - SamEval 2019 Task 3: EmoContext: Contextual Emotion Detection in Text (/dataset/SemEval2019_Task3)
 ### Steps
-- Step 1 [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
-- Step 2 [Sentiment Classification](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon)
+- Step 1 - [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
+- Step 2 - [Sentiment Classification](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon)
