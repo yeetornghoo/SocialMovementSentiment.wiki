@@ -24,7 +24,10 @@ Dataset :
 ## Sentiment Result
 ### Sum of Sentiment Score By Day
 This is the line Chart show all tweets by adding(sum) the sentiment score (intensity) and group by day
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/timeline_all_tweets.png)
+#### NRC
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_timeline_all_tweets.png)
+#### DepechaMood++
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_timeline_all_tweets.png)
 
 ### Sum of Sentiment Score By Day (Intensity > 0.5)
 This is the line Chart show all tweets **where intensity < 0.5** by adding(sum) the sentiment score (intensity) and group by day. As you can see the "Joy" line become lower, it proven that the "Joy" tweets intensity is not high.
