@@ -1,4 +1,3 @@
-SamEval 2018 Task 1: Affect in Tweets \
 Task Page: https://competitions.codalab.org/competitions/17751 \
 Dataset: http://saifmohammad.com/WebDocs/AIT-2018/AIT2018-DATA/SemEval2018-Task1-all-data.zip \
 Dataset Size: 7,102 Records \
