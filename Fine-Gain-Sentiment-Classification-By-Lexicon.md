@@ -1,6 +1,7 @@
 This article will explain how to use classify the sentiment of the text by using few different **Lexicon Library*
 
 **Python file: /dataset/{BENCHMARK DATASET}/1_label_sentiment.py**
+
 eg. /dataset/blm_minesota/1_label_sentiment.py
 
 ## Execution Configuration
