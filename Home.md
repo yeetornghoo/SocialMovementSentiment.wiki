@@ -12,3 +12,4 @@ Following benchmark datasets are download from various source, to be executed by
 
 ### Unlabeled Live Dataset
 - [#BlackLivesMetter Tweets (Batch 1)](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-1)) 
+- [#BlackLivesMetter Tweets (Batch 2)](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-2))
