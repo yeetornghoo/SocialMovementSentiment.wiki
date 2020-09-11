@@ -3,7 +3,25 @@ This article will explain how to use classify the sentiment of the text by using
 **Python file: /dataset/{BENCHMARK DATASET}/1_label_sentiment.py**
 eg. /dataset/blm_minesota/1_label_sentiment.py
 
-## NRC Lexicon
+## Execution Configuration
+Due each of the Lexicon Library will have own set of Mood Class. This script will have option for you to classify the mood of the text by the Lexicon's Own mood list OR standardized the mood
+### Own Mood Class
+Go to the 1_label_sentiment.py and update the **is_standard_model = False**. The output of the Python code will have the mood from the own Lexicon
+### Own Standard Mood Class
+**is_standard_model = True**, run the code with this setting will return the output with standard
+
+| Standard Mood | NRC| DepecheMood++ | Emo SenticNet|
+| ------------- | ------------- | ------------- | ------------- |
+| anger | anger | angry | anger |
+|disgust | disgust | annoyed | disgust |
+| fear | fear | afraid | fear |
+| joy | joy | happy, amused | joy |
+| sadness | sadness | sad | sadness |
+| surprise |surprise | inspired | surprise |
+| **EXCLUDED** |trust, anticipation |  |  |
+
+## Lexicon Libraries
+### NRC Lexicon
 NRC Lexicon library provide corpus in 8 file (one mood per file) and each mood will have the word and the intensity score. 
 #### Steps
 1. Get Unique words (Combined Standard and Lemmatized Form) 
@@ -19,7 +37,7 @@ NRC Lexicon library provide corpus in 8 file (one mood per file) and each mood w
 #### Limitation
 1. TBC
 
-## Depeche Mood ++ Lexicon
+### Depeche Mood ++ Lexicon
 Depeche Mood library provide only 1 files, inside the file with following content the words and the intensity for each mood (AFRAID, AMUSED, ANGRY, ANNOYED, DONT_CARE, HAPPY, INSPIRED, SAD, freq)
 #### Steps
 1. Get Unique words (Combined Standard and Lemmatized Form) 
@@ -35,7 +53,7 @@ Depeche Mood library provide only 1 files, inside the file with following conten
 #### Limitation
 1. The Corpus was build by using the text from website in Philippenes, some words in the corpus are not english
     
-## EmoSenticNet Lexicon
+### EmoSenticNet Lexicon
 EmoSenticNet provide only 1 files, inside the file with following content the words and 1 (yes) or 0 (no) for the mood (Anger, Disgust, Joy, Sad, Surprise, Fear). 
 #### Steps
 1. Get Unique words (Combined Standard and Lemmatized Form) 
