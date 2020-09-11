@@ -6,6 +6,7 @@ Dataset :
 - Retweet count and favarioute count larger than 20, 
 - From Minnesota. 
 
+**Raw Line Chart - Number of Record per Days**
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/01-raw-dataset-count.jpg)
 
 ### Data Cleaning and NLP Tasks
