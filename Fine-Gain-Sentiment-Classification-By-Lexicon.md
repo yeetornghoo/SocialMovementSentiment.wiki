@@ -8,7 +8,7 @@ Due each of the Lexicon Library will have own set of Mood Class. This script wil
 ### Own Mood Class
 Go to the 1_label_sentiment.py and update the **is_standard_model = False**. The output of the Python code will have the mood from the own Lexicon
 ### Own Standard Mood Class
-**is_standard_model = True**, run the code with this setting will return the output with standard
+**is_standard_model = True**, run the code with this setting will return the output with standard. 2 Moods (trust, and acticipation) from NRC will be discarded and 2 moods (joy and amused) from DepecheMood++ will be combined as joy
 
 | Standard Mood | NRC| DepecheMood++ | Emo SenticNet|
 | ------------- | ------------- | ------------- | ------------- |
