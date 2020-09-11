@@ -1,6 +1,6 @@
 Data Cleaning is one of the important steps in NLP. It helps to make sure the baseline dataset is cleaned before any further activitites. In this project, the data cleaning can be divided into 3 parts. 
 
-**Python file: /dataset/{BENCHMARK DATASET}/0_process.py**
+**Python file: /dataset/{BENCHMARK DATASET}/0_process.py** \
 eg. /dataset/blm_minesota/0_process.py
 
 #### Step 1
