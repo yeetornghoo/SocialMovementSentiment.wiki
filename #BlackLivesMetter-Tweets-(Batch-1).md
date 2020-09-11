@@ -22,3 +22,5 @@ Dataset :
    - Labelled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/04-post-sentiment-False-dataset.csv)
 
 ## Sentiment Result
+#### Line Chart - Sum of Sentiment Score By Day
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/timeline_all_tweets.png)
