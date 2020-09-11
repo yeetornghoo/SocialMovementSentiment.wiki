@@ -5,8 +5,8 @@ The technology stack for this project is mainly by using Python. Please refer to
 
 ## Experiment on Benchmark Dataset
 Following Benchmark [datasets](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Benchmark-Datasets) are used to check the accuracy.
-- SamEval 2018 Task 1: Affect in Tweets (/dataset/SemEval2018_Task1)
-- SamEval 2019 Task 3: EmoContext: Contextual Emotion Detection in Text (/dataset/SemEval2019_Task3)
+- [SamEval 2018 Task 1: Affect in Tweets](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SamEval-2018-Task-1:-Affect-in-Tweets) (/dataset/SemEval2018_Task1)
+- [SamEval 2019 Task 3: EmoContext: Contextual Emotion Detection in Text](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SamEval-2019-Task-3:-EmoContext:-Contextual-Emotion-Detection-in-Text) (/dataset/SemEval2019_Task3)
 ### Steps
 - Step 1 - [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
 - Step 2 - [Sentiment Classification](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon)
