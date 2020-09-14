@@ -28,14 +28,14 @@ Few line plots generated to see the mood changes by day and hour. The result spl
 ### 15 May to 15 July
 ### Sum of Sentiment Score By DAY
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_score_by_day.png)
-### Sum of Sentiment Score By DAY (Intensity > 0.5)
+### Sum of Sentiment Score By DAY With Min Intensity 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_score_by_day_with_min_intensity.png)
 ### 25 May to 15 June
 #### Sum of Sentiment Score By Day
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_score_by_fixed_preiod_by_day.png)
 #### Sum of Sentiment Score By HOUR
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_score_by_fixed_preiod_by_hour.png)
-#### Sum of Sentiment Score By HOUR (Intensity > 0.5)
+#### Sum of Sentiment Score By HOUR With Min Intensity 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_score_by_fixed_preiod_by_hour_with_min_intensity.png)
 
 
@@ -43,12 +43,12 @@ Few line plots generated to see the mood changes by day and hour. The result spl
 ### 15 May to 15 July
 #### Sum of Sentiment Score By DAY
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_score_by_day.png)
-#### Sum of Sentiment Score By DAY (Intensity > 0.5)
+#### Sum of Sentiment Score By DAY With Min Intensity 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_score_by_day_with_min_intensity.png)
 ### 25 May to 15 June
 #### Sum of Sentiment Score By Day
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_score_by_fixed_preiod_by_day.png)
 #### Sum of Sentiment Score By HOUR
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_score_by_fixed_preiod_by_hour.png)
-#### Sum of Sentiment Score By HOUR (Intensity > 0.5)
+#### Sum of Sentiment Score By HOUR With Min Intensity 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_score_by_fixed_preiod_by_hour_with_min_intensity.png)
