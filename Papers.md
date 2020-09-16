@@ -1,0 +1,31 @@
+#2020
+* 2020.1 - [Online Social Media Interaction and Offline Protest Movement: Patterns in 2019 Hong Kong](https://ieeexplore.ieee.org/document/9181329)
+* 2020.2 - [Location based Human Behaviour Analysis on Products or Events](https://sci-hub.tw/https://ieeexplore.ieee.org/document/9155869)
+
+#2019
+* 2019.1 - [Tracking Political Events in Social Media: A Case Study of Hong Kong Protests](https://sci-hub.tw/10.1109/bigdata47090.2019.9006462)
+* 2019.2 - [EmoMix: Building an Emotion Lexicon for Compound - Emotion Analysis](https://www.iccs-meeting.org/archive/iccs2019/papers/115360349.pdf): 
+* 2019.3 - [Event Triggered Social Media Chatter: A New Modeling Framework](https://sci-hub.tw/10.1109/tcss.2019.2897674)
+* 2019.4 - [Social movement in stages: a reply to Schutziner and Goldberg](https://sci-hub.tw/10.1111/jtsb.12205)
+* 2019.5 - [Twitter Data for Predicting Election Results: Insights from Emotion Classification](https://sci-hub.tw/https://ieeexplore.ieee.org/document/8664560)
+* 2019.6 - [Word-Level Emotion Embedding Based on Semi-Supervised Learning for Emotional Classification in Dialogue](https://sci-hub.tw/10.1109/bigcomp.2019.8679196)
+* 2019.7 - [Sentiment Analysis and Emotion Extraction: A Review of Research Paradigm](https://sci-hub.tw/10.1109/icasert.2019.8934654)
+
+
+
+#2018
+* 2018.1 - [An Approach Towards Identification and Prevention of Riots by Analysis of Social Media Posts in Real-Time](https://sci-hub.tw/10.1109/confluence.2018.8442714): NLP, Sentiment (Positive/Negative)
+* 2018.2 - [Forecasting Civil Unrest Using Social Media and Protest Participation Theory](https://sci-hub.tw/10.1109/tcss.2017.2763128): GDELT
+* 2018.3 - [Social pressure analysis of local events using social media data](https://sci-hub.tw/https://ieeexplore.ieee.org/document/8374751): LDA
+
+#2017
+* 2017.1 - [Identifying Emotions in Social Media: Comparison of Word-Emotion Lexicons](https://www.researchgate.net/publication/317688084_Identifying_Emotions_in_Social_Media_Comparison_of_Word-Emotion_Lexicons)
+
+#2016
+* 2016.1 - [Comparison of Emotion Lexicons](https://ieeexplore.ieee.org/document/7753440)
+
+#2015
+* 2015.1 - [Computational Approach to Detecting and Predicting Occupy Protest Events](https://sci-hub.tw/10.1109/iiki.2015.28): GDELT
+
+#2012
+* 2012.1 - [#Emotional tweets](https://www.aclweb.org/anthology/S12-1033.pdf)
