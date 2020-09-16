@@ -10,3 +10,6 @@ https://opendata.minneapolismn.gov/datasets/police-stop-data/data
 https://opendata.minneapolismn.gov/datasets/shots-fired/data
 https://opendata.minneapolismn.gov/datasets/police-incidents-2020
 
+
+
+https://github.com/PoorvaRane/Emotion-Detector/blob/master/ISEAR.csv
