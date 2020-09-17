@@ -12,3 +12,35 @@ Repository Folder: [dataset/SemEval2018_Task1](https://github.com/yeetornghoo/So
 2. [Sentiment Classification](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon)
    - Labelled With Standard Sentiment Mode - [04-post-sentiment-True-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SemEval2018_Task1/04-post-sentiment-True-dataset.csv)
    - Labelled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SemEval2018_Task1/04-post-sentiment-False-dataset.csv)
+
+
+# Sentiment Result
+
+## Compare SamEval2018 Result and NRC Result
+
+| Affect Dimension | nrc_sentiment | Count |
+| ------------- | ------------- | ------------- |
+| anger	| anger | 834 |
+| anger	| disgust | ❌ 63 |
+| anger	| fear | ❌ 148 |
+| anger	| joy | ❌ 241 |
+| anger	| sadness | ❌ 146 |
+| anger	| surprise | ❌ 28 |
+| fear | anger | ❌ 243 |
+| fear | disgust | ❌ 73 |
+| fear | fear | 947 |
+| fear | joy | ❌ 336 |
+| fear | sadness | ❌ 247 |
+| fear | surprise | ❌ 139 |
+| joy | anger | ❌ 34 |
+| joy | disgust | ❌ 20 |
+| joy | fear | ❌ 65 |
+| joy | joy | 1153 |
+| joy | sadness | ❌ 54 |
+| joy | surprise | ❌ 33 |
+| sadness | anger | ❌ 54 |
+| sadness | disgust | ❌ 42 |
+| sadness | fear | ❌ 113 |
+| sadness | joy | ❌ 328 |
+| sadness | sadness | 802 |
+| sadness | surprise | ❌ 23 |
