@@ -97,7 +97,9 @@ Following chart will show the Linear line and Log line plot
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_score_by_fixed_preiod_by_day.png)
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_log_lineplot_by_score_by_fixed_preiod_by_day.png)
 
-# Discussion
-* ❓ Should use NRC or Depechemood++
-* ❓ NRC has high number of Joy. Can just exclude it?
-* ❓ TOP 3 NRC (`fear`, `sadness`, and `anger`) and Depechemood++ (`surprise`, `anger` and `disgust`). Which one more close to actual feeling
+# ❓ Discussion
+* Should use NRC or Depechemood++
+* NRC has high number of Joy. Can just exclude it?
+* TOP 3 NRC (`fear`, `sadness`, and `anger`) and Depechemood++ (`surprise`, `anger` and `disgust`). Which one more close to actual feeling
+  * According to James M. Jasper's [Page 407, Table II](https://sci-hub.tw/10.2307/684696). It quite matches to NRC
+  * Depechemood++ with mood 'Surprise' is a little bit weird
