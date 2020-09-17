@@ -48,9 +48,10 @@ This section will use the data from `23 May to 05 June` but show by `hour` and g
 ### Summary
 * Intensity Score and Tweet Count for NRC has no major different, but in some case the Intensity Score shows more detail
 * top 3 mood in NRC for this set of Data are `fear`,`sad`,`anger`. People start to feel the fear, then sad, and then anger
+* ❓ NRC has high number of "joy". This the diagram above all "joy" excluded
 
 ## DepecheMood++: Count Versus Intensity Score
-This section will use the data from `15 May to 15 July` and generate the linesplot for both tweet count (Group by Day and Count) or sentiment intensity (Group by Day and Sum the Intensity Score) \
+This section will use the data from `15 May to 15 July` and generate the linesplot for both tweet count (Group by Day and Count) or sentiment intensity (Group by Day and Sum the Intensity Score) 
 #### Sum of Intensity Score and Tweet Count
 Do not see any obvious different for the tweet between the given date range
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_score_by_day.png)
@@ -68,8 +69,6 @@ Do not see any obvious different for the tweet between the given date range
 ### Summary
 * Intensity Score and Tweet Count for DepecheMood++ has no major different
 * top 3 mood in DepecheMood++ for this set of Data are `surprise`,`anger`, `disgust`. People start to feel the fear, then sad, and then anger
-* ❓ NRC has high number of "joy". This the diagram above all "joy" excluded
-
 
 ## NRC Versus DepecheMood++
 This section will use the data from `15 May to 15 July` and generate the linesplot for both tweet count (Group by Day and Count) or sentiment intensity (Group by Day and Sum the Intensity Score) by comparing the output from `NRC` and `DepecheMood++`
@@ -89,7 +88,6 @@ This section will compare the count and Intensity by narrowing the date range.
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_score_by_fixed_preiod_by_hour.png)
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_count_by_fixed_preiod_by_hour.png)
 
-
 ## Linear Versus Logarithm
 Following chart will show the Linear line and Log line plot
 #### NRC
@@ -99,7 +97,6 @@ Following chart will show the Linear line and Log line plot
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_score_by_fixed_preiod_by_day.png)
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_log_lineplot_by_score_by_fixed_preiod_by_day.png)
 
-
 # Discussion
-* Should use NRC or Depechemood++
-* NRC has high number of Joy. Can just exclude it?
+* ❓ Should use NRC or Depechemood++
+* ❓ NRC has high number of Joy. Can just exclude it?
