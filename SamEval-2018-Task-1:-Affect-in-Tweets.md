@@ -16,11 +16,11 @@ Repository Folder: [dataset/SemEval2018_Task1](https://github.com/yeetornghoo/So
 
 # Sentiment Result
 
-## Compare SamEval2018 Result and NRC Result
+### Compare SamEval2018 Result and NRC Result
 
 | Affect Dimension | nrc_sentiment | Count |
 | ------------- | ------------- | ------------- |
-| anger	| anger | 834 |
+| anger	| anger | ✔️ 834 / 1670 |
 | anger	| disgust | ❌ 63 |
 | anger	| fear | ❌ 148 |
 | anger	| joy | ❌ 241 |
@@ -28,19 +28,49 @@ Repository Folder: [dataset/SemEval2018_Task1](https://github.com/yeetornghoo/So
 | anger	| surprise | ❌ 28 |
 | fear | anger | ❌ 243 |
 | fear | disgust | ❌ 73 |
-| fear | fear | 947 |
+| fear | fear | ✔️ 947 / 2228 |
 | fear | joy | ❌ 336 |
 | fear | sadness | ❌ 247 |
 | fear | surprise | ❌ 139 |
 | joy | anger | ❌ 34 |
 | joy | disgust | ❌ 20 |
 | joy | fear | ❌ 65 |
-| joy | joy | 1153 |
+| joy | joy | ✔️ 1153 / 1593 |
 | joy | sadness | ❌ 54 |
 | joy | surprise | ❌ 33 |
 | sadness | anger | ❌ 54 |
 | sadness | disgust | ❌ 42 |
 | sadness | fear | ❌ 113 |
 | sadness | joy | ❌ 328 |
-| sadness | sadness | 802 |
+| sadness | sadness | ✔️ 802 / 1521 |
 | sadness | surprise | ❌ 23 |
+
+
+### Compare SamEval2018 Result and DepecheMood++ Result
+
+| Affect Dimension | dpm_sentiment | Count |
+| ------------- | ------------- | ------------- |
+| anger | anger | ✔️ 152 / 1670 | 
+| anger | disgust | ❌ 215 | 
+| anger | fear | ❌ 24 | 
+| anger | joy | ❌ 29 | 
+| anger | sadness | ❌ 31 | 
+| anger | surprise | ❌ 1191 | 
+| fear | anger | ❌ 142 | 
+| fear | disgust | ❌ 156 | 
+| fear | fear | ✔️ 64 / 2228 | 
+| fear | joy | ❌ 37 | 
+| fear | sadness | ❌ 42 | 
+| fear | surprise | ❌ 1755 | 
+| joy | anger | ❌ 23 | 
+| joy | disgust | ❌ 60 | 
+| joy | fear | ❌ 2 | 
+| joy | joy | ✔️ 28 / 1593 | 
+| joy | sadness | ❌ 29 | 
+| joy | surprise | ❌ 1432 | 
+| sadness | anger | ❌ 37 | 
+| sadness | disgust | ❌ 80 | 
+| sadness | fear | ❌ 17 | 
+| sadness | joy | ❌ 29 | 
+| sadness | sadness | ✔️ 48 / 1521 | 
+| sadness | surprise | ❌ 1293 | 
