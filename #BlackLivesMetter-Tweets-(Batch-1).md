@@ -26,6 +26,7 @@ Few line plots generated to see the mood changes by day and hour. The result spl
 * NRC: Count Versus Intensity Score
 * DepecheMood++: Count Versus Intensity Score
 * NRC Versus DepecheMood++
+* Normal Versus Logarithm
 
 
 ## NRC: Count Versus Intensity Score
@@ -88,3 +89,9 @@ This section will compare the count and Intensity by narrowing the date range.
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_count_by_fixed_preiod_by_hour.png)
 ### Summary
 * XXX
+
+## Normal Versus Logarithm
+SSSS
+#### Sum of Intensity Score and Tweet Count
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_count_by_fixed_preiod_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_log_lineplot_by_count_by_fixed_preiod_by_day.png)
