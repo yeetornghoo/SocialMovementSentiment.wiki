@@ -72,6 +72,7 @@ Do not see any obvious different for the tweet between the given date range
 ## NRC Versus DepecheMood++
 This section will use the data from `15 May to 15 July` and generate the linesplot for both tweet count (Group by Day and Count) or sentiment intensity (Group by Day and Sum the Intensity Score) by comparing the output from `NRC` and `DepecheMood++`
 #### Sum of Intensity Score and Tweet Count
+By comparing the lineplot from both diagram, it shows the top 3 NRC moods are `fear`, `sadness`, and `anger`; but for Depechemood++ are `surprice`, `anger` and `disgust`. Something interesting is at july's spike, the NRC is `fear` where it align with the top mood, however the depechemood++ is `anger` and it is the 2nd top mood.
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_score_by_day.png)
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_count_by_day.png)
 
