@@ -97,3 +97,8 @@ Following chart will show the Linear line and Log line plot
 #### Depechemood++
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_score_by_fixed_preiod_by_day.png)
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_log_lineplot_by_score_by_fixed_preiod_by_day.png)
+
+
+# Discussion
+* Should use NRC or Depechemood++
+* NRC has high number of Joy. Can just exclude it?
