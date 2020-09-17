@@ -17,7 +17,6 @@ Repository Folder: [dataset/SemEval2018_Task1](https://github.com/yeetornghoo/So
 # Sentiment Result
 Tables below are the result of the comparison of the SamEval 2018 dataset (with Label) and the Sentiment Result classified by Python code to compare the accuracy
 
-### Standard Mood Set
 | Mood | NRC| DepecheMood++ | Emo SenticMood |
 | ------------- | ------------- | ------------- | ------------- |
 | anger | 49.94% (834 / 1670) | 9.10% (152 / 1670) | 0.06% (1 / 1670) |
@@ -25,7 +24,3 @@ Tables below are the result of the comparison of the SamEval 2018 dataset (with 
 | joy | 72.37% (1153 / 1593) | 1.76% (28 / 1593) | 91.27% (1454 / 1593) |
 | sadness | 52.73% (802 / 1521) | 3.16% (48 / 1521) | 2.69% (41 / 1521) |
 | **Total Match** | **3739** | **292** | **1508** |
-
-### Lexicon Mood Set
-| Mood | NRC| DepecheMood++ | Emo SenticMood |
-| ------------- | ------------- | ------------- | ------------- |
