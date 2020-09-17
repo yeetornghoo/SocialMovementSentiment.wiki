@@ -13,7 +13,6 @@ Repository Folder: [dataset/SemEval2018_Task1](https://github.com/yeetornghoo/So
    - Labelled With Standard Sentiment Mode - [04-post-sentiment-True-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SemEval2018_Task1/04-post-sentiment-True-dataset.csv)
    - Labelled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SemEval2018_Task1/04-post-sentiment-False-dataset.csv)
 
-
 # Sentiment Result
 Tables below are the result of the comparison of the SamEval 2018 dataset (with Label) and the Sentiment Result classified by Python code to compare the accuracy
 
@@ -24,3 +23,7 @@ Tables below are the result of the comparison of the SamEval 2018 dataset (with 
 | joy | 72.37% (1153/1593) | 1.76% (28/1593) | 91.27% (1454/1593) |
 | sadness | 52.73% (802/1521) | 3.16% (48/1521) | 2.69% (41/1521) |
 | **Total Match** | **3739** | **292** | **1508** |
+
+# Discussion
+* NRC has better accuracy compares to other
+* But NRC only got approximately average 50% accuracy
