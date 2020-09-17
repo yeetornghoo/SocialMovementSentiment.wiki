@@ -68,6 +68,7 @@ Do not see any obvious different for the tweet between the given date range
 ### Summary
 * Intensity Score and Tweet Count for DepecheMood++ has no major different
 * top 3 mood in DepecheMood++ for this set of Data are `surprise`,`anger`, `disgust`. People start to feel the fear, then sad, and then anger
+* ❓ NRC has high number of "joy". This the diagram above all "joy" excluded
 
 
 ## NRC Versus DepecheMood++
