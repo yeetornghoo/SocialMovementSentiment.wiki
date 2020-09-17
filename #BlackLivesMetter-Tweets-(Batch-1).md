@@ -100,3 +100,4 @@ Following chart will show the Linear line and Log line plot
 # Discussion
 * ❓ Should use NRC or Depechemood++
 * ❓ NRC has high number of Joy. Can just exclude it?
+* ❓ TOP 3 NRC (`fear`, `sadness`, and `anger`) and Depechemood++ (`surprise`, `anger` and `disgust`). Which one more close to actual feeling
