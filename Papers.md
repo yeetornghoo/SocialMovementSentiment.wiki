@@ -23,6 +23,7 @@
 
 #2016
 * 2016.1 - [Comparison of Emotion Lexicons](https://ieeexplore.ieee.org/document/7753440)
+* 2016.2 - [The Emotions of Protest: Affective and Reactive Emotions in and around Social Movements](https://sci-hub.tw/10.2307/684696)
 
 #2015
 * 2015.1 - [Computational Approach to Detecting and Predicting Occupy Protest Events](https://sci-hub.tw/10.1109/iiki.2015.28): GDELT
