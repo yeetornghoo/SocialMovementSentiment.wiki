@@ -15,7 +15,9 @@ Repository Folder: [dataset/SemEval2018_Task1](https://github.com/yeetornghoo/So
 
 
 # Sentiment Result
-## Result
+Tables below are the result of the comparison of the SamEval 2018 dataset (with Label) and the Sentiment Result classified by Python code to compare the accuracy
+
+### Standard Mood Set
 | Mood | NRC| DepecheMood++ | Emo SenticMood |
 | ------------- | ------------- | ------------- | ------------- |
 | anger | 49.94% (834 / 1670) | 9.10% (152 / 1670) | 0.06% (1 / 1670) |
@@ -24,86 +26,6 @@ Repository Folder: [dataset/SemEval2018_Task1](https://github.com/yeetornghoo/So
 | sadness | 52.73% (802 / 1521) | 3.16% (48 / 1521) | 2.69% (41 / 1521) |
 | **Total Match** | **3739** | **292** | **1508** |
 
-### Compare SamEval2018 Result and NRC Result
-
-| Affect Dimension | nrc_sentiment | Count |
-| ------------- | ------------- | ------------- |
-| anger	| anger | ✔️ 834|
-| anger	| disgust | 63 |
-| anger	| fear | 148 |
-| anger	| joy | 241 |
-| anger	| sadness | 146 |
-| anger	| surprise | 28 |
-| fear | anger | 243 |
-| fear | disgust | 73 |
-| fear | fear | ✔️ 947 |
-| fear | joy | 336 |
-| fear | sadness | 247 |
-| fear | surprise | 139 |
-| joy | anger | 34 |
-| joy | disgust | 20 |
-| joy | fear | 65 |
-| joy | joy | ✔️ 1153 |
-| joy | sadness | 54 |
-| joy | surprise | 33 |
-| sadness | anger | 54 |
-| sadness | disgust | 42 |
-| sadness | fear | 113 |
-| sadness | joy | 328 |
-| sadness | sadness | ✔️ 802 |
-| sadness | surprise | 23 |
-
-
-### Compare SamEval2018 Result and DepecheMood++ Result
-
-| Affect Dimension | dpm_sentiment | Count |
-| ------------- | ------------- | ------------- |
-| anger | anger | ✔️ 152 | 
-| anger | disgust | 215 | 
-| anger | fear | 24 | 
-| anger | joy | 29 | 
-| anger | sadness | 31 | 
-| anger | surprise | 1191 | 
-| fear | anger | 142 | 
-| fear | disgust | 156 | 
-| fear | fear | ✔️ 64 | 
-| fear | joy | 37 | 
-| fear | sadness | 42 | 
-| fear | surprise | 1755 | 
-| joy | anger | 23 | 
-| joy | disgust | 60 | 
-| joy | fear | 2 | 
-| joy | joy | ✔️ 28 | 
-| joy | sadness | 29 | 
-| joy | surprise | 1432 | 
-| sadness | anger | 37 | 
-| sadness | disgust | 80 | 
-| sadness | fear | 17 | 
-| sadness | joy | 29 | 
-| sadness | sadness | ✔️ 48 | 
-| sadness | surprise | 1293 | 
-
-### Compare SamEval2018 Result and EMO SenticMood Result
-
-| Affect Dimension | dpm_sentiment | Count |
-| ------------- | ------------- | ------------- |
-| anger | anger | ✔️ 1 |
-| anger | disgust | 3 |
-| anger | fear | 6 |
-| anger | joy | 1439 |
-| anger | sadness | 37 |
-| anger | surprise | 4 |
-| fear | fear | ✔️ 12 |
-| fear | joy | 1952 |
-| fear | sadness | 45 |
-| fear | surprise | 21 |
-| joy |	disgust | 1 |
-| joy |	fear | 4 |
-| joy |	joy | ✔️ 1454 |
-| joy |	sadness | 25 |
-| joy |	surprise | 8 |
-| sadness | disgust | 2 |
-| sadness | fear | 3 |
-| sadness | joy | 1334 |
-| sadness | sadness | ✔️ 41 |
-| sadness | surprise | 4 |
+### Lexicon Mood Set
+| Mood | NRC| DepecheMood++ | Emo SenticMood |
+| ------------- | ------------- | ------------- | ------------- |
