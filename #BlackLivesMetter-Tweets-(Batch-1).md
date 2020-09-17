@@ -77,6 +77,10 @@ By comparing the lineplot from both diagram, it shows the top 3 NRC moods are `f
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_count_by_day.png)
 
 #### Count Versus Intensity Score (Narrow Date Range)
+This section will compare the count and Intensity by narrowing the date range. 
+* NRC top mood `fear` reaches peak on 29 May; But Depechemood++ `surprise` only reach the peak on 31 May.
+* The 2nd and 3rd mood of NRC almost half of the top mood; but Depechemood++ only like 20% of it
+
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_score_by_fixed_preiod_by_day.png)
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_count_by_fixed_preiod_by_day.png)
 
