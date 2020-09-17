@@ -36,12 +36,12 @@ By comparing both line plot, can see that the line trend have no much obvious di
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_count_by_day.png)
 
 #### NRC: Count Versus Intensity Score (Narrow Date Range)
-This section will use the data from `25 May to 02 June` and generate the linesplot for both tweet count (Group by Day and Count) or sentiment intensity (Group by Day and Sum the Intensity Score) \, in order to have closer look on the data trend line. Do not see any obvious different for the tweet between the given date range
+This section will use the data from `23 May to 05 June` and generate the linesplot for both tweet count (Group by Day and Count) or sentiment intensity (Group by Day and Sum the Intensity Score) \, in order to have closer look on the data trend line. Do not see any obvious different for the tweet between the given date range
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_score_by_fixed_preiod_by_day.png)
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_count_by_fixed_preiod_by_day.png)
 
 #### NRC: Count Versus Intensity Score By Hour (Narrow Date Range)
-This section will use the data from `25 May to 02 June` but show by `hour` and generate the linesplot for both tweet count (Group by Day and Count) or sentiment intensity (Group by Day and Sum the Intensity Score) \, in order to have closer look on the data trend line. Do not see any obvious different for the tweet between the given date range
+This section will use the data from `23 May to 05 June` but show by `hour` and generate the linesplot for both tweet count (Group by Day and Count) or sentiment intensity (Group by Day and Sum the Intensity Score) \, in order to have closer look on the data trend line. Do not see any obvious different for the tweet between the given date range
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_score_by_fixed_preiod_by_hour.png)
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_count_by_fixed_preiod_by_hour.png)
 ### Summary
