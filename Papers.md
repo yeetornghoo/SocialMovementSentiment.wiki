@@ -28,5 +28,8 @@
 #2015
 * 2015.1 - [Computational Approach to Detecting and Predicting Occupy Protest Events](https://sci-hub.tw/10.1109/iiki.2015.28): GDELT
 
+#2013
+* 2013.1 - [Emotions of Protest](https://www.researchgate.net/publication/270876523_Emotions_of_Protest)
+
 #2012
 * 2012.1 - [#Emotional tweets](https://www.aclweb.org/anthology/S12-1033.pdf)
