@@ -87,11 +87,13 @@ This section will compare the count and Intensity by narrowing the date range.
 #### Count Versus Intensity Score By Hour (Narrow Date Range)
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_score_by_fixed_preiod_by_hour.png)
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_count_by_fixed_preiod_by_hour.png)
-### Summary
-* XXX
 
-## Normal Versus Logarithm
-SSSS
-#### Sum of Intensity Score and Tweet Count
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_count_by_fixed_preiod_by_day.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_log_lineplot_by_count_by_fixed_preiod_by_day.png)
+
+## Linear Versus Logarithm
+Following chart will show the Linear line and Log line plot
+#### NRC
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_score_by_fixed_preiod_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_log_lineplot_by_score_by_fixed_preiod_by_day.png)
+#### Depechemood++
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_score_by_fixed_preiod_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_log_lineplot_by_score_by_fixed_preiod_by_day.png)
