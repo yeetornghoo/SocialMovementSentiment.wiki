@@ -34,18 +34,18 @@ All the investigation under this section is used the standard mood, where the se
 This section will use the data from `15 May to 15 July` and generate the linesplot for both tweet count (Group by Day and Count) or sentiment intensity (Group by Day and Sum the Intensity Score) \
 #### Sum of Intensity Score and Tweet Count
 By comparing both line plot, can see that the line trend have no much obvious different between Intensity Score and Count. But the only different is the intensity can bring out the dept of the sentiment, for example if you look at the spike around July. `Intensity show the spike almost 70% (~300) high of peak (~450)`; but `count only show around 45% (~350) of the peak (~800)`. In conclusion, using Intensity can show another dimension (dept) of the mood.
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_score_by_day.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_count_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc_lineplot_by_score_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc_lineplot_by_count_by_day.png)
 
 #### NRC: Count Versus Intensity Score (Narrow Date Range)
 This section will use the data from `23 May to 05 June` and generate the linesplot for both tweet count (Group by Day and Count) or sentiment intensity (Group by Day and Sum the Intensity Score) \, in order to have closer look on the data trend line. Do not see any obvious different for the tweet between the given date range
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_score_by_fixed_preiod_by_day.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_count_by_fixed_preiod_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc_lineplot_by_score_by_fixed_preiod_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc_lineplot_by_count_by_fixed_preiod_by_day.png)
 
 #### NRC: Count Versus Intensity Score By Hour (Narrow Date Range)
 This section will use the data from `23 May to 05 June` but show by `hour` and generate the linesplot for both tweet count (Group by Day and Count) or sentiment intensity (Group by Day and Sum the Intensity Score) \, in order to have closer look on the data trend line. Do not see any obvious different for the tweet between the given date range
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_score_by_fixed_preiod_by_hour.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_count_by_fixed_preiod_by_hour.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc_lineplot_by_score_by_fixed_preiod_by_hour.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc_lineplot_by_count_by_fixed_preiod_by_hour.png)
 #### Summary
 * Intensity Score and Tweet Count for NRC has no major different, but in some case the Intensity Score shows more detail
 * top 3 mood in NRC for this set of Data are `fear`,`sad`,`anger`. People start to feel the fear, then sad, and then anger
@@ -55,18 +55,18 @@ This section will use the data from `23 May to 05 June` but show by `hour` and g
 This section will use the data from `15 May to 15 July` and generate the linesplot for both tweet count (Group by Day and Count) or sentiment intensity (Group by Day and Sum the Intensity Score) 
 #### Sum of Intensity Score and Tweet Count
 Do not see any obvious different for the tweet between the given date range
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_score_by_day.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_count_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/dpm_lineplot_by_score_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/dpm_lineplot_by_count_by_day.png)
 
 #### DepecheMood++: Count Versus Intensity Score (Narrow Date Range)
 Do not see any obvious different for the tweet between the given date range
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_score_by_fixed_preiod_by_day.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_count_by_fixed_preiod_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/dpm_lineplot_by_score_by_fixed_preiod_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/dpm_lineplot_by_count_by_fixed_preiod_by_day.png)
 
 #### DepecheMood++: Count Versus Intensity Score By Hour (Narrow Date Range)
 Do not see any obvious different for the tweet between the given date range
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_score_by_fixed_preiod_by_hour.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_count_by_fixed_preiod_by_hour.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/dpm_lineplot_by_score_by_fixed_preiod_by_hour.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/dpm_lineplot_by_count_by_fixed_preiod_by_hour.png)
 #### Summary
 * Intensity Score and Tweet Count for DepecheMood++ has no major different
 * top 3 mood in DepecheMood++ for this set of Data are `surprise`,`anger`, `disgust`. People start to feel the fear, then sad, and then anger
@@ -75,28 +75,28 @@ Do not see any obvious different for the tweet between the given date range
 This section will use the data from `15 May to 15 July` and generate the linesplot for both tweet count (Group by Day and Count) or sentiment intensity (Group by Day and Sum the Intensity Score) by comparing the output from `NRC` and `DepecheMood++`
 #### Sum of Intensity Score and Tweet Count
 By comparing the lineplot from both diagram, it shows the top 3 NRC moods are `fear`, `sadness`, and `anger`; but for Depechemood++ are `surprice`, `anger` and `disgust`. Something interesting is at july's spike, the NRC is `fear` where it align with the top mood, however the depechemood++ is `anger` and it is the 2nd top mood.
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_score_by_day.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_count_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc_lineplot_by_score_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/dpm_lineplot_by_count_by_day.png)
 
 #### Count Versus Intensity Score (Narrow Date Range)
 This section will compare the count and Intensity by narrowing the date range. 
 * NRC top mood `fear` reaches peak on 29 May; But Depechemood++ `surprise` only reach the peak on 31 May.
 * The 2nd and 3rd mood of NRC almost half of the top mood; but Depechemood++ only like 20% of it
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_score_by_fixed_preiod_by_day.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_count_by_fixed_preiod_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc_lineplot_by_score_by_fixed_preiod_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/dpm_lineplot_by_count_by_fixed_preiod_by_day.png)
 
 #### Count Versus Intensity Score By Hour (Narrow Date Range)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_score_by_fixed_preiod_by_hour.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_count_by_fixed_preiod_by_hour.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc_lineplot_by_score_by_fixed_preiod_by_hour.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/dpm_lineplot_by_count_by_fixed_preiod_by_hour.png)
 
 ### Linear Versus Logarithm
 Following chart will show the Linear line and Log line plot
 #### NRC
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_lineplot_by_score_by_fixed_preiod_by_day.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/nrc_log_lineplot_by_score_by_fixed_preiod_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc_lineplot_by_score_by_fixed_preiod_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc_log_lineplot_by_score_by_fixed_preiod_by_day.png)
 #### Depechemood++
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_lineplot_by_score_by_fixed_preiod_by_day.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/dpm_log_lineplot_by_score_by_fixed_preiod_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/dpm_lineplot_by_score_by_fixed_preiod_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/dpm_log_lineplot_by_score_by_fixed_preiod_by_day.png)
 
 ## ❓ Discussion
 * Should use NRC or Depechemood++
@@ -104,6 +104,12 @@ Following chart will show the Linear line and Log line plot
 * TOP 3 NRC (`fear`, `sadness`, and `anger`) and Depechemood++ (`surprise`, `anger` and `disgust`). Which one more close to actual feeling
   * According to James M. Jasper's [Page 407, Table II](https://sci-hub.tw/10.2307/684696). It quite matches to NRC
   * Depechemood++ with mood 'Surprise' is a little bit weird
+
+
+
+
+
+
 
 ## Individual Mood
 This section will show the investigation by according to the individual mood set from each Lexicon library. Few line plots generated to see the mood changes by day and hour. The result spited by 2 groups, first set is generated by using NRC and second set is Depechmood++. 
