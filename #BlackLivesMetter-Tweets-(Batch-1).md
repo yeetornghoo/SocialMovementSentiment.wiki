@@ -79,5 +79,4 @@ By comparing the both images (1st NRC, 2nd Depechemood++). We noticed that the _
     -  Resignation over government inaction.
 - High number of `joy` tweets by using __NRC__. Have a quick checked on the data, it seems like some of them are just simple expression and some seems like sarcasm
 - For __DepecheMood++__ seem like the `surprise` tweets quite high but the 2nd and 3rd are quite close to each other.
-- 
 ❓ To discuss with Dr Ridzwan
