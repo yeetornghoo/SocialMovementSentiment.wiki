@@ -61,3 +61,11 @@ By comparing the both images (1st NRC, 2nd Depechemood++). We noticed that the _
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/kdeplot/nrc/score_kdeplot_by_day_facetgrid.png) 
 ##### a. DepecheMood++
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/kdeplot/dpm/score_kdeplot_by_day_facetgrid.png)
+
+### Conclusion
+As mentioned above, the outcome of the mood from the tweets by using 2 different libraries are quite different.
+- __NRC__: `joy`, `fear`, and `anger`
+- __DepecheMood++__: `surprise`, `anger`, and `disgust`
+it is a bit difficult to pick which one to be used. 
+
+❓ To discuss with Dr Ridzwan
