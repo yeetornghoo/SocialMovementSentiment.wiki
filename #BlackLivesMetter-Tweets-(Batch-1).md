@@ -43,7 +43,8 @@ Following images are using the full date range collected (April to end of July).
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/lineplot/nrc/count_lineplot_by_day_linear.png)
 
 ### Conclusion
-By comparing the all 6 images above to find out if the Intensity Score or Tweet Count is better. Since both has not obvious different but however the intensity score can bring out more information on July's Spike. __Intensity Score__ is recommended to be used.
+By comparing the all 6 images above to find out if the Intensity Score or Tweet Count is better. Since both has not obvious different but however the intensity score can bring out more information on July's Spike. __Intensity Score__ is recommended to be used. \
+
 ❓ To discuss with Dr Ridzwan, it's ok to use Intensity Score. Currently I just sum the score for each words. 
 
 ## 2. NRC or Depechemood++ Lexicon Library
