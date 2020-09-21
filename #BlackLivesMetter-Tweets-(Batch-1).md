@@ -63,9 +63,21 @@ By comparing the both images (1st NRC, 2nd Depechemood++). We noticed that the _
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/kdeplot/dpm/score_kdeplot_by_day_facetgrid.png)
 
 ### Conclusion
-As mentioned above, the outcome of the mood from the tweets by using 2 different libraries are quite different.
-- __NRC__: `joy`, `fear`, and `anger`
-- __DepecheMood++__: `surprise`, `anger`, and `disgust`
-it is a bit difficult to pick which one to be used. 
-
+- As mentioned above, the outcome of the mood from the tweets by using 2 different libraries are quite different.
+  - __NRC__: `joy`, `fear`, and `anger`
+  - __DepecheMood++__: `surprise`, `anger`, and `disgust`
+- According to James M. Jasper's [The Emotions of Protest: Affective and Reactive Emotions in and around Social Movements, page 407, Table II](https://sci-hub.tw/10.2307/684696). Following are the example of the "Emotions by Social Setting" suggested by him.
+  - Inside the Momement
+    - `Anger`, `Outrage`, indignation over government actions
+    - reactions to movement demands,
+    - responses of media.
+  - Outside the Momement
+    - `Shock` at loved one's death. 
+    - Information `Anger` at government decision. 
+    - Outrage at plans for nuclear plant. 
+    - Indignation over siting of waste dump.
+    -  Resignation over government inaction.
+- High number of `joy` tweets by using __NRC__. Have a quick checked on the data, it seems like some of them are just simple expression and some seems like sarcasm
+- For __DepecheMood++__ seem like the `surprise` tweets quite high but the 2nd and 3rd are quite close to each other.
+- 
 ❓ To discuss with Dr Ridzwan
