@@ -6,7 +6,7 @@
 - [Lexicon Library / Combined Mood Set](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Grained-Sentiment-Classification-By-Lexicon)
   - Lexicon Mode to classify the sentiment. Simple sum the intensity and count the number of tweets.
   - Constructed a standard single mood set that can be used for NRC and DepecheMood++ for easy comparison
-  - [Sample Dataset - BLM Mennesota Tweets](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-1)) to discuss following
+  - [Live Tweet Dataset - BLM Mennesota Tweets](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-1)) to discuss following
     - To determine the sentiment mood by __Intensity Score__ or __Tweet Count__
     - __NRC__ or __DepecheMood++__
   - Performance Comparison on Benchmark Dataset
