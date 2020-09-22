@@ -82,3 +82,14 @@ By comparing the both images (1st NRC, 2nd Depechemood++). We noticed that the _
 - High number of `joy` tweets by using __NRC__. Have a quick checked on the data, it seems like some of them are just simple expression and some seems like sarcasm
 - For __DepecheMood++__ seem like the `surprise` tweets quite high but the 2nd and 3rd are quite close to each other. \
 ❓ To discuss with Dr Ridzwan, is __NRC__ or __DepecheMood++__ is better? Can use NRC but ignore `joy`
+
+
+## 2. Individual Mood Set Versus Standardize Mood Set
+This Tweets assessment is done by using NRC and Depechemood++. Each of the Lexicon libaries has their own set of mood class ([detail](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Grained-Sentiment-Classification-By-Lexicon)). Following 
+
+#### NRC 
+Following 2 images are the mood trend for NRC, one is the standard mood set and another one in original mood set. 
+##### a. Individual
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/individual/lineplot/nrc/score_lineplot_by_day_by_period_facetgrid.png)
+##### b. Standard
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/lineplot/dpm/score_lineplot_by_day_by_period_facetgrid.png)
