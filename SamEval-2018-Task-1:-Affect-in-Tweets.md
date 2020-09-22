@@ -15,7 +15,7 @@ Repository Folder: [dataset/SemEval2018_Task1](https://github.com/yeetornghoo/So
    - Labelled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SemEval2018_Task1/04-post-sentiment-False-dataset.csv)
 
 ## Assessment
-
+Table below shows the number of tweets classified the mood by using the lexicon libaries. It is not not confusion matrix (matched mood).
 | SamEval 2018 | NRC| DepecheMood++ | Emo SenticMood |
 | ------------- | ------------- | ------------- | ------------- |
 | anger | 49.94% (834/1670) | 9.10% (152/1670) | 0.06% (1/1670) |
