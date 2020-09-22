@@ -74,9 +74,9 @@ This is a single chart show all the mood __standardized to 6 moods__ ([how to st
 #### 2.2. Standardized the Mood Set (By Mood)
 Following 2 images are the 2 combined charts, each of the chart has 6 sub charts show the line plot and KDE together for each mood.
 ##### a. NRC
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc/kdeplot/score_kdeplot_by_day_facetgrid.png) 
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc/kdeplot/score_kdeplot_by_day_by_period_facetgrid.png) 
 ##### a. DepecheMood++
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/dpm/kdeplot/score_kdeplot_by_day_facetgrid.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/dpm/kdeplot/score_kdeplot_by_day_by_period_facetgrid.png)
 
 #### 2.3. Individual Lexicon Own the Mood Set (One Chart)
 ##### a. NRC
