@@ -15,28 +15,31 @@ Repository Folder: dataset/ISEAR
 
 ## Assessment
 
-| ISEAR | NRC | DepecheMood++ |
-| ------------- | ------------- | ------------- |
-| anger (1079) | anger (590) | angry (382) |
-| disgust (1066) | disgust (247) | |
-| fear (1075) | fear (744) | afraid (49) |
-| joy (1091) | joy (1316) | happy (7) |
-| sadness (1080) | sadness (1231) | sad (280) |
-| guilt (1050) |  | |
-| shame (1071) |  | |
-| | anticipation (856) | |
-| | surprise (160) | |
-| | trust (1846) | |
-| | | amused (711) |
-| | | annoyed (267) |
-| | | dontcare (162) |
-| | | inspired (5599) |
+| ISEAR | NRC | DepecheMood++ | Emo SenticNet |
+| ------------- | ------------- | ------------- | ------------- |
+| anger (1079) | anger (590) | angry (382) | anger (1) |
+| disgust (1066) | disgust (247) | | |
+| fear (1075) | fear (744) | afraid (49) | fear (8) |
+| joy (1091) | joy (1316) | happy (7) | joy (6968) |
+| sadness (1080) | sadness (1231) | sad (280) | sadness (165) |
+| guilt (1050) |  | | |
+| shame (1071) |  | | |
+| | anticipation (856) | | |
+| | surprise (160) | | surprise (3) |
+| | trust (1846) | | |
+| | | amused (711) | |
+| | | annoyed (267) | |
+| | | dontcare (162) | |
+| | | inspired (5599) | |
 
 ### ISEAR Versus NRC
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/ISEAR/img/bar_isear_vs_nrc.png)
 
 ### ISEAR Versus DepecheMood++
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/ISEAR/img/bar_isear_vs_dpm.png)
+
+### ISEAR Versus Emo SenticNet
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/ISEAR/img/bar_isear_vs_esn.png)
 
 ## References / Citation
 - 2020 - [GoEmotions: A Dataset of Fine-Grained Emotions](https://www.aclweb.org/anthology/2020.acl-main.372.pdf)
