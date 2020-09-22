@@ -7,6 +7,7 @@ The technology stack for this project is mainly by using Python. Please refer to
 ## Lexicon Library Classification Experiment
 Following benchmark datasets are download from various source, to be executed by the Lexicon to compare the accuracy. Please click on the link to see the result.
 ### Labeled Benchmark Dataset
+- [ISEAR (International Survey on Emotion Antecedents and Reactions)](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/ISEAR-(International-Survey-on-Emotion-Antecedents-and-Reactions))
 - [SamEval 2018 Task 1: Affect in Tweets](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SamEval-2018-Task-1:-Affect-in-Tweets)
 - [SamEval 2019 Task 3: EmoContext: Contextual Emotion Detection in Text](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SamEval-2019-Task-3:-EmoContext:-Contextual-Emotion-Detection-in-Text)
 
