@@ -60,7 +60,7 @@ Similair to the chart above, this time we split the chart by mood to see the tre
 By comparing the both images (1st NRC, 2nd Depechemood++). We noticed that the __NRC__ top 3 moods are `joy`, `fear`, and `anger`. However, DepecheMood++ top 3 moods are `surprise`, `anger`, `disgust`
 
 ##### a. NRC
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc/kdeplot/nscore_kdeplot_by_day_facetgrid.png) 
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc/kdeplot/score_kdeplot_by_day_facetgrid.png) 
 ##### a. DepecheMood++
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/dpm/kdeplot/score_kdeplot_by_day_facetgrid.png)
 
