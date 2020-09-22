@@ -12,6 +12,10 @@ Secondary dataset download from internet, it can be used to train the model for 
 - https://opendata.minneapolismn.gov/datasets/police-incidents-2020
 
 ## Benchmark Dataset
-- [ISEAR](https://github.com/PoorvaRane/Emotion-Detector/blob/master/ISEAR.csv)
+- ISEAR: The ISEAR (International Survey on Emotion Antecedents and Reactions) is dataset for Machine Learning [link 1](http://www.affective-sciences.org/researchmaterial), [Link 2](https://github.com/PoorvaRane/Emotion-Detector/blob/master/ISEAR.csv)
+  - [GoEmotions: A Dataset of Fine-Grained Emotions](https://arxiv.org/abs/2005.00547)
+  - [Measuring Emotions in the COVID-19 Real World Worry Dataset](https://arxiv.org/abs/2004.04225)
+  - [What Sparks Joy: The AffectVec Emotion Database](https://dl.acm.org/doi/abs/10.1145/3366423.3380068)
+  - [Emotions in texts](https://pubs.ascee.org/index.php/businta/article/view/256)
 - [SamEval 2018 - Task 1](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SamEval-2018-Task-1:-Affect-in-Tweets)
 - [SamEval 2019 - Task3](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SamEval-2019-Task-3:-EmoContext:-Contextual-Emotion-Detection-in-Text)
