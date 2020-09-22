@@ -111,6 +111,6 @@ Following 2 images are the 2 combined charts, each of the chart has 6 sub charts
     - Indignation over siting of waste dump.
     -  Resignation over government inaction.
 
-❓ To discuss with Dr Ridzwan, is __NRC__ or __DepecheMood++__ is better? Can use NRC but ignore `joy`
+❓ To discuss with Dr Ridzwan, is __NRC__ or __DepecheMood++__ is better?
 
 
