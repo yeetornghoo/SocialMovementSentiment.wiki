@@ -107,9 +107,9 @@ Following 2 images are the 2 combined charts, each of the chart has 6 sub charts
   - Outside the Movement
     - `Shock` at loved one's death. 
     - Information `Anger` at government decision. 
-    - Outrage at plans for nuclear plant. 
-    - Indignation over siting of waste dump.
-    -  Resignation over government inaction.
+    - `Outrage` at plans for nuclear plant. 
+    - `Indignation` over siting of waste dump.
+    - `Resignation` over government inaction.
 
 ❓ To discuss with Dr Ridzwan, is __NRC__ or __DepecheMood++__ is better?
 
