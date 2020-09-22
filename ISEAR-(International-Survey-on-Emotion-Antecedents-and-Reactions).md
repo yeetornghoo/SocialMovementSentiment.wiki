@@ -1,9 +1,9 @@
-Dataset: https://github.com/PoorvaRane/Emotion-Detector/blob/master/ISEAR.csv
-Dataset Size: 17,028 Records
+## Dataset Detail
+Dataset: https://github.com/PoorvaRane/Emotion-Detector/blob/master/ISEAR.csv \
+Dataset Size: 17,028 Records \
 Repository Folder: dataset/ISEAR
 
-
-### Data Cleaning and NLP Tasks
+## Data Cleaning and NLP Tasks
 1. [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
    - Filtered by only English - [01-post-translate-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/ISEAR/01-post-translate-ISEAR.txt) (17,028 records)
    - Cleaned Tweets - [02-post-cleaning-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/ISEAR/02-post-cleaning-ISEAR.txt) 
@@ -13,10 +13,32 @@ Repository Folder: dataset/ISEAR
    - Labelled With Standard Sentiment Mode - [04-post-sentiment-True-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/ISEAR/04-post-sentiment-True-ISEAR.txt)
    - Labelled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/ISEAR/04-post-sentiment-False-ISEAR.txt)
 
-# Sentiment Result
+## Assessment
 
+| ISEAR | NRC | DepecheMood++ |
+| ------------- | ------------- | ------------- |
+| anger (1079) | anger (590) | angry (382) |
+| disgust (1066) | disgust (247) | |
+| fear (1075) | fear (744) | afraid (49) |
+| joy (1091) | joy (1316) | happy (7) |
+| sadness (1080) | sadness (1231) | sad (280) |
+| guilt (1050) |  | |
+| shame (1071) |  | |
+| | anticipation (856) | |
+| | surprise (160) | |
+| | trust (1846) | |
+| | | amused (711) |
+| | | annoyed (267) |
+| | | dontcare (162) |
+| | | inspired (5599) |
 
-# References / Citation
+### ISEAR Versus NRC
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/ISEAR/img/bar_isear_vs_nrc.png)
+
+### ISEAR Versus DepecheMood++
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/ISEAR/img/bar_isear_vs_dpm.png)
+
+## References / Citation
 - 2020 - [GoEmotions: A Dataset of Fine-Grained Emotions](https://www.aclweb.org/anthology/2020.acl-main.372.pdf)
 - 2020 - [Measuring Emotions in the COVID-19 Real World Worry Dataset](https://arxiv.org/abs/2004.04225)
 - 2020 - [What Sparks Joy: The AffectVec Emotion Database](https://dl.acm.org/doi/abs/10.1145/3366423.3380068)
