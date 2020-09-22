@@ -12,5 +12,5 @@
   - Performance Comparison on Benchmark Dataset
     - [ISEAR](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/ISEAR-(International-Survey-on-Emotion-Antecedents-and-Reactions))
     - [SamEval 2018](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SamEval-2018-Task-1:-Affect-in-Tweets)
-    - SamEval 2019 - Pending
+    - SamEval 2019 - ⏰ Pending
 - [Research Objective / Question](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Research-Objectives)
