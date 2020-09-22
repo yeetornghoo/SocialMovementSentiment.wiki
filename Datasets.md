@@ -12,6 +12,6 @@ Secondary dataset download from internet, it can be used to train the model for 
 - https://opendata.minneapolismn.gov/datasets/police-incidents-2020
 
 ## Benchmark Dataset
-https://github.com/PoorvaRane/Emotion-Detector/blob/master/ISEAR.csv
-https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SamEval-2018-Task-1:-Affect-in-Tweets
-https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SamEval-2019-Task-3:-EmoContext:-Contextual-Emotion-Detection-in-Text
+- [ISEAR](https://github.com/PoorvaRane/Emotion-Detector/blob/master/ISEAR.csv)
+- [SamEval 2018 - Task 1](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SamEval-2018-Task-1:-Affect-in-Tweets)
+- [SamEval 2019 - Task3](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SamEval-2019-Task-3:-EmoContext:-Contextual-Emotion-Detection-in-Text)
