@@ -101,7 +101,7 @@ Following 2 images are the 2 combined charts, each of the chart has 6 sub charts
     - __DepecheMood++__ top 3 moods: `surprise`, `anger`, and `joy`
 - According to James M. Jasper's [The Emotions of Protest: Affective and Reactive Emotions in and around Social Movements, page 407, Table II](https://sci-hub.tw/10.2307/684696). Following are the example of the "Emotions by Social Setting" suggested by him.
   - Inside the Movement
-    - `Anger`, `Outrage`, indignation over government actions
+    - `Anger`, `Outrage`, `indignation` over government actions
     - reactions to movement demands,
     - responses of media.
   - Outside the Movement
