@@ -13,7 +13,7 @@ Secondary dataset download from internet, it can be used to train the model for 
 
 ## Benchmark Dataset
 - ISEAR (International Survey on Emotion Antecedents and Reactions) [link 1](http://www.affective-sciences.org/researchmaterial), [Link 2](https://github.com/PoorvaRane/Emotion-Detector/blob/master/ISEAR.csv)
-  - 2020 - [GoEmotions: A Dataset of Fine-Grained Emotions](https://arxiv.org/abs/2005.00547)
+  - 2020 - [GoEmotions: A Dataset of Fine-Grained Emotions](https://www.aclweb.org/anthology/2020.acl-main.372.pdf)
   - 2020 - [Measuring Emotions in the COVID-19 Real World Worry Dataset](https://arxiv.org/abs/2004.04225)
   - 2020 - [What Sparks Joy: The AffectVec Emotion Database](https://dl.acm.org/doi/abs/10.1145/3366423.3380068)
   - 2019 - [Emotions in texts](https://pubs.ascee.org/index.php/businta/article/view/256)
