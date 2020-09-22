@@ -101,16 +101,19 @@ Following 2 images are the 2 combined charts, each of the chart has 6 sub charts
     - __DepecheMood++__ top 3 moods: `surprise`, `anger`, and `joy`
 - According to James M. Jasper's [The Emotions of Protest: Affective and Reactive Emotions in and around Social Movements, page 407, Table II](https://sci-hub.tw/10.2307/684696). Following are the example of the "Emotions by Social Setting" suggested by him.
   - Inside the Movement
-    - `Anger`, `Outrage`, `indignation` over government actions
-    - reactions to movement demands,
-    - responses of media.
+    - `Anger`, `Outrage`, `indignation` over government actions, reactions to movement demands, responses of media.
   - Outside the Movement
-    - `Shock` at loved one's death. 
-    - Information `Anger` at government decision. 
+    - `Shock` at loved one's death information ot `Anger` at government decision. 
     - `Outrage` at plans for nuclear plant. 
     - `Indignation` over siting of waste dump.
     - `Resignation` over government inaction.
 
 ❓ To discuss with Dr Ridzwan, is __NRC__ or __DepecheMood++__ is better?
-
+If we use
+- NRC
+  - Original Mood Set will show large number of `trust`
+  - Combine Mood set will ignore the `trust`
+- DepecheMood++
+  - Original or Combined Mood Set will show large number `inspired` or `surprise`
+  - `inspired` or `surprise` is too large until the other mood become less obvious.
 
