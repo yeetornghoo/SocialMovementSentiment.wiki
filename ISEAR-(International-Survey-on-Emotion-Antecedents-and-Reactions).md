@@ -14,7 +14,7 @@ Repository Folder: dataset/ISEAR
    - Labelled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/ISEAR/04-post-sentiment-False-ISEAR.txt)
 
 ## Assessment
-
+Table below shows the number of tweets classified the mood by using the lexicon libaries. It is not not confusion matrix (matched mood).
 | ISEAR | NRC | DepecheMood++ | Emo SenticNet |
 | ------------- | ------------- | ------------- | ------------- |
 | anger (1079) | anger (590) | angry (382) | anger (1) |
