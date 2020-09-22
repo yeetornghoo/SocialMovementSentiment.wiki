@@ -16,7 +16,7 @@
 - Cross Check Secondary Data
 - [Research Objective / Question](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Research-Objectives)
 
-***
+*****
 
 ### 18 Aug 2020
 - To understand more about the data (Down to by hours). Due to the the incident (Death of George Floyd) and Start of Riot very near, might not able to see any meaning full information in such short period of time.
