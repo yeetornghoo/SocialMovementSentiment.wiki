@@ -56,7 +56,7 @@ Following 2 charts show all tweets collected, from 1st April to end of July 2020
 ##### b. Count
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc/lineplot/count_lineplot_by_day_linear.png)
 
-### Conclusion
+### Discussion
 By comparing the all 6 images above to find out if the Intensity Score or Tweet Count is better. Since both has not obvious different but however the intensity score can bring out more information on July's Spike. __Intensity Score__ is recommended to be used. ❓ To discuss with Dr. Ridzwan, it's ok to use Intensity Score. Currently I just sum the score for each words. 
 
 ## 2. NRC or Depechemood++ Lexicon Library Comparison
@@ -91,23 +91,22 @@ Following 2 images are the 2 combined charts, each of the chart has 6 sub charts
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/individual/dpm/kdeplot/score_kdeplot_by_day_by_period_facetgrid.png)
 
 
-### Conclusion
+### Discussion
 - As mentioned above, the outcome of the mood from the tweets by using 2 different libraries are quite different.
-  - __NRC__: `joy`, `fear`, and `anger`
-  - __DepecheMood++__: `surprise`, `anger`, and `disgust`
+  - __NRC__ top 3 moods: `fear`, `joy`, and (`sadness` or `anger`)
+  - __DepecheMood++__ top 3 moods: `surprise`, `anger`, and `joy`
 - According to James M. Jasper's [The Emotions of Protest: Affective and Reactive Emotions in and around Social Movements, page 407, Table II](https://sci-hub.tw/10.2307/684696). Following are the example of the "Emotions by Social Setting" suggested by him.
-  - Inside the Momement
+  - Inside the Movement
     - `Anger`, `Outrage`, indignation over government actions
     - reactions to movement demands,
     - responses of media.
-  - Outside the Momement
+  - Outside the Movement
     - `Shock` at loved one's death. 
     - Information `Anger` at government decision. 
     - Outrage at plans for nuclear plant. 
     - Indignation over siting of waste dump.
     -  Resignation over government inaction.
-- High number of `joy` tweets by using __NRC__. Have a quick checked on the data, it seems like some of them are just simple expression and some seems like sarcasm
-- For __DepecheMood++__ seem like the `surprise` tweets quite high but the 2nd and 3rd are quite close to each other. \
+
 ❓ To discuss with Dr Ridzwan, is __NRC__ or __DepecheMood++__ is better? Can use NRC but ignore `joy`
 
 
