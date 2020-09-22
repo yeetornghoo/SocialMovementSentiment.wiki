@@ -1,4 +1,4 @@
-## 25 May 2020
+### 25 May 2020
 - [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
   - Already Implemented the data cleaning and NLP steps
     - Combine Lemmatized word and standard word - because it check by Lexicon word, so extra word as long as not in the lexicon should not be a problem
