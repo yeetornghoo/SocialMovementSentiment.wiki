@@ -27,3 +27,4 @@ by end of the steps above, the dataframe will have
 * "text": Original Tweet
 * "tweet_text": Tokenized Cleaned Tweets
 * "lemma_tweet_text": Tokenized Cleaned, Lemmataized Tweets
+* ⚠️ During Sentiment Labelling for Lexicon, I used both standard form and lemmatized form.
