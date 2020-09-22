@@ -14,7 +14,7 @@ eg. /dataset/blm_minesota/0_process.py
 * Replace word. For example He's to He is, Don't to Do not
 * Remove @USERNAME
 * Remove # and Split Hashtag by Upper Case (e.g. "ILoveYou" to "I Love You")
-* Replace Emoji to String
+* Replace Emoji to String (⚠️ No further action on it)
 * Saved outcome /dataset/blm_minesota/02-post-cleaning-dataset.csv
 #### Step 4:
 * Tokenized "tweet_text"
