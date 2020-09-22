@@ -31,16 +31,16 @@ The dataset is classified by the Lexicon Libraries NRC and DepecheMood++. Below 
 ## 1. Intensity Score or Tweet Count
 This section will compare the outcome for the classification result either the intensity score or the number of tweet count better? In order to look into this topic, the dataset will be look into it from different angles.
 
-#### 1.1. Smaller Data range
-Following 2 charts only show the data from smaller date range. This date range is few days before and after the death of George Floyd.
-Observation
-- `joy` is higher in count compare to intensity score
+#### 1.1. Smaller Data Range (Linear) 
+Following 2 charts only show the data from smaller date range. This date range is few days before and after the death of George Floyd. Following are few interesting observations.
+- `joy` is higher in __count__ 
+- `sadness` and `anger` are closer in __Intensity Score__
 ##### a. Intensity Score
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc/lineplot/score_lineplot_by_day_by_period_linear.png)
 ##### b. Count
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc/lineplot/count_lineplot_by_day_by_period_linear.png)
 
-#### 1.2. 25 May to 05 June 2020 (Log)
+#### 1.2. Smaller Data Range (Logarithm) 
 Same date range but in __logarithm__ view. No obvious different
 ##### a. Intensity Score
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc/lineplot/score_lineplot_by_day_by_period_log.png)
@@ -48,6 +48,7 @@ Same date range but in __logarithm__ view. No obvious different
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc/lineplot/count_lineplot_by_day_by_period_log.png)
 
 #### 1.3. All Dates
+Following 2 charts show all tweets collected, from 1st April to end of July 2020.
 ##### a. Intensity Score
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc/lineplot/score_lineplot_by_day_linear.png)
 ##### b. Count
