@@ -1,9 +1,10 @@
+## Dataset Detail
 Task Page: https://competitions.codalab.org/competitions/17751 \
 Dataset: http://saifmohammad.com/WebDocs/AIT-2018/AIT2018-DATA/SemEval2018-Task1-all-data.zip \
 Dataset Size: 7,102 Records \
 Repository Folder: [dataset/SemEval2018_Task1](https://github.com/yeetornghoo/SocialMovementSentiment/tree/master/dataset/SemEval2018_Task1)
 
-### Data Cleaning and NLP Tasks
+## Data Cleaning and NLP Tasks
 1. [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
    - Filtered by only english - [01-post-translate-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SemEval2018_Task1/01-post-translate-dataset.csv) (7,025 records)
    - Cleaned Tweets - [02-post-cleaning-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SemEval2018_Task1/02-post-cleaning-dataset.csv) 
@@ -13,10 +14,9 @@ Repository Folder: [dataset/SemEval2018_Task1](https://github.com/yeetornghoo/So
    - Labelled With Standard Sentiment Mode - [04-post-sentiment-True-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SemEval2018_Task1/04-post-sentiment-True-dataset.csv)
    - Labelled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SemEval2018_Task1/04-post-sentiment-False-dataset.csv)
 
-# Sentiment Result
-Tables below are the result of the comparison of the SamEval 2018 dataset (with Label) and the Sentiment Result classified by Python code to compare the accuracy
+## Assessment
 
-| Mood | NRC| DepecheMood++ | Emo SenticMood |
+| SamEval 2018 | NRC| DepecheMood++ | Emo SenticMood |
 | ------------- | ------------- | ------------- | ------------- |
 | anger | 49.94% (834/1670) | 9.10% (152/1670) | 0.06% (1/1670) |
 | fear | 42.50% (947/2228) |  2.87% (64/2228)  | 0.54% (12/2228)  |
@@ -24,6 +24,13 @@ Tables below are the result of the comparison of the SamEval 2018 dataset (with 
 | sadness | 52.73% (802/1521) | 3.16% (48/1521) | 2.69% (41/1521) |
 | **Total Match** | **3739** | **292** | **1508** |
 
-# Discussion
-* NRC has better accuracy compares to other
-* But NRC only got approximately average 50% accuracy
+### SamEval 2018 Versus NRC
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SemEval2018_Task1/img/bar_sameval2018_vs_nrc.png)
+
+### SamEval 2018 Versus DepecheMood++
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SemEval2018_Task1/img/bar_sameval2018_vs_dpm.png)
+
+### SamEval 2018 Versus Emo SenticNet
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SemEval2018_Task1/img/bar_sameval2018_vs_esn.png)
+
+## References / Citation
