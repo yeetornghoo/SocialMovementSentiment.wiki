@@ -29,10 +29,12 @@ Following line chart shows the number of tweets by day. The higher peak is appro
 The dataset is classified by the Lexicon Libraries NRC and DepecheMood++. Below are the several method to compare the results
 
 ## 1. Intensity Score or Tweet Count
-This section will compare the outcome for the classification result either the intensity score or the number of tweet count better? Following diagram.
+This section will compare the outcome for the classification result either the intensity score or the number of tweet count better? In order to look into this topic, the dataset will be look into it from different angles.
 
-#### 1.1. 25 May to 05 June 2020
-`joy` is higher in count compare to intensity score
+#### 1.1. Smaller Data range
+Following 2 charts only show the data from smaller date range. This date range is few days before and after the death of George Floyd.
+Observation
+- `joy` is higher in count compare to intensity score
 ##### a. Intensity Score
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc/lineplot/score_lineplot_by_day_by_period_linear.png)
 ##### b. Count
