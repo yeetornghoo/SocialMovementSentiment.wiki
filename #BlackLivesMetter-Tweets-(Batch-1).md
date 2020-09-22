@@ -86,9 +86,9 @@ Following 2 images are the 2 combined charts, each of the chart has 6 sub charts
 
 #### 2.4. Individual Lexicon Own the Mood Set (By Mood)
 ##### a. NRC
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/individual/nrc/kdeplot/score_kdeplot_by_day_facetgrid.png) 
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/individual/nrc/kdeplot/score_kdeplot_by_day_by_period_facetgrid.png) 
 ##### a. DepecheMood++
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/individual/dpm/kdeplot/score_kdeplot_by_day_facetgrid.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/individual/dpm/kdeplot/score_kdeplot_by_day_by_period_facetgrid.png)
 
 
 ### Conclusion
