@@ -9,3 +9,4 @@
   - Refer to [Sample Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-1)) to discuss following
     - To determine the sentiment mood by __Intensity Score__ or __Tweet Count__
     - __NRC__ or __DepecheMood++__
+- To confirm the [Research Objective / Question](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Research-Objectives)
