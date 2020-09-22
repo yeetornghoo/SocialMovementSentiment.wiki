@@ -29,18 +29,18 @@ This section will compare the outcome for the classification result either the i
 
 #### 1.1. 25 May to 05 June 2020
 Following 2 diagrams are focus on the time from 25 May to 05 June. First image is the line chart by using Intensity Score and the second image is the tweet count as Y-Axis. By comparing both image, bascially is has not much obviously different between these two images.
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/lineplot/nrc/score_lineplot_by_day_by_period_linear.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/lineplot/nrc/count_lineplot_by_day_by_period_linear.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc/lineplot/score_lineplot_by_day_by_period_linear.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc/lineplot/count_lineplot_by_day_by_period_linear.png)
 
 #### 1.2. 25 May to 05 June 2020 (Log)
 Same date range but in __logarithm__ view. No obvious different
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/lineplot/nrc/score_lineplot_by_day_by_period_log.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/lineplot/nrc/count_lineplot_by_day_by_period_log.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc/lineplot/score_lineplot_by_day_by_period_log.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc/lineplot/count_lineplot_by_day_by_period_log.png)
 
 #### 1.3. All Dates
 Following images are using the full date range collected (April to end of July). Just like the results from above, the outcome from both are not obvious, however if we look at the __July spike, the first image (Intensity Score) is higher. We can assumed that the intensity score can bring out the depth of the sentiment more compare to just number of count__
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/lineplot/nrc/score_lineplot_by_day_linear.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/lineplot/nrc/count_lineplot_by_day_linear.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc/lineplot/score_lineplot_by_day_linear.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc/lineplot/count_lineplot_by_day_linear.png)
 
 ### Conclusion
 By comparing the all 6 images above to find out if the Intensity Score or Tweet Count is better. Since both has not obvious different but however the intensity score can bring out more information on July's Spike. __Intensity Score__ is recommended to be used. \
@@ -52,17 +52,17 @@ This section will use the intensity score to assess the result. Following images
 
 #### 2.1. Standardized the Mood Set (One Chart)
 Due to each libraries have it own set of Mood Set, in order to have better comparison, the mood set is combined to make it has the same ([See Here](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Grained-Sentiment-Classification-By-Lexicon)). By comparing the both images (1st NRC, 2nd Depechemood++). We noticed that the __NRC__ top 3 moods are `joy`, `fear`, and `anger`. However, DepecheMood++ top 3 moods are `surprise`, `anger`, `disgust`
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/kdeplot/nrc/score_kdeplot_by_day_by_period.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/kdeplot/dpm/score_kdeplot_by_day_by_period.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc/kdeplot/score_kdeplot_by_day_by_period.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/dpm/kdeplot/score_kdeplot_by_day_by_period.png)
 
 #### 2.2. Standardized the Mood Set (By Mood)
 Similair to the chart above, this time we split the chart by mood to see the trend for each mood
 By comparing the both images (1st NRC, 2nd Depechemood++). We noticed that the __NRC__ top 3 moods are `joy`, `fear`, and `anger`. However, DepecheMood++ top 3 moods are `surprise`, `anger`, `disgust`
 
 ##### a. NRC
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/kdeplot/nrc/score_kdeplot_by_day_facetgrid.png) 
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc/kdeplot/nscore_kdeplot_by_day_facetgrid.png) 
 ##### a. DepecheMood++
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/kdeplot/dpm/score_kdeplot_by_day_facetgrid.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/dpm/kdeplot/score_kdeplot_by_day_facetgrid.png)
 
 ### Conclusion
 - As mentioned above, the outcome of the mood from the tweets by using 2 different libraries are quite different.
@@ -90,12 +90,12 @@ This Tweets assessment is done by using NRC and Depechemood++. Each of the Lexic
 #### NRC (April to July)
 Following 2 images are the mood trend for NRC, one is the standard mood set and another one in original mood set. 
 ##### a. Individual
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/individual/kdeplot/nrc/score_kdeplot_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/individual/nrc/kdeplot/score_kdeplot_by_day.png)
 ##### b. Standard
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/kdeplot/nrc/score_kdeplot_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc/kdeplot/score_kdeplot_by_day.png)
 #### NRC (23 May to 05 June)
 Following 2 images are the mood trend for NRC, one is the standard mood set and another one in original mood set. 
 ##### a. Individual
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/individual/kdeplot/nrc/score_kdeplot_by_day_by_period.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/individual/nrc/kdeplot/score_kdeplot_by_day_by_period.png)
 ##### b. Standard
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/kdeplot/nrc/score_kdeplot_by_day_by_period.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/standard/nrc/kdeplot/score_kdeplot_by_day_by_period.png)
