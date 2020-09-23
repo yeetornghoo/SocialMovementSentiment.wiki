@@ -3,4 +3,5 @@
 ### Option 2 - Riot Emotion Descriptive
 
 ### Option 2 - Riot Sentiment to Predict 
-- [Police Report Case (police calls, cases, accidents)](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/2nd-Dataset)
+- [Saint Paul Crime Incidents](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Secondary-Dataset---Saint-Paul-Crime-Incident-Report)
+- [Minneapolis Police Stops](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Secondary-Dataset-Minneapolis-Police-Stop-Dataset)
