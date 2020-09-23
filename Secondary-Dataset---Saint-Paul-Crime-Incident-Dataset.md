@@ -8,4 +8,4 @@ __Description__: The report contains incidents from Aug 14 2014 through the most
 
 ### Number of Tweets versus Number Police Case Reports
 Black line in the chart below is the number of #BLM tweets and the color lines are the number of police crime report by type.
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/Benchmark/SaintPaulCrimeIncidentDataset/img/lineplot_comparison.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/SecondDataset/SaintPaulCrimeIncident/img/lineplot_comparison.png)
