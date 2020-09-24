@@ -16,19 +16,13 @@ Repository Folder: [dataset/SemEval2018_Task1](https://github.com/yeetornghoo/So
 
 ## Assessment
 Table below shows the number of tweets classified the mood by using the lexicon libaries. It is not not confusion matrix (matched mood).
-| SamEval 2019 | NRC| DepecheMood++ | Emo SenticMood |
+| SamEval 2018 | NRC| DepecheMood++ | Emo SenticMood |
 | ------------- | ------------- | ------------- | ------------- |
-| anger (5497) | anger (2296) | 9.10% (152/1670) | 0.06% (1/1670) |
-| happy (4210) | joy (5920) |  2.87% (64/2228)  | 0.54% (12/2228)  |
-| sad (5449) | sadness (3734) | 1.76% (28/1593) | 91.27% (1454/1593) |
-| others (14869) |  | 3.16% (48/1521) | 2.69% (41/1521) |
-|  | anticipation (2576) |  |  |
-|  | disgust   568 |  |  |
-|  | fear  1083 |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-
+| anger | 49.94% (834/1670) | 9.10% (152/1670) | 0.06% (1/1670) |
+| fear | 42.50% (947/2228) |  2.87% (64/2228)  | 0.54% (12/2228)  |
+| joy | 72.37% (1153/1593) | 1.76% (28/1593) | 91.27% (1454/1593) |
+| sadness | 52.73% (802/1521) | 3.16% (48/1521) | 2.69% (41/1521) |
+| **Total Match** | **3739** | **292** | **1508** |
 
 ### SamEval 2018 Versus NRC
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SamEval2019_Task3/img/bar_sameval2019_vs_nrc.png)
