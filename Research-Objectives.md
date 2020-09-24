@@ -1,4 +1,5 @@
 ### Option 1 - Riot Cycle Prediction by Sentiment Mood
+- [Preliminary Assessment](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-1))
 
 ### Option 2 - Riot Emotion Descriptive
 
