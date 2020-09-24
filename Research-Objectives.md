@@ -7,4 +7,4 @@
 - [Minneapolis Police Stops](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Secondary-Dataset:-Minneapolis-Police-Stops-Dataset)
 - [Minneapolis Police Use Of Force](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Secondary-Dataset:-Minneapolis-Police-Use-of-Force)
 - [Minneapolis Shots Fired](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Secondary-Dataset:-Minneapolis-Shots-Fired)
-- [Saint Paul Crime Incidents](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Secondary-Dataset---Saint-Paul-Crime-Incident-Report)
+- [Saint Paul Crime Incidents](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Secondary-Dataset:--Saint-Paul-Crime-Incidents)
