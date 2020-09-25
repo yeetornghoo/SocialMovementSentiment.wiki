@@ -117,3 +117,12 @@ If we use
   - Original or Combined Mood Set will show large number `inspired` or `surprise`
   - `inspired` or `surprise` is too large until the other mood become less obvious.
 
+# WordClouds
+### Adjective
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/wordcloud/adj_wordclould.png)
+### Noun
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/wordcloud/noun_wordclould.png)
+### Propn
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/wordcloud/propn_wordclould.png)
+### Verb
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/wordcloud/verb_wordclould.png)
