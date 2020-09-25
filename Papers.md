@@ -30,6 +30,7 @@
 * 2016.1 - [Comparison of Emotion Lexicons](https://ieeexplore.ieee.org/document/7753440)
 * 2016.2 - [The Emotions of Protest: Affective and Reactive Emotions in and around Social Movements](https://sci-hub.tw/10.2307/684696)
 * 2016.3 - [Social Media Participation in an Activist Movement for Racial Equality](http://www.munmund.net/pubs/BLM_ICWSM16.pdf) 💡
+* 2016.4 - [Modeling Precursors for Event Forecasting via Nested Multi-Instance Learning](https://www.kdd.org/kdd2016/papers/files/rfp1131-ningA.pdf) 💡
 
 ## 2015
 * 2015.1 - [Computational Approach to Detecting and Predicting Occupy Protest Events](https://sci-hub.tw/10.1109/iiki.2015.28): GDELT
