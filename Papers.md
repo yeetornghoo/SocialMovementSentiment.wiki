@@ -1,3 +1,7 @@
+💡: To Read, 👍: Good
+
+***
+
 ## 2020
 * 2020.1 - [Online Social Media Interaction and Offline Protest Movement: Patterns in 2019 Hong Kong](https://ieeexplore.ieee.org/document/9181329)
 * 2020.2 - [Location based Human Behaviour Analysis on Products or Events](https://sci-hub.tw/https://ieeexplore.ieee.org/document/9155869)
@@ -31,6 +35,7 @@
 
 ## 2013
 * 2013.1 - [Emotions of Protest](https://www.researchgate.net/publication/270876523_Emotions_of_Protest)
+* 2013.2 - [The Digital Evolution of Occupy Wall Street](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3667169/) 💡
 
 ## 2012
 * 2012.1 - [#Emotional tweets](https://www.aclweb.org/anthology/S12-1033.pdf)
