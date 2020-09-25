@@ -21,6 +21,7 @@
 * 2018.1 - [An Approach Towards Identification and Prevention of Riots by Analysis of Social Media Posts in Real-Time](https://sci-hub.tw/10.1109/confluence.2018.8442714): NLP, Sentiment (Positive/Negative)
 * 2018.2 - [Forecasting Civil Unrest Using Social Media and Protest Participation Theory](https://sci-hub.tw/10.1109/tcss.2017.2763128): GDELT
 * 2018.3 - [Social pressure analysis of local events using social media data](https://sci-hub.tw/https://ieeexplore.ieee.org/document/8374751): LDA
+* 2018.4 - [March with and Without Feet: The Talking About Protests and Beyond](https://link.springer.com/chapter/10.1007/978-3-030-01129-1_9) 💡
 
 ## 2017
 * 2017.1 - [Identifying Emotions in Social Media: Comparison of Word-Emotion Lexicons](https://www.researchgate.net/publication/317688084_Identifying_Emotions_in_Social_Media_Comparison_of_Word-Emotion_Lexicons)
