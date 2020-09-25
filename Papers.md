@@ -1,4 +1,4 @@
-💡: To Read, ✔️:Red, 👍: Read & Good
+💡: To Read | ✔️:Red | 👍: Read & Good
 
 ***
 
