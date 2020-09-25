@@ -117,12 +117,30 @@ If we use
   - Original or Combined Mood Set will show large number `inspired` or `surprise`
   - `inspired` or `surprise` is too large until the other mood become less obvious.
 
-# WordClouds
-### Adjective
+# More Visualization
+## WordClouds
+#### Adjective
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/wordcloud/adj_wordclould.png)
-### Noun
+#### Noun
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/wordcloud/noun_wordclould.png)
-### Propn
+#### Propn
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/wordcloud/propn_wordclould.png)
-### Verb
+#### Verb
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/wordcloud/verb_wordclould.png)
+## NRC Contour By Mood
+### Anger
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/individual/nrc/kdeplot/count_kdeplot_by_day_by_period_anger.png)
+### Disgust
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/individual/nrc/kdeplot/count_kdeplot_by_day_by_period_disgust.png)
+### Fear
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/individual/nrc/kdeplot/count_kdeplot_by_day_by_period_fear.png)
+### Joy
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/individual/nrc/kdeplot/count_kdeplot_by_day_by_period_joy.png)
+### Sadness
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/individual/nrc/kdeplot/count_kdeplot_by_day_by_period_sadness.png)
+### Surprise
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/individual/nrc/kdeplot/count_kdeplot_by_day_by_period_surprise.png)
+
+
+### Trust
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/individual/nrc/kdeplot/count_kdeplot_by_day_by_period_trust.png)
