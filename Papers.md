@@ -39,6 +39,8 @@
 ## 2013
 * 2013.1 - [Emotions of Protest](https://www.researchgate.net/publication/270876523_Emotions_of_Protest)
 * 2013.2 - [The Digital Evolution of Occupy Wall Street](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3667169/) 💡
+* 2013.3 - [The social psychology of protest](https://journals.sagepub.com/doi/abs/10.1177/0011392113479314) 💡
+* 2013.4 - [The Political Psychology of Protest](https://doi.org/10.1027/1016-9040/a000156) 💡
 
 ## 2012
 * 2012.1 - [#Emotional tweets](https://www.aclweb.org/anthology/S12-1033.pdf)
