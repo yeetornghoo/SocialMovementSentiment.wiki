@@ -10,7 +10,7 @@
 * 2019.5 - [Twitter Data for Predicting Election Results: Insights from Emotion Classification](https://sci-hub.tw/https://ieeexplore.ieee.org/document/8664560)
 * 2019.6 - [Word-Level Emotion Embedding Based on Semi-Supervised Learning for Emotional Classification in Dialogue](https://sci-hub.tw/10.1109/bigcomp.2019.8679196)
 * 2019.7 - [Sentiment Analysis and Emotion Extraction: A Review of Research Paradigm](https://sci-hub.tw/10.1109/icasert.2019.8934654)
-* 2019.8 - 👍 [Activism via attention: interpretable spatiotemporal learning to forecast protest activities](https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-019-0183-y)
+* 2019.8 - [Activism via attention: interpretable spatiotemporal learning to forecast protest activities] 👍(https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-019-0183-y)
 * 2019.9 - [A scalable machine learning approach for measuring violent and peaceful forms of political protest participation with social media data](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6424401/)
 
 ## 2018
