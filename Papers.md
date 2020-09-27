@@ -36,6 +36,9 @@
 * 2015.1 - [Computational Approach to Detecting and Predicting Occupy Protest Events](https://sci-hub.tw/10.1109/iiki.2015.28): GDELT
 * 2015.2 - [Metaheuristic algorithms for feature selection in sentiment analysis](https://sci-hub.tw/10.1109/sai.2015.7237148): `feature selection` `sentiment`
 
+## 2014
+* 2014.1 - [Using publicly visible social media to build detailed forecasts of civil unrest](https://security-informatics.springeropen.com/articles/10.1186/s13388-014-0004-6)
+
 ## 2013
 * 2013.1 - [Emotions of Protest](https://www.researchgate.net/publication/270876523_Emotions_of_Protest)
 * 2013.2 - [The Digital Evolution of Occupy Wall Street](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3667169/) 💡
