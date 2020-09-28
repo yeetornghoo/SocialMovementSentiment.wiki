@@ -61,4 +61,4 @@
 * 2020.1 - [What Students Are Saying About the George Floyd Protests](https://www.nytimes.com/2020/06/04/learning/what-students-are-saying-about-the-george-floyd-protests.html): `Anger`, `Fear`, `Disgust` and `Heartbreak`
 
 # 1998
-* 2020.1 - [The Emotions of Protest: Affective and Reactive Emotions In and Around Social Movements](https://www.researchgate.net/profile/James_Jasper/publication/237132185_The_Emotions_of_Protest_Affective_and_Reactive_Emotions_In_and_Around_Social_Movements/links/5a203373aca272142634325f/The-Emotions-of-Protest-Affective-and-Reactive-Emotions-In-and-Around-Social-Movements.pdf)
+* 2020.1 - [The Emotions of Protest: Affective and Reactive Emotions In and Around Social Movements](https://link.springer.com/article/10.1023/A:1022175308081)
