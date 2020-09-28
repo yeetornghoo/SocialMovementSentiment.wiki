@@ -52,13 +52,7 @@
 ## 2012
 * 2012.1 - [#Emotional tweets](https://www.aclweb.org/anthology/S12-1033.pdf)
 
-
-***
-
-# Psychology & Social Science
-
-## 2020
-* 2020.1 - [What Students Are Saying About the George Floyd Protests](https://www.nytimes.com/2020/06/04/learning/what-students-are-saying-about-the-george-floyd-protests.html): `Anger`, `Fear`, `Disgust` and `Heartbreak`
-
 # 1998
 * 2020.1 - [The Emotions of Protest: Affective and Reactive Emotions In and Around Social Movements](https://link.springer.com/article/10.1023/A:1022175308081)
+  - There would be no social movement, if we did not have emotion responses to the development near or far. Some time the emotion is strong enough for the people to search out the protest group by their own.
+
