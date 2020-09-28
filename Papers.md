@@ -22,6 +22,7 @@
 * 2018.2 - [Forecasting Civil Unrest Using Social Media and Protest Participation Theory](https://sci-hub.tw/10.1109/tcss.2017.2763128): GDELT
 * 2018.3 - [Social pressure analysis of local events using social media data](https://sci-hub.tw/https://ieeexplore.ieee.org/document/8374751): LDA
 * 2018.4 - [March with and Without Feet: The Talking About Protests and Beyond](https://link.springer.com/chapter/10.1007/978-3-030-01129-1_9) 💡
+* 2018.5 - [敬畏感的情绪成分分析：基于社交网络的文本挖掘](https://osf.io/mdw46/)
 
 ## 2017
 * 2017.1 - [Identifying Emotions in Social Media: Comparison of Word-Emotion Lexicons](https://www.researchgate.net/publication/317688084_Identifying_Emotions_in_Social_Media_Comparison_of_Word-Emotion_Lexicons)
@@ -56,3 +57,6 @@
 * 1998.1 - [The Emotions of Protest: Affective and Reactive Emotions In and Around Social Movements](https://link.springer.com/article/10.1023/A:1022175308081)
   - There would be no social movement, if we did not have emotion responses to the development near or far. Some time the emotion is strong enough for the people to search out the protest group by their own.
 
+
+
+https://osf.io/tpuw3/download
