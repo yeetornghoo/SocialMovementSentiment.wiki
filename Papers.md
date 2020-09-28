@@ -51,3 +51,10 @@
 
 ## 2012
 * 2012.1 - [#Emotional tweets](https://www.aclweb.org/anthology/S12-1033.pdf)
+
+
+***
+
+# Psychology & Social Science
+
+* 2020.1 - [What Students Are Saying About the George Floyd Protests](https://www.nytimes.com/2020/06/04/learning/what-students-are-saying-about-the-george-floyd-protests.html): `Anger`, `Fear`, `Disgust` and `Heartbreak`
