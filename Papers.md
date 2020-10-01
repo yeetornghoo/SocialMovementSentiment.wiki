@@ -26,6 +26,7 @@
 * 2018.5 - [敬畏感的情绪成分分析：基于社交网络的文本挖掘](https://osf.io/mdw46/)
 * 2018.6 - [On the Public Perception of Police Forces in Riot Events The Role of Emotions in Three Major Social Networks During the 2017 G20 Riots
 March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf)
+* 2018.7 - [On the Public Perception of Police Forces in Riot Events](https://www.scitepress.org/Papers/2018/67633/67633.pdf) 👍
 
 ## 2017
 * 2017.1 - [Identifying Emotions in Social Media: Comparison of Word-Emotion Lexicons](https://www.researchgate.net/publication/317688084_Identifying_Emotions_in_Social_Media_Comparison_of_Word-Emotion_Lexicons)
