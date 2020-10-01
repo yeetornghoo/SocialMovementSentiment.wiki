@@ -16,6 +16,7 @@
 * 2019.7 - [Sentiment Analysis and Emotion Extraction: A Review of Research Paradigm](https://sci-hub.tw/10.1109/icasert.2019.8934654)
 * 2019.8 - [Activism via attention: interpretable spatiotemporal learning to forecast protest activities](https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-019-0183-y) 👍
 * 2019.9 - [A scalable machine learning approach for measuring violent and peaceful forms of political protest participation with social media data](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6424401/)
+* 2019.10 - [An analysis of emotion-exchange motifs in multiplex networks during emergency events](https://link.springer.com/article/10.1007/s41109-019-0115-6)
 
 ## 2018
 * 2018.1 - [An Approach Towards Identification and Prevention of Riots by Analysis of Social Media Posts in Real-Time](https://sci-hub.tw/10.1109/confluence.2018.8442714): NLP, Sentiment (Positive/Negative)
