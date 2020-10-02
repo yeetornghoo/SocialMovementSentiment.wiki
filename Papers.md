@@ -79,8 +79,12 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf)
   - There would be no social movement, if we did not have emotion responses to the development near or far. Some time the emotion is strong enough for the people to search out the protest group by their own.
 
 
+## 1969
+* 1969.1 - [phases of civil disturbance characteristics and problems](https://apps.dtic.mil/dtic/tr/fulltext/u2/689461.pdf)
+
 
 ***
 
 # References
 * [Social Movement Analysis: MAP of Change](https://medium.com/delapierced/social-movement-analysis-map-of-change-b0a3dcf96b4f)
+* [Riots, Police, and ending the Crisis Cycle](https://medium.com/age-of-awareness/riots-police-and-ending-the-crisis-cycle-7ef053f83f4a)
