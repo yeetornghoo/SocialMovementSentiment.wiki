@@ -69,6 +69,8 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf)
 ## 2011
 * 2011.1 - [Emotions and Social Movements: Twenty Years of Theory and Research](https://www.researchgate.net/publication/228173908_Emotions_and_Social_Movements_Twenty_Years_of_Theory_and_Research) 💡
 
+# 2006
+* 2006.1 - [Emotions and Social Movements ](https://link.springer.com/content/pdf/10.1007/978-0-387-30715-2_27.pdf) 👍
 
 ## 1998
 * 1998.1 - [The Emotions of Protest: Affective and Reactive Emotions In and Around Social Movements](https://link.springer.com/article/10.1023/A:1022175308081)
