@@ -31,6 +31,7 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf)
 * 2018.7 - [On the Public Perception of Police Forces in Riot Events](https://www.scitepress.org/Papers/2018/67633/67633.pdf) 💡
 * 2018.8 - [CARER: Contextualized Affect Representations for Emotion Recognition](https://www.aclweb.org/anthology/D18-1404/)
 * 2018.9 - [Emotions in everyday life during social movements: Prospective predictions of mental health](https://www.researchgate.net/publication/316861734_Emotions_in_everyday_life_during_social_movements_Prospective_predictions_of_mental_health)
+* 2018.10 - [Emotions in Social Movements](https://www.researchgate.net/publication/323345284_Emotions_in_Social_Movements) 👍
 
 ## 2017
 * 2017.1 - [Identifying Emotions in Social Media: Comparison of Word-Emotion Lexicons](https://www.researchgate.net/publication/317688084_Identifying_Emotions_in_Social_Media_Comparison_of_Word-Emotion_Lexicons)
@@ -63,6 +64,10 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf)
 
 ## 2012
 * 2012.1 - [#Emotional tweets](https://www.aclweb.org/anthology/S12-1033.pdf)
+
+## 2011
+* 2011.1 - [Emotions and Social Movements: Twenty Years of Theory and Research](https://www.researchgate.net/publication/228173908_Emotions_and_Social_Movements_Twenty_Years_of_Theory_and_Research) 💡
+
 
 ## 1998
 * 1998.1 - [The Emotions of Protest: Affective and Reactive Emotions In and Around Social Movements](https://link.springer.com/article/10.1023/A:1022175308081)
