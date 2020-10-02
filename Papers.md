@@ -5,6 +5,7 @@
 ## 2020
 * 2020.1 - [Online Social Media Interaction and Offline Protest Movement: Patterns in 2019 Hong Kong](https://ieeexplore.ieee.org/document/9181329)
 * 2020.2 - [Location based Human Behaviour Analysis on Products or Events](https://sci-hub.tw/https://ieeexplore.ieee.org/document/9155869)
+* 2020.3 - [Social Media and Protest Attitudes During Movement Abeyance: A Study of Hong Kong University Students](https://ijoc.org/index.php/ijoc/article/view/14917/3225)
 
 ## 2019
 * 2019.1 - [Tracking Political Events in Social Media: A Case Study of Hong Kong Protests](https://sci-hub.tw/10.1109/bigdata47090.2019.9006462)
