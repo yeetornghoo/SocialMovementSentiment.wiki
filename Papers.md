@@ -29,6 +29,7 @@
 * 2018.6 - [On the Public Perception of Police Forces in Riot Events The Role of Emotions in Three Major Social Networks During the 2017 G20 Riots
 March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf)
 * 2018.7 - [On the Public Perception of Police Forces in Riot Events](https://www.scitepress.org/Papers/2018/67633/67633.pdf) 💡
+* 2018.8 - [CARER: Contextualized Affect Representations for Emotion Recognition](https://www.aclweb.org/anthology/D18-1404/)
 
 ## 2017
 * 2017.1 - [Identifying Emotions in Social Media: Comparison of Word-Emotion Lexicons](https://www.researchgate.net/publication/317688084_Identifying_Emotions_in_Social_Media_Comparison_of_Word-Emotion_Lexicons)
@@ -40,6 +41,7 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf)
 * 2016.3 - [Social Media Participation in an Activist Movement for Racial Equality](http://www.munmund.net/pubs/BLM_ICWSM16.pdf) 💡
 * 2016.4 - [Modeling Precursors for Event Forecasting via Nested Multi-Instance Learning](https://www.kdd.org/kdd2016/papers/files/rfp1131-ningA.pdf) 💡
 * 2016.5 - [Advancing Fine-Grained Emotion Recognition in Short Text](https://core.ac.uk/download/pdf/148024505.pdf) 💡
+* 2016.6 - [Comparison of emotion lexicons](https://ieeexplore.ieee.org/document/7753440) 💡
 
 ## 2015
 * 2015.1 - [Computational Approach to Detecting and Predicting Occupy Protest Events](https://sci-hub.tw/10.1109/iiki.2015.28): GDELT
