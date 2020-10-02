@@ -36,6 +36,7 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf)
 ## 2017
 * 2017.1 - [Identifying Emotions in Social Media: Comparison of Word-Emotion Lexicons](https://www.researchgate.net/publication/317688084_Identifying_Emotions_in_Social_Media_Comparison_of_Word-Emotion_Lexicons)
 * 2017.2 - [Detecting Bursts in Sentiment-aware Topics from Social Media](https://www.researchgate.net/publication/321190183_Detecting_Bursts_in_Sentiment-aware_Topics_from_Social_Media): `LDA` 💡
+* 2017.3 - [Mood Implications on Social Behaviour in Complex Societies. A Literature Review](https://www.rivisteweb.it/download/article/10.2383/89514) 💡
 
 ## 2016
 * 2016.1 - [Comparison of Emotion Lexicons](https://ieeexplore.ieee.org/document/7753440)
