@@ -78,3 +78,9 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf)
 * 1998.1 - [The Emotions of Protest: Affective and Reactive Emotions In and Around Social Movements](https://link.springer.com/article/10.1023/A:1022175308081)
   - There would be no social movement, if we did not have emotion responses to the development near or far. Some time the emotion is strong enough for the people to search out the protest group by their own.
 
+
+
+***
+
+# References
+* [Social Movement Analysis: MAP of Change](https://medium.com/delapierced/social-movement-analysis-map-of-change-b0a3dcf96b4f)
