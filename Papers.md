@@ -32,12 +32,14 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf)
 
 ## 2017
 * 2017.1 - [Identifying Emotions in Social Media: Comparison of Word-Emotion Lexicons](https://www.researchgate.net/publication/317688084_Identifying_Emotions_in_Social_Media_Comparison_of_Word-Emotion_Lexicons)
+* 2017.2 - [Detecting Bursts in Sentiment-aware Topics from Social Media](https://www.researchgate.net/publication/321190183_Detecting_Bursts_in_Sentiment-aware_Topics_from_Social_Media): `LDA` 💡
 
 ## 2016
 * 2016.1 - [Comparison of Emotion Lexicons](https://ieeexplore.ieee.org/document/7753440)
 * 2016.2 - [The Emotions of Protest: Affective and Reactive Emotions in and around Social Movements](https://sci-hub.tw/10.2307/684696)
 * 2016.3 - [Social Media Participation in an Activist Movement for Racial Equality](http://www.munmund.net/pubs/BLM_ICWSM16.pdf) 💡
 * 2016.4 - [Modeling Precursors for Event Forecasting via Nested Multi-Instance Learning](https://www.kdd.org/kdd2016/papers/files/rfp1131-ningA.pdf) 💡
+* 2016.5 - [Advancing Fine-Grained Emotion Recognition in Short Text](https://core.ac.uk/download/pdf/148024505.pdf) 💡
 
 ## 2015
 * 2015.1 - [Computational Approach to Detecting and Predicting Occupy Protest Events](https://sci-hub.tw/10.1109/iiki.2015.28): GDELT
