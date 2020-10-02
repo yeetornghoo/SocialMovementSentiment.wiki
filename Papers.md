@@ -55,7 +55,6 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf)
 * 2014.1 - [Using publicly visible social media to build detailed forecasts of civil unrest](https://security-informatics.springeropen.com/articles/10.1186/s13388-014-0004-6) 
   - Tweets and find keyword like 'date' or 'location', linear regression to predict the civil unrest date and location.
   - Use tweet and retweets location to predict the location
-  - 
 
 ## 2013
 * 2013.1 - [Emotions of Protest](https://www.researchgate.net/publication/270876523_Emotions_of_Protest)
@@ -69,7 +68,10 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf)
 ## 2011
 * 2011.1 - [Emotions and Social Movements: Twenty Years of Theory and Research](https://www.researchgate.net/publication/228173908_Emotions_and_Social_Movements_Twenty_Years_of_Theory_and_Research) 💡
 
-# 2006
+## 2009
+* 2009.1 - [Four Stages of Social Movements](https://www.ebscohost.com/uploads/imported/thisTopic-dbTopic-1248.pdf) 💡
+
+## 2006
 * 2006.1 - [Emotions and Social Movements ](https://link.springer.com/content/pdf/10.1007/978-0-387-30715-2_27.pdf) 👍
 
 ## 1998
