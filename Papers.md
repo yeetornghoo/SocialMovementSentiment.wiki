@@ -9,7 +9,7 @@
 
 ## 2019
 * 2019.1 - [Tracking Political Events in Social Media: A Case Study of Hong Kong Protests](https://sci-hub.tw/10.1109/bigdata47090.2019.9006462)
-* 2019.2 - [EmoMix: Building an Emotion Lexicon for Compound - Emotion Analysis](https://www.iccs-meeting.org/archive/iccs2019/papers/115360349.pdf): 
+* 2019.2 - [EmoMix: Building an Emotion Lexicon for Compound - Emotion Analysis](https://www.iccs-meeting.org/archive/iccs2019/papers/115360349.pdf)
 * 2019.3 - [Event Triggered Social Media Chatter: A New Modeling Framework](https://sci-hub.tw/10.1109/tcss.2019.2897674)
 * 2019.4 - [Social movement in stages: a reply to Schutziner and Goldberg](https://sci-hub.tw/10.1111/jtsb.12205)
 * 2019.5 - [Twitter Data for Predicting Election Results: Insights from Emotion Classification](https://sci-hub.tw/https://ieeexplore.ieee.org/document/8664560)
@@ -23,9 +23,9 @@
 Similarity and LSTM](http://www.inass.org/2019/2019083114.pdf): `LDA`
 
 ## 2018
-* 2018.1 - [An Approach Towards Identification and Prevention of Riots by Analysis of Social Media Posts in Real-Time](https://sci-hub.tw/10.1109/confluence.2018.8442714): NLP, Sentiment (Positive/Negative)
-* 2018.2 - [Forecasting Civil Unrest Using Social Media and Protest Participation Theory](https://sci-hub.tw/10.1109/tcss.2017.2763128): GDELT
-* 2018.3 - [Social pressure analysis of local events using social media data](https://sci-hub.tw/https://ieeexplore.ieee.org/document/8374751): LDA
+* 2018.1 - [An Approach Towards Identification and Prevention of Riots by Analysis of Social Media Posts in Real-Time](https://sci-hub.tw/10.1109/confluence.2018.8442714): `NLP`, `SA`
+* 2018.2 - [Forecasting Civil Unrest Using Social Media and Protest Participation Theory](https://sci-hub.tw/10.1109/tcss.2017.2763128): `GDELT`
+* 2018.3 - [Social pressure analysis of local events using social media data](https://sci-hub.tw/https://ieeexplore.ieee.org/document/8374751): `LDA`
 * 2018.4 - [March with and Without Feet: The Talking About Protests and Beyond](https://link.springer.com/chapter/10.1007/978-3-030-01129-1_9) 💡
 * 2018.5 - [敬畏感的情绪成分分析：基于社交网络的文本挖掘](https://osf.io/mdw46/)
 * 2018.6 - [On the Public Perception of Police Forces in Riot Events The Role of Emotions in Three Major Social Networks During the 2017 G20 Riots
@@ -49,7 +49,7 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf)
 * 2016.6 - [Comparison of emotion lexicons](https://ieeexplore.ieee.org/document/7753440) 💡
 
 ## 2015
-* 2015.1 - [Computational Approach to Detecting and Predicting Occupy Protest Events](https://sci-hub.tw/10.1109/iiki.2015.28): GDELT
+* 2015.1 - [Computational Approach to Detecting and Predicting Occupy Protest Events](https://sci-hub.tw/10.1109/iiki.2015.28): `GDELT`
 * 2015.2 - [Metaheuristic algorithms for feature selection in sentiment analysis](https://sci-hub.tw/10.1109/sai.2015.7237148): `feature selection` `sentiment`
 * 2015.3 - [Sentiment cascades in the 15M movement](https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-015-0042-4)
 
