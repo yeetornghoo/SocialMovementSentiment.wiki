@@ -20,7 +20,7 @@
 * 2019.10 - [An analysis of emotion-exchange motifs in multiplex networks during emergency events](https://link.springer.com/article/10.1007/s41109-019-0115-6) 👍
 * 2019.11 - [Contesting Austerity: A Comparative Approach to the Cycles of Protest in Portugal and Spain under the Great Recession (2008-2015)](https://www.repository.cam.ac.uk/bitstream/handle/1810/294263/PhD%20Thesis%20TC.pdf?sequence=1)
 * 2019.12 - [Sentiment Analysis of Hotel Reviews Using Latent Dirichlet Allocation, Semantic
-Similarity and LSTM](http://www.inass.org/2019/2019083114.pdf)
+Similarity and LSTM](http://www.inass.org/2019/2019083114.pdf): `LDA`
 
 ## 2018
 * 2018.1 - [An Approach Towards Identification and Prevention of Riots by Analysis of Social Media Posts in Real-Time](https://sci-hub.tw/10.1109/confluence.2018.8442714): NLP, Sentiment (Positive/Negative)
