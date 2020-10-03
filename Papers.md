@@ -85,7 +85,7 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf)
 
 ***
 # Web References
-* [Social Movement Analysis: MAP of Change](https://medium.com/delapierced/social-movement-analysis-map-of-change-b0a3dcf96b4f)
+* [Social Movement Analysis: MAP of Change](https://medium.com/delapierced/social-movement-analysis-map-of-change-b0a3dcf96b4f) 👍
 * [Riots, Police, and ending the Crisis Cycle](https://medium.com/age-of-awareness/riots-police-and-ending-the-crisis-cycle-7ef053f83f4a)
 *
 *
