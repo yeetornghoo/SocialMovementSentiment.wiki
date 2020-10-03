@@ -11,6 +11,7 @@ Hypotheses: From different time period, the sentiment toward different object sh
   * [Black Lives Matter Tweets (Washington D.C)](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-2))
 
 ## Research Objective 3 - Predict Police Cases (Correlation to Sentiment)
+From the Research Objective 1 and 2 above, use one of the topic or sentiment trend line to do prediction of police cases reported. Below are the 5 example I investigated.
 * [Minneapolis Police Incidents](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Secondary-Dataset:-Minneapolis-Police-Incident)
 * [Minneapolis Police Stops](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Secondary-Dataset:-Minneapolis-Police-Stops-Dataset)
 * [Minneapolis Police Use Of Force](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Secondary-Dataset:-Minneapolis-Police-Use-of-Force)
