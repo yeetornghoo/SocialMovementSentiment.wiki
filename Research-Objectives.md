@@ -1,7 +1,6 @@
 ## Research Objective 1 - Topic Modeling and Sentiment Analysis
-* Use LDA to extract the topics from the tweets. It is because it could be more than 1 party or object in the tweets people have emotion toward it. 
-* For example the Police, Trump, Republican, American African, Joe Biden, Democratic. It might not be give us better view or understanding if we do not identify the object of the emotion feeling reflected on. 
-* After the topics extracted then label the sentiment. `Descriptive`
+Use LDA to extract the topics from the tweets. It is because it could be more than 1 party or object in the tweets people have emotion toward it. For example the Police, Trump, Republican, American African, Joe Biden, Democratic. It might not be give us better view or understanding if we do not identify the object of the emotion feeling reflected on. After the topics extracted then label the sentiment. `Descriptive`
+Hypotheses: From different time period, the sentiment toward different object should be different. 
 
 ## Research Objective 2 - Riot Cycle
 * To understand from Phycology and Social Science point of view, how the Riot, Social Movement, Civil Uprising Cycle or Stages are. 
