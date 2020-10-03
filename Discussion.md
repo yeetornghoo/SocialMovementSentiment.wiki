@@ -1,4 +1,4 @@
-### 25 Sept 2020
+### 🕐 25 Sept 2020
 - [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
   - Already Implemented the data cleaning and NLP steps
     - Combine Lemmatized word and standard word - because it check by Lexicon word, so extra word as long as not in the lexicon should not be a problem
@@ -17,7 +17,7 @@
 
 *****
 
-### 18 Aug 2020
+### ✔️ 18 Aug 2020
 - To understand more about the data (Down to by hours). Due to the the incident (Death of George Floyd) and Start of Riot very near, might not able to see any meaning full information in such short period of time.
 - For Sentiment Analysis, use Lexicon NRC instead of Machine learning. Because the analysis need to explore the depth of the sentiment. (Not only Sad, but how sad)
 - Apply the Lexicon Model on benchmark dataset to check accuracy
