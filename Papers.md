@@ -8,6 +8,7 @@
 * 2020.3 - [Social Media and Protest Attitudes During Movement Abeyance: A Study of Hong Kong University Students](https://ijoc.org/index.php/ijoc/article/view/14917/3225) 🔩
 * 2020.4 - [A review of topic modeling methods](https://www.sciencedirect.com/science/article/abs/pii/S0306437920300703): `LDA`
 * 2020.5 - [Using Topic Modeling Methods for Short-Text Data: A Comparative Analysis](https://www.frontiersin.org/articles/10.3389/frai.2020.00042/full): `LDA`
+* [Short Text Topic Modeling Techniques, Applications, and Performance: A Survey](https://sci-hub.se/10.1109/tkde.2020.2992485)
 
 ## 2019
 * 2019.1 - [Tracking Political Events in Social Media: A Case Study of Hong Kong Protests](https://sci-hub.tw/10.1109/bigdata47090.2019.9006462)
