@@ -8,8 +8,6 @@
 
 # Papers
 
-💡: To Read | ✔️:Red | 👍: Read & Good | 🔩: No relevant 
-
 ## 2020
 * 2020.1 - [Online Social Media Interaction and Offline Protest Movement: Patterns in 2019 Hong Kong](https://ieeexplore.ieee.org/document/9181329)
 * 2020.2 - [Location based Human Behaviour Analysis on Products or Events](https://sci-hub.tw/https://ieeexplore.ieee.org/document/9155869)
@@ -97,6 +95,7 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf)
 ## 1969
 * 1969.1 - [phases of civil disturbance characteristics and problems](https://apps.dtic.mil/dtic/tr/fulltext/u2/689461.pdf)
 
+💡: To Read | ✔️:Red | 👍: Read & Good | 🔩: No relevant 
 
 ***
 # Web References
