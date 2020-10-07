@@ -6,7 +6,7 @@
 ## Development
 - [Development Runtime Environment](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Development-Runtime-Environment)
 - [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
-- [Multi-Class Sentiment](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Grained-Sentiment-Classification-By-Lexicon)
+- [Fine Grained Sentiment Classification By Lexicon](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Grained-Sentiment-Classification-By-Lexicon)
 - [Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Datasets)
 
 ## Preliminary Check
