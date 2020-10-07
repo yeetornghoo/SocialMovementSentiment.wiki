@@ -93,7 +93,8 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf)
 * [Social Movement Analysis: MAP of Change](https://medium.com/delapierced/social-movement-analysis-map-of-change-b0a3dcf96b4f) 👍
 * [Riots, Police, and ending the Crisis Cycle](https://medium.com/age-of-awareness/riots-police-and-ending-the-crisis-cycle-7ef053f83f4a)
 * [Topic Modeling in Python: Latent Dirichlet Allocation (LDA)](https://towardsdatascience.com/end-to-end-topic-modeling-in-python-latent-dirichlet-allocation-lda-35ce4ed6b3e0)
-*
+* [2 latent methods for dimension reduction and topic modeling](https://towardsdatascience.com/2-latent-methods-for-dimension-reduction-and-topic-modeling-20ff6d7d547)
+* [3 silver bullets of word embeddings in NLP](https://towardsdatascience.com/3-silver-bullets-of-word-embedding-in-nlp-10fa8f50cc5a)
 
 ***
 # Youtube
