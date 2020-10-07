@@ -1,6 +1,14 @@
-💡: To Read | ✔️:Red | 👍: Read & Good | 🔩: No relevant 
+# Literature Review
+* [Emotion of Protest](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Literature-Review---Emotion-of-Protest)
+* [Topic Modelling](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Literature-Review---Topic-Modeling)
+* Sentiment Analysis
+* Prediction
 
 ***
+
+# Papers
+
+💡: To Read | ✔️:Red | 👍: Read & Good | 🔩: No relevant 
 
 ## 2020
 * 2020.1 - [Online Social Media Interaction and Offline Protest Movement: Patterns in 2019 Hong Kong](https://ieeexplore.ieee.org/document/9181329)
