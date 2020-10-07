@@ -98,5 +98,5 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf)
 ***
 # Youtube
 * [The Search for Emotions, Creativity, and Fairness in Language: Saif M Mohammad](https://www.youtube.com/watch?v=q_ehexD_drA) 👍
-*
+* [LSA](https://www.youtube.com/watch?v=hB51kkus-Rc)
 *
