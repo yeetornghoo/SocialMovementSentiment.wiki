@@ -1,3 +1,12 @@
+| Year/Author| Objective | Problem Statement| Methods | Findings | Dataset | Experiment |Conclusion |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [1998/James M. Jasper](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Literature-Review---Emotion-of-Protest/_edit#the-emotions-of-protest-affective-and-reactive-emotions-in-and-around-social-movements-19981) | abc abc abc | abc abc abc | abc abc abc | abc abc abc | abc abc abc | abc abc abc | abc abc abc |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+
+
 ## [A review of topic modeling methods](https://sci-hub.se/10.1016/j.is.2020.101582) (2020.4)
 
 * Basic Approaches
