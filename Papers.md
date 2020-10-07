@@ -37,6 +37,7 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf)
 * 2018.8 - [CARER: Contextualized Affect Representations for Emotion Recognition](https://www.aclweb.org/anthology/D18-1404/)
 * 2018.9 - [Emotions in everyday life during social movements: Prospective predictions of mental health](https://www.researchgate.net/publication/316861734_Emotions_in_everyday_life_during_social_movements_Prospective_predictions_of_mental_health)
 * 2018.10 - [Emotions in Social Movements](https://www.researchgate.net/publication/323345284_Emotions_in_Social_Movements) 👍
+* 2018.11 - [ULW-DMM: An Effective Topic Modeling Method for Microblog Short Text](https://sci-hub.se/10.1109/access.2018.2885987)
 
 ## 2017
 * 2017.1 - [Identifying Emotions in Social Media: Comparison of Word-Emotion Lexicons](https://www.researchgate.net/publication/317688084_Identifying_Emotions_in_Social_Media_Comparison_of_Word-Emotion_Lexicons)
