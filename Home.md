@@ -1,18 +1,6 @@
-## Project Plan
-Please see [here](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Project-Plan) for the project plan timeframe
-
-## Setup Development Environment
-The technology stack for this project is mainly by using Python. Please refer to this [wiki](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Development-Runtime-Environment) to set up the development environment
-
-## Lexicon Library Classification Experiment
-Following benchmark datasets are download from various source, to be executed by the Lexicon to compare the accuracy. Please click on the link to see the result.
-### Labeled Benchmark Dataset
-- [ISEAR (International Survey on Emotion Antecedents and Reactions)](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/ISEAR-(International-Survey-on-Emotion-Antecedents-and-Reactions))
-- [SamEval 2018 Task 1: Affect in Tweets](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SamEval-2018-Task-1:-Affect-in-Tweets)
-- [SamEval 2019 Task 3: EmoContext: Contextual Emotion Detection in Text](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SamEval-2019-Task-3:-EmoContext:-Contextual-Emotion-Detection-in-Text)
-
-
-
-### Unlabeled Live Dataset
-- [#BlackLivesMetter Tweets (Batch 1)](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-1)) 
-- [#BlackLivesMetter Tweets (Batch 2)](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-2))
+## Items
+- [Project-Plan](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Project-Plan)
+- [Development Runtime Environment](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Development-Runtime-Environment)
+- [Relevant Works](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Relevant-Works)
+- [Research Objectives](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Research-Objectives)
+- [Discussion MOM](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Discussion)
