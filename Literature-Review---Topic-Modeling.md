@@ -1,6 +1,7 @@
+## Summary
 | Year/Author| Objective | Problem Statement| Methods | Findings | Dataset | Experiment |Conclusion |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [1998/James M. Jasper](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Literature-Review---Emotion-of-Protest/_edit#the-emotions-of-protest-affective-and-reactive-emotions-in-and-around-social-movements-19981) | abc abc abc | abc abc abc | abc abc abc | abc abc abc | abc abc abc | abc abc abc | abc abc abc |
+| [2020/Ike Vayansky, Sathish A.P. Kumar](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Literature-Review---Topic-Modeling/_edit#a-review-of-topic-modeling-methods-20204) | abc abc abc | abc abc abc | abc abc abc | abc abc abc | abc abc abc | abc abc abc | abc abc abc |
 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
