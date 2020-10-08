@@ -1,14 +1,15 @@
 ## Summary
 | Year/Author| Objective | Problem Statement| Methods | Findings | Dataset | Experiment |Conclusion |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [2020/Ike Vayansky, Sathish A.P. Kumar](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Literature-Review---Topic-Modeling/_edit#a-review-of-topic-modeling-methods-20204) | abc abc abc | abc abc abc | abc abc abc | abc abc abc | abc abc abc | abc abc abc | abc abc abc |
-|  |  |  |  |  |  |  |  |
+| [2020, Ike Vayansky](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Literature-Review---Topic-Modeling/_edit#a-review-of-topic-modeling-methods-20204) | Compare few diffetent TP models to find best performance | abc abc abc | abc abc abc | abc abc abc | abc abc abc | abc abc abc | abc abc abc |
+| [2020, Ye Yiran](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Literature-Review---Topic-Modeling/_edit#aspect-based-sentiment-analysis-on-mobile-phone-reviews-with-lda) |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
 
 
-## [A review of topic modeling methods](https://sci-hub.se/10.1016/j.is.2020.101582) (2020.4)
+## [A review of topic modeling methods](https://sci-hub.se/10.1016/j.is.2020.101582) (2020.4) 
+Keyword: `Topic modeling` `Probabilistic` `Bayesian networks` `Text analysis` `Topic correlation` `Temporal Analysis` `Social Media Analysis` `Inference Algorithms`
 
 * Basic Approaches
   * LDA - Latent Dirichlet Allocation
@@ -30,7 +31,5 @@
 | 6 | There have been a variety of derivations of LDA proposed for specific tasks and improvements. A few examples of these models are the latent Dirichlet mixture model (**LDMM**), matrix factorization through LDA (**fLDA**), and the Hierarchical Latent Dirichlet Allocation (**hLDA**). Each of these new methods combine the traditional features of LDA with another probabilistic or statistical process in order to improve performance, integrate inference or optimization, or consider advance topic relationships while maintaining the basic LDA approach | |
 | 10 | **Continuous-Time Topic Modeling**. The consideration of evolving topics was performed using state space models on the natural parameter space for both the underlying topic multinomials and for logistic normal distributions, which will be used for modeling document specific topic proportions. Its basic approach was to chain together a sequence of models based on a defined unit of time, t, which could range from a period of days to a period of years depending on the needs of the dataset. This unit is considered a ‘slice’ of time and is used to form distinct K-component models in which topics produced for slice t are developed from the topics found for slice t-1 [8]. 
  | |
-| | | |
-| | | |
-| | | |
-| | | |
+
+## [Aspect-based Sentiment Analysis on mobile phone reviews with LDA](https://sci-hub.se/10.1145/3340997.3341012)
