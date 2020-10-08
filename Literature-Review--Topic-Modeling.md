@@ -47,12 +47,11 @@ LDA is the most frequently use method for topic modeling but it cannot handle mo
   - Steps
     1. Data Processing: stop-word removal, stemming, lemmatizing, tokenization, identifying n-gram procedures, and other data cleanings like lowercase
 transformation and punctuation removal
-    2. TF-IDF and Run with TM, check F1 etc
+    2. TF-IDF and Run with TM, check **R**ecall, **P**recision, **F**-score
 - **Findings**:
 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/wiki/lr/lr-2020.5-1.jpg)
 
-- **Dataset**: [20-newsgroup](1http://people.csail.mit.edu/jrennie/20Newsgroups/) and [Facebook conversations](https://github.com/Rania2016/20-FACEBOOK-CONVERSATIONS)
+- **Dataset**: [20-newsgroup](http://people.csail.mit.edu/jrennie/20Newsgroups/) and [Facebook conversations](https://github.com/Rania2016/20-FACEBOOK-CONVERSATIONS)
 - **Experiment**:
-- **Conclusion**:
-- **Quote** 
+- **Conclusion**: LDA has better performance than other, PCA second, NMF third
