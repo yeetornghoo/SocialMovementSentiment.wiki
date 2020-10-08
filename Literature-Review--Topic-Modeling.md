@@ -23,7 +23,7 @@ over time.  This model would be recommended for any research which is highly dep
 - **Dataset**:
 - **Experiment**:
 - **Conclusion**:
-
+LDA is the most frequently use method for topic modeling but it cannot handle more complex scenarios as mentioned above. So can refer to the diagram below and pick the right Topic Modeling according to the needs.
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/wiki/lr/lr-2020.4-1.jpg)
 
 - **Quote** 
