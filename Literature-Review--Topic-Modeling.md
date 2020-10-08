@@ -1,16 +1,20 @@
-## Summary
-| Year/Author| Objective | Problem Statement| Methods | Findings | Dataset | Experiment |Conclusion |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [2020, Ike Vayansky](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Literature-Review---Topic-Modeling/_edit#a-review-of-topic-modeling-methods-20204) | Compare few different TM to find best performance | Various TM available and each of them have different pro and con for text analysis,  as well as the ability to handle short texts such as encountered in social media or sparse text data | (1) Use tf-idf on the text dataset to reduce the scheme / corpus into a V-by-D dimensional matrix. <br />(2) Run on 7 TM and compare the results (See detail below) | **LDA** - Prone to fault and requires significant optimization for quality results;  optimization is crucial to producing meaningful data and techniques should be thoroughly reviewed to suit the needs. <br />**CTM** - LDA samples from a Dirichlet distribution, the topic mixtures in CTM are sampled from a logistic normal distribution;  The CTM is less sensitive to k compared to LDA, but this still presents an obstacle for researchers using this method. One noteworthy limitation of this method is that correlations can only take place between two topics at once; there is no consideration for larger or more complex document relationships. Overall, this is a suitable approach for most any data and would work well with sets which are expected to have strongly correlating topics. <br/>**PAM** - creates a directed acyclic graph (DAG) mixture model in order to capture a variety of different kinds of topic relationships; involve more optimization and computational expense than LDA, but the relationships it models are unique in that it does not just consider single relationships between two topics like CTM, it considers hierarchies and levels of topics. This is most likely best suited for studies where a detailed topic structure is desired as a result, such as topic modeling for consumer trends or very broad focus datasets for the purpose of pattern discovery | abc abc abc | abc abc abc |
-| [2020, Ye Yiran](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Literature-Review---Topic-Modeling/_edit#aspect-based-sentiment-analysis-on-mobile-phone-reviews-with-lda) |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-
-
 ## [A review of topic modeling methods](https://sci-hub.se/10.1016/j.is.2020.101582) (2020.4) 
 `Topic modeling` `Probabilistic` `Bayesian networks` `Text analysis` `Topic correlation` `Temporal Analysis` `Social Media Analysis` `Inference Algorithms`
 
+- **Objective**: Compare few different TM to find best performance
+- **Problem Statement**：Various TM available and each of them have different pro and con for text analysis,  as well as the ability to handle short texts such as encountered in social media or sparse text data
+- **Methods**：
+  - Use tf-idf on the text dataset to reduce the scheme / corpus into a V-by-D dimensional matrix. 
+  - Run on 7 TM and compare the results
+- **Findings
+  - LDA - Prone to fault and requires significant optimization for quality results;  optimization is crucial to producing meaningful data and techniques should be thoroughly reviewed to suit the needs.
+  - CTM - LDA samples from a Dirichlet distribution, the topic mixtures in CTM are sampled from a logistic normal distribution;  The CTM is less sensitive to k compared to LDA, but this still presents an obstacle for researchers using this method. One noteworthy limitation of this method is that correlations can only take place between two topics at once; there is no consideration for larger or more complex document relationships. Overall, this is a suitable approach for most any data and would work well with sets which are expected to have strongly correlating topics. PAM** - creates a directed acyclic graph (DAG) mixture model in order to capture a variety of different kinds of topic relationships; involve more optimization and computational expense than LDA, but the relationships it models are unique in that it does not just consider single relationships between two topics like CTM, it considers hierarchies and levels of topics. This is most likely best suited for studies where a detailed topic structure is desired as a result, such as topic modeling for consumer trends or very broad focus datasets for the purpose of pattern discovery
+- **Dataset
+- **Experiment
+- **Conclusion
+
+
+### Topic Models
 * Basic Approaches
   * LDA - Latent Dirichlet Allocation
 * Topic Models with Advanced Topic Relationship
