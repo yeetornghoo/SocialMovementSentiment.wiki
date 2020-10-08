@@ -10,18 +10,20 @@ Various TM available and each of them have different pro and con for text analys
     - Basic Approaches: **LDA** (Latent Dirichlet Allocation)
     - Topic Models with Advanced Topic Relationship: **CTM** (Correlated Topic Model), **PAM** (Pachinko Allocation Model)
     - Time-based Topic Models: **DTM**(Dynamic Topic Models), **CTTM**(Continuous-Time Topic Modeling)
-    - Short Text Optimized Topic Models
+    - Short Text Optimized Topic Models: **SATM** (Self-Aggregating Topic Models)
     - Other Significant Topic Model Designs
 - **Findings**:
   - **LDA (Latent Dirichlet Allocation)** - Prone to fault and requires significant optimization for quality results;  optimization is crucial to producing meaningful data and techniques should be thoroughly reviewed to suit the needs.
   - **CTM (Correlated Topic Model)** - LDA samples from a Dirichlet distribution, the topic mixtures in CTM are sampled from a logistic normal distribution;  The CTM is less sensitive to k compared to LDA, but this still presents an obstacle for researchers using this method. One noteworthy limitation of this method is that correlations can only take place between two topics at once; there is no consideration for larger or more complex document relationships. Overall, this is a suitable approach for most any data and would work well with sets which are expected to have strongly correlating topics. 
   - **PAM (Pachinko Allocation Model)** - creates a directed acyclic graph (DAG) mixture model in order to capture a variety of different kinds of topic relationships; involve more optimization and computational expense than LDA, but the relationships it models are unique in that it does not just consider single relationships between two topics like CTM, it considers hierarchies and levels of topics. This is most likely best suited for studies where a detailed topic structure is desired as a result, such as topic modeling for consumer trends or very broad focus datasets for the purpose of pattern discovery
   - **DTM (Dynamic Topic Models)** - LDA treated all documents in a corpus are interchangeably, hence in a sets which span long periods of time LDA may not accurately reflect the changes that occur in topics over time. DTM consider of evolving topics was performed using state space models on the natural parameter space for both the underlying topic multinomials and for logistic normal distributions, which will be used for modeling document specific topic proportions. DTM  is well suited to corpora which span significant time periods, at least several years. Sets which cover less than a year would likely not benefit from the evolution of topics as changes in topic distributions would be much less significant and more difficult to represent in distinct time slices. It has been highly cited in works involving studies on social media and online trends
-
-
-- **Dataset
-- **Experiment
-- **Conclusion
+  - **CTTM (Continuous-Time Topic Modeling)** - Topics within social media and networks may change very quickly as a result of viral trends but may still
+be influenced by reoccurring temporal events, such as holidays or elections, or by unpredictable external or global events, such as war, civil unrest, and disasters. All these influences may span different periods of time or co-occur during the same time periods. LDA and correlated topic model algorithms has  poor topic coherence and high levels of perplexity. DTM better but it still cannot realistically map the changing patterns
+over time.  This model would be recommended for any research which is highly dependent on complex or irregular temporal events, historical events, and viral trends. Overall, this approach is highly versatile and could be used for nearly any application, however its value for temporal and correlated data analysis should be considered predominantly when selecting over other topic modeling processes
+  - **SATM (Self-Aggregating Topic Models)** - Topic modeling is frequently used for online document classification and trend analysis, it has been shown that traditional topic modeling approaches struggle when it comes to documents gathered from social media sites, which are often subject to a character limit and thus have a significantly shorter document length. This model does not aggregate by author or by keyword metrics, such as hashtags, but instead aggregates short texts with similar topics. Using data from news websites, titles for conference papers in several computer science fields, questions asked on a particular website, and labeled website-linked tweets, it was demonstrated that **SPTM outperformed LDA, MU, and DSTM** consistently at short text topic modeling, although other methods may have been competitive
+- **Dataset**
+- **Experiment**
+- **Conclusion**
 
 
 
