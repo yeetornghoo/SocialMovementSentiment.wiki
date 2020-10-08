@@ -32,4 +32,4 @@
 | 10 | **Continuous-Time Topic Modeling**. The consideration of evolving topics was performed using state space models on the natural parameter space for both the underlying topic multinomials and for logistic normal distributions, which will be used for modeling document specific topic proportions. Its basic approach was to chain together a sequence of models based on a defined unit of time, t, which could range from a period of days to a period of years depending on the needs of the dataset. This unit is considered a ‘slice’ of time and is used to form distinct K-component models in which topics produced for slice t are developed from the topics found for slice t-1 [8]. 
  | |
 
-## [Aspect-based Sentiment Analysis on mobile phone reviews with LDA](https://sci-hub.se/10.1145/3340997.3341012)
+## [Aspect-based Sentiment Analysis on mobile phone reviews with LDA](https://sci-hub.se/10.1145/3340997.3341012) (2020.6)
