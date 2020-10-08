@@ -1,6 +1,6 @@
 ## [A review of topic modeling methods](https://sci-hub.se/10.1016/j.is.2020.101582) (2020.4) 
 `Topic modeling` `Probabilistic` `Bayesian networks` `Text analysis` `Topic correlation` `Temporal Analysis` `Social Media Analysis` `Inference Algorithms`
-- **Year & Auther**: Vayansky, I., & Kumar, S. A. P. (2020)
+- **Year & Author**: Vayansky, I., & Kumar, S. A. P. (2020)
 - **Objective**: Compare few different TM to find best performance
 - **Problem Statement**：Various TM available and each of them have different pro and con for text analysis,  as well as the ability to handle short texts such as encountered in social media or sparse text data
 - **Methods**：
@@ -24,6 +24,7 @@ over time.  This model would be recommended for any research which is highly dep
 - **Experiment**:
 - **Conclusion**:
 LDA is the most frequently use method for topic modeling but it cannot handle more complex scenarios as mentioned above. So can refer to the diagram below and pick the right Topic Modeling according to the needs.
+
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/wiki/lr/lr-2020.4-1.jpg)
 
 - **Quote** 
@@ -37,4 +38,21 @@ LDA is the most frequently use method for topic modeling but it cannot handle mo
 | 6 | There have been a variety of derivations of LDA proposed for specific tasks and improvements. A few examples of these models are the latent Dirichlet mixture model (**LDMM**), matrix factorization through LDA (**fLDA**), and the Hierarchical Latent Dirichlet Allocation (**hLDA**). Each of these new methods combine the traditional features of LDA with another probabilistic or statistical process in order to improve performance, integrate inference or optimization, or consider advance topic relationships while maintaining the basic LDA approach | |
 | 10 | **Continuous-Time Topic Modeling**. The consideration of evolving topics was performed using state space models on the natural parameter space for both the underlying topic multinomials and for logistic normal distributions, which will be used for modeling document specific topic proportions. Its basic approach was to chain together a sequence of models based on a defined unit of time, t, which could range from a period of days to a period of years depending on the needs of the dataset. This unit is considered a ‘slice’ of time and is used to form distinct K-component models in which topics produced for slice t are developed from the topics found for slice t-1 [8]. |
 
-## [Aspect-based Sentiment Analysis on mobile phone reviews with LDA](https://sci-hub.se/10.1145/3340997.3341012) (2020.6)
+## [Using Topic Modeling Methods for Short-Text Data: A Comparative Analysis](https://www.frontiersin.org/articles/10.3389/frai.2020.00042/full) (2020.5)
+`Aspect-based` `LDA` `Short-Text`
+- **Year & Author**: 2020, Rania Albalawi1
+- **Objective**: investigates the topic modeling subject and its common application areas, methods, and tools. Also, we examine and compare five frequently used topic modeling methods, as applied to short textual social data, to show their benefits practically in detecting important topics.
+- **Problem Statement**：With the growth of online social network platforms and applications, large amounts of textual user-generated content are created daily in the form of comments, reviews, and short-text messages. As a result, users often find it challenging to discover useful information or more on the topic being discussed from such content. Machine learning and natural language processing algorithms are used to analyze the massive amount of textual social media data available online, including topic modeling techniques that have gained popularity in recent years
+- **Methods**：Use **latent semantic analysis**, **latent Dirichlet allocation**, **non-negative matrix factorization**, **random projection**, and **principal component analysis**. Two textual datasets were selected to evaluate the performance of included topic modeling methods based on the topic quality and some standard statistical evaluation metrics, like recall, precision, F-score, and topic coherence. 
+  - Steps
+    1. Data Processing: stop-word removal, stemming, lemmatizing, tokenization, identifying n-gram procedures, and other data cleanings like lowercase
+transformation and punctuation removal
+    2. TF-IDF and Run with TM, check F1 etc
+- **Findings**:
+
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/wiki/lr/lr-2020.5-1.jpg)
+
+- **Dataset**: [20-newsgroup](1http://people.csail.mit.edu/jrennie/20Newsgroups/) and [Facebook conversations](https://github.com/Rania2016/20-FACEBOOK-CONVERSATIONS)
+- **Experiment**:
+- **Conclusion**:
+- **Quote** 
