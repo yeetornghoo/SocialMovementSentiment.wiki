@@ -69,7 +69,7 @@ transformation and punctuation removal
 - **Experiment**:
 - **Conclusion**: 
 
-## [Title](link) (YYYY.I)
+## [Short Text Topic Modeling Techniques, Applications, and Performance: A Survey](https://sci-hub.se/10.1109/tkde.2020.2992485) (YYYY.I)
 `XXX`
 - **Year & Author**: 
 - **Objective**: 
@@ -80,7 +80,7 @@ transformation and punctuation removal
 - **Experiment**:
 - **Conclusion**: 
 
-## [Title](link) (YYYY.I)
+## [Aspect-based Sentiment Analysis on mobile phone reviews with LDA](https://sci-hub.se/10.1145/3340997.3341012) (YYYY.I)
 `XXX`
 - **Year & Author**: 
 - **Objective**: 
