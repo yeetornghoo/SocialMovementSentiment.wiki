@@ -1,3 +1,5 @@
+# Literature Review
+
 ## [A review of topic modeling methods](https://sci-hub.se/10.1016/j.is.2020.101582) (2020.4) 
 `Topic modeling` `Probabilistic` `Bayesian networks` `Text analysis` `Topic correlation` `Temporal Analysis` `Social Media Analysis` `Inference Algorithms`
 - **Year & Author**: Vayansky, I., & Kumar, S. A. P. (2020)
@@ -55,3 +57,51 @@ transformation and punctuation removal
 - **Dataset**: [20-newsgroup](http://people.csail.mit.edu/jrennie/20Newsgroups/) and [Facebook conversations](https://github.com/Rania2016/20-FACEBOOK-CONVERSATIONS)
 - **Experiment**:
 - **Conclusion**: LDA has better performance than other, PCA second, NMF third
+
+## [An evaluation of document clustering and topic modelling in two online social networks: Twitter and Reddit](https://sci-hub.se/10.1016/j.ipm.2019.04.002) (2019.13)
+`Twitter` `Reddit`
+- **Year & Author**: 
+- **Objective**: 
+- **Problem Statement**：
+- **Methods**：
+- **Findings**:
+- **Dataset**: 
+- **Experiment**:
+- **Conclusion**: 
+
+## [Title](link) (YYYY.I)
+`XXX`
+- **Year & Author**: 
+- **Objective**: 
+- **Problem Statement**：
+- **Methods**：
+- **Findings**:
+- **Dataset**: 
+- **Experiment**:
+- **Conclusion**: 
+
+## [Title](link) (YYYY.I)
+`XXX`
+- **Year & Author**: 
+- **Objective**: 
+- **Problem Statement**：
+- **Methods**：
+- **Findings**:
+- **Dataset**: 
+- **Experiment**:
+- **Conclusion**: 
+
+## [Title](link) (YYYY.I)
+`XXX`
+- **Year & Author**: 
+- **Objective**: 
+- **Problem Statement**：
+- **Methods**：
+- **Findings**:
+- **Dataset**: 
+- **Experiment**:
+- **Conclusion**: 
+
+
+***
+# Experiment
