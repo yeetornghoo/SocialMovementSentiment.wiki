@@ -61,8 +61,10 @@ transformation and punctuation removal
 ## [An evaluation of document clustering and topic modelling in two online social networks: Twitter and Reddit](https://sci-hub.se/10.1016/j.ipm.2019.04.002) (2019.13)
 `Twitter` `Reddit`
 - **Year & Author**: 2019, Stephan A. Curiskis
-- **Objective**: 
-- **Problem Statement**：
+- **Objective**: Evaluate several techniques for document clustering and topic modelling on three datasets from Twitter and Reddit. We benchmark four different feature representations derived from term-frequency inverse-document-frequency (tf-idf) matrices and word embedding models combined with four
+clustering methods, and we include a Latent Dirichlet Allocation topic model for comparison
+- **Problem Statement**：Many techniques have been developed over the years, ranging from text mining and clustering methods to latent topic models and neural embedding approaches. However, many of these methods deliver poor results when applied to OSN data as such text is notoriously short and
+noisy, and often results are not comparable across studies.
 - **Methods**：
 - **Findings**:
 - **Dataset**: 
