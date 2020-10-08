@@ -9,7 +9,7 @@
 
 
 ## [A review of topic modeling methods](https://sci-hub.se/10.1016/j.is.2020.101582) (2020.4) 
-Keyword: `Topic modeling` `Probabilistic` `Bayesian networks` `Text analysis` `Topic correlation` `Temporal Analysis` `Social Media Analysis` `Inference Algorithms`
+`Topic modeling` `Probabilistic` `Bayesian networks` `Text analysis` `Topic correlation` `Temporal Analysis` `Social Media Analysis` `Inference Algorithms`
 
 * Basic Approaches
   * LDA - Latent Dirichlet Allocation
