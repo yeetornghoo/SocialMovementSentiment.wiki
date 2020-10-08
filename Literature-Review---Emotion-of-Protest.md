@@ -1,11 +1,13 @@
-## Summary
-| Year/Author| Objective | Problem Statement| Methods | Findings | Dataset | Experiment |Conclusion |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [1998/James M. Jasper](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Literature-Review---Emotion-of-Protest/_edit#the-emotions-of-protest-affective-and-reactive-emotions-in-and-around-social-movements-19981) | abc abc abc | abc abc abc | abc abc abc | abc abc abc | abc abc abc | abc abc abc | abc abc abc |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
+## [Title](link) (YYYY.I)
+`XXX`
+- **Year & Author**: 
+- **Objective**: 
+- **Problem Statement**：
+- **Methods**：
+- **Findings**:
+- **Dataset**: 
+- **Experiment**:
+- **Conclusion**: 
 
 
 ## [The Emotions of Protest: Affective and Reactive Emotions In and Around Social Movements](https://link.springer.com/article/10.1023/A:1022175308081) (1998.1)
