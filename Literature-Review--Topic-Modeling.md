@@ -20,10 +20,9 @@
 be influenced by reoccurring temporal events, such as holidays or elections, or by unpredictable external or global events, such as war, civil unrest, and disasters. All these influences may span different periods of time or co-occur during the same time periods. LDA and correlated topic model algorithms has  poor topic coherence and high levels of perplexity. DTM better but it still cannot realistically map the changing patterns
 over time.  This model would be recommended for any research which is highly dependent on complex or irregular temporal events, historical events, and viral trends. Overall, this approach is highly versatile and could be used for nearly any application, however its value for temporal and correlated data analysis should be considered predominantly when selecting over other topic modeling processes
   - **SATM (Self-Aggregating Topic Models)** 🧪 - Topic modeling is frequently used for online document classification and trend analysis, it has been shown that traditional topic modeling approaches struggle when it comes to documents gathered from social media sites, which are often subject to a character limit and thus have a significantly shorter document length. This model does not aggregate by author or by keyword metrics, such as hashtags, but instead aggregates short texts with similar topics. Using data from news websites, titles for conference papers in several computer science fields, questions asked on a particular website, and labeled website-linked tweets, it was demonstrated that _SATM outperformed LDA, MU, and DSTM_ consistently at short text topic modeling, although other methods may have been competitive
-- **Dataset**
-- **Experiment**
-- **Conclusion** \
-
+- **Dataset**:
+- **Experiment**:
+- **Conclusion**:
 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/wiki/lr/lr-2020.4-1.jpg)
 
