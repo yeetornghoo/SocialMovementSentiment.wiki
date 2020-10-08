@@ -60,7 +60,7 @@ transformation and punctuation removal
 
 ## [An evaluation of document clustering and topic modelling in two online social networks: Twitter and Reddit](https://sci-hub.se/10.1016/j.ipm.2019.04.002) (2019.13)
 `Twitter` `Reddit`
-- **Year & Author**: 
+- **Year & Author**: 2019, Stephan A. Curiskis
 - **Objective**: 
 - **Problem Statement**：
 - **Methods**：
