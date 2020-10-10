@@ -9,11 +9,14 @@ data has told us more information of whether there are some harbingers which can
   4. observe cross-media public opinion orientation, and also predict the probability of the burst of protest campaign and publish early warning while providing advice on government strategies
 - **Problem Statement**： Is there some implications of social media networks for political mobilization and patterns of protest diffusion, as well as the impact of social media networks on individual political engagement?
 - **Methods**：
+- 1. Collect from FB data, extract the number of 'like', 'comment' and 'share' of the news post and combine them together as 'interaction number'. 
+- 2. NLP tasks such as  such as part-of-speech tagging, noun phrase extraction, sentiment analysis, classification, translation, and more.
+  3. Analysis: 
 - **Findings**:
-- **Dataset**: 
+- **Dataset**: FB Dataset
 - **Experiment**:
 - **Conclusion**: 
-- ** Quote**
+- **Quote**
 
 | Page | Quote |
 | ------------- | ------------- |
