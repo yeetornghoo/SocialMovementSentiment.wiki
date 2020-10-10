@@ -1,6 +1,6 @@
 # Literature Review
-* [Emotion of Protest](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Literature-Review---Emotion-of-Protest)
-* [Topic Modelling](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Literature-Review---Topic-Modeling)
+* [Emotion of Protest](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Literature-Review-Emotion-of-Protest)
+* [Topic Modelling](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Literature-Review-Topic-Modeling)
 * Sentiment Analysis
 * Prediction
 
