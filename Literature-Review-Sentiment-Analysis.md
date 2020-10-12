@@ -29,3 +29,16 @@ data has told us more information of whether there are some harbingers which can
 | | |
 | | |
 | | |
+
+
+## [Word-level Emotion Embedding based on Semi-Supervised Learning for Emotional Classification in Dialogue](https://sci-hub.se/10.1109/bigcomp.2019.8679196) (2019.X)
+`Sentiment` `Social Movement`
+- **Year & Author**: 2019, Young-Jun Lee
+- **Objective**: propose the emotion classification in dialogue based on the semisupervised word-level emotion embedding
+- **Problem Statement**：Emotion classification has been remarkable studies in recent years. However, most of works do not consider the context information such as a flow of emotions
+- **Methods**：
+- **Findings**:
+- **Dataset**: [Movie Dialog Dataset](http://doraemon.iis.sinica.edu.tw/emotionlines/download.html)
+- **Experiment**:
+- **Conclusion**: 
+- **Quote**
