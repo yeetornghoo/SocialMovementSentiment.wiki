@@ -31,7 +31,7 @@ data has told us more information of whether there are some harbingers which can
 | | |
 
 
-## [Word-level Emotion Embedding based on Semi-Supervised Learning for Emotional Classification in Dialogue](https://sci-hub.se/10.1109/bigcomp.2019.8679196) (2019.X)
+## [Word-level Emotion Embedding based on Semi-Supervised Learning for Emotional Classification in Dialogue](https://sci-hub.se/10.1109/bigcomp.2019.8679196) (2019.14)
 `Sentiment` `Social Movement`
 - **Year & Author**: 2019, Young-Jun Lee
 - **Objective**: propose the emotion classification in dialogue based on the semisupervised word-level emotion embedding
