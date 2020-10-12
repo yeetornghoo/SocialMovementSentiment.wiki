@@ -32,6 +32,7 @@
 * 2019.12 - [Sentiment Analysis of Hotel Reviews Using Latent Dirichlet Allocation, Semantic
 Similarity and LSTM](http://www.inass.org/2019/2019083114.pdf): `LDA`
 * 2019.13 - [An evaluation of document clustering and topic modelling in two online social networks: Twitter and Reddit](https://sci-hub.se/10.1016/j.ipm.2019.04.002)
+* 2019.14 - [Word-level Emotion Embedding based on Semi-Supervised Learning for Emotional Classification in Dialogue](https://sci-hub.se/10.1109/bigcomp.2019.8679196)
 
 
 ## 2018
