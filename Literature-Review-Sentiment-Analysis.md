@@ -43,4 +43,26 @@ situation in protest movement even violent conflicts
 - **Dataset**: [Movie Dialog Dataset](http://doraemon.iis.sinica.edu.tw/emotionlines/download.html)
 - **Experiment**:
 - **Conclusion**: 
-- **Quote**
+
+## [SemEval-2019 Task 3: EmoContext Contextual Emotion Detection in Text](https://www.aclweb.org/anthology/S19-2005.pdf) (2019.15)
+`Sentiment` `Social Movement`
+- **Year & Author**: 2019, Ankush Chatterjee (Microsoft)
+- **Objective**:
+- **Problem Statement**
+- **Methods**：
+- **Findings**:
+- **Dataset**:
+- **Experiment**:
+- **Conclusion**: 
+
+
+## [Learning Sentiment-Specific Word Embedding for Twitter Sentiment Classification](https://www.aclweb.org/anthology/P14-1146.pdf) (2019.15)
+`Sentiment` `Social Movement`
+- **Year & Author**: 
+- **Objective**:
+- **Problem Statement**
+- **Methods**：
+- **Findings**:
+- **Dataset**:
+- **Experiment**:
+- **Conclusion**: 
