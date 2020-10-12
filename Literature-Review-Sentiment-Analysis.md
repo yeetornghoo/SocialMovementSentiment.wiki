@@ -11,10 +11,13 @@ data has told us more information of whether there are some harbingers which can
 - **Methods**：
 - 1. Collect from FB data, extract the number of 'like', 'comment' and 'share' of the news post and combine them together as 'interaction number'. 
 - 2. NLP tasks such as  such as part-of-speech tagging, noun phrase extraction, sentiment analysis, classification, translation, and more.
-  3. Analysis: 
+  3. Analysis: Time Series Line Chart Analysis by looking at the trend and Pattern
 - **Findings**:
+  -  online interaction of social media not only represent the public opinion and the trend of social agenda, but also indicate the tendency of offline
+situation in protest movement even violent conflicts 
+  - Sentiment aroused by news consumption could trigger online SNS interaction, which reflect public opinion as well as attitude, and eventually promote the offline violent conflicts 
 - **Dataset**: FB Dataset
-- **Experiment**:
+- **Experiment**:  SnowNLP is a Python library for processing Chinese textual data. It provides a simple API for diving into common Natural Language Processing (NLP) tasks such as part-of-speech tagging, noun phrase extraction, sentiment analysis, classification, translation, and more
 - **Conclusion**: 
 - **Quote**
 
@@ -23,12 +26,6 @@ data has told us more information of whether there are some harbingers which can
 | 2 | According to the research of Francis L. et al., emotions and social _anger (psychological factors) could have great influence_ on the public’s attitude as well as protest engagement behavior |
 | 2 | In the Hongkong protest, online movement activists and _news media always use negative hash tags to frame issues_ of Hongkong police and set the public agenda on social media which offers them an opportunity to directly influence their audience's opinions, sentiment and even behavior through framing. |
 | 2 | In the process of gaining attention and framing, arousing the anger or negative emotion of the public is a strategy of mobilization in political movement. Anger is central to politics both as a diffuse sentiment citizens experience, and the emotion political organizers need to capture and channel, which they do by offering up an ‘enemy’ they identify as the source of the problem |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
 
 
 ## [Word-level Emotion Embedding based on Semi-Supervised Learning for Emotional Classification in Dialogue](https://sci-hub.se/10.1109/bigcomp.2019.8679196) (2019.14)
@@ -37,6 +34,11 @@ data has told us more information of whether there are some harbingers which can
 - **Objective**: propose the emotion classification in dialogue based on the semisupervised word-level emotion embedding
 - **Problem Statement**：Emotion classification has been remarkable studies in recent years. However, most of works do not consider the context information such as a flow of emotions
 - **Methods**：
+  - It proposes an emotion classification model in dialogue. It has three mechanisms: a word-level emotion embedding, an utterance-level emotion representation, and an emotion classification in dialogue. 
+    - NNLM (probabilistic feedforward neural network language model)
+    - Continuous Bag-of-Words and Continuous Skip-Gram Model
+  - It proposes the word-level emotion embedding model based on the semi-supervised learning. Through this embedding, words can be labeled with emotions.
+    - Experiments the CNN model and the contextual LSTM
 - **Findings**:
 - **Dataset**: [Movie Dialog Dataset](http://doraemon.iis.sinica.edu.tw/emotionlines/download.html)
 - **Experiment**:
