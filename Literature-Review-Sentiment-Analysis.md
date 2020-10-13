@@ -30,11 +30,11 @@ situation in protest movement even violent conflicts
 ## [SemEval-2019 Task 3: EmoContext Contextual Emotion Detection in Text](https://www.aclweb.org/anthology/S19-2005.pdf) (2019.15)
 `Sentiment` `SemEval-2019 Task 3`
 - **Year & Author**: 2019, Ankush Chatterjee (Microsoft)
-- **Objective**:
+- **Objective**: To be able to understand human emotion from a dialog
 - **Problem Statement**: For instance, as humans, on reading “Why don’t you ever text me!” we can either interpret it as a sad or angry emotion and the same ambiguity exists for machines.
 - **Methods**：
 - **Findings**:
-- **Dataset**:
+- **Dataset**: [Sam Eval 2019](https://aka.ms/emocontextdata)
 - **Experiment**:
 - **Conclusion**: 
 
