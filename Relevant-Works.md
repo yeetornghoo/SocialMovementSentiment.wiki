@@ -27,18 +27,18 @@
 * 2019.5 - ~~[Twitter Data for Predicting Election Results: Insights from Emotion Classification](https://sci-hub.se/https://ieeexplore.ieee.org/document/8664560)~~: ✔️ `SA` `NRC`
 * 2019.6 - [Word-Level Emotion Embedding Based on Semi-Supervised Learning for Emotional Classification in Dialogue](https://sci-hub.se/10.1109/bigcomp.2019.8679196): 👍`SA`
 * 2019.7 - [Sentiment Analysis and Emotion Extraction: A Review of Research Paradigm](https://sci-hub.se/10.1109/icasert.2019.8934654): 👍`SA`
-* 2019.8 - [Activism via attention: interpretable spatiotemporal learning to forecast protest activities](https://sci-hub.se/10.1140/epjds/s13688-019-0183-y) 👍
+* 2019.8 - [Activism via attention: interpretable spatiotemporal learning to forecast protest activities](https://sci-hub.se/10.1140/epjds/s13688-019-0183-y): 👍 `SA`
 * 2019.9 - ~~[A scalable machine learning approach for measuring violent and peaceful forms of political protest participation with social media data](https://sci-hub.se/10.1371/journal.pone.0212834)~~: ✔️
-* 2019.10 - [An analysis of emotion-exchange motifs in multiplex networks during emergency events](https://link.springer.com/article/10.1007/s41109-019-0115-6) 👍
-* 2019.11 - [Contesting Austerity: A Comparative Approach to the Cycles of Protest in Portugal and Spain under the Great Recession (2008-2015)](https://www.repository.cam.ac.uk/bitstream/handle/1810/294263/PhD%20Thesis%20TC.pdf?sequence=1)
+* 2019.10 - [An analysis of emotion-exchange motifs in multiplex networks during emergency events](https://link.springer.com/article/10.1007/s41109-019-0115-6): 👍 `SA`
+* 2019.11 - [Contesting Austerity: A Comparative Approach to the Cycles of Protest in Portugal and Spain under the Great Recession (2008-2015)](https://www.repository.cam.ac.uk/bitstream/handle/1810/294263/PhD%20Thesis%20TC.pdf?sequence=1): 👍 `SA`
 * 2019.12 - [Sentiment Analysis of Hotel Reviews Using Latent Dirichlet Allocation, Semantic
-Similarity and LSTM](http://www.inass.org/2019/2019083114.pdf): `LDA`
-* 2019.13 - [An evaluation of document clustering and topic modelling in two online social networks: Twitter and Reddit](https://sci-hub.se/10.1016/j.ipm.2019.04.002)
-* 2019.14 - [Word-level Emotion Embedding based on Semi-Supervised Learning for Emotional Classification in Dialogue](https://sci-hub.se/10.1109/bigcomp.2019.8679196): ✔️ `Word Embedding`
-* 2019.15 - [SemEval-2019 Task 3: EmoContext Contextual Emotion Detection in Text](https://www.aclweb.org/anthology/S19-2005.pdf): 👎 Poor performance compared to other participants in SemEval-2019
+Similarity and LSTM](http://www.inass.org/2019/2019083114.pdf): ✔️ `LDA`
+* 2019.13 - [An evaluation of document clustering and topic modelling in two online social networks: Twitter and Reddit](https://sci-hub.se/10.1016/j.ipm.2019.04.002): 👍 `TM`
+* 2019.14 - ~~[Sentiment analysis for mining texts and social networks data: Methods and tools](https://www.researchgate.net/publication/335467930_Sentiment_analysis_for_mining_texts_and_social_networks_data_Methods_and_tools)~~: ✔️
+* 2019.15 - ~~[SemEval-2019 Task 3: EmoContext Contextual Emotion Detection in Text](https://www.aclweb.org/anthology/S19-2005.pdf)~~: 😑 Poor performance compared to other participants in SemEval-2019
 * 2019.16 - [NELEC at SemEval-2019 Task 3: Think Twice Before Going Deep](https://www.researchgate.net/publication/332300305_NELEC_at_SemEval-2019_Task_3_Think_Twice_Before_Going_Deep): 👍 3rd Place  
-* 2019.17 - [Learning Sentiment-Specific Word Embedding for Twitter Sentiment Classification](https://www.aclweb.org/anthology/P14-1146.pdf): 🔩 Sentiment Polarity (+ve and -ve) only and not moods
-* 2019.18 - [Sentiment analysis for mining texts and social networks data: Methods and tools](https://www.researchgate.net/publication/335467930_Sentiment_analysis_for_mining_texts_and_social_networks_data_Methods_and_tools): ✔️
+* 2019.17 - ~~[Learning Sentiment-Specific Word Embedding for Twitter Sentiment Classification](https://www.aclweb.org/anthology/P14-1146.pdf)~~: ✔️ Sentiment Polarity (+ve and -ve) only and not moods
+
 
 
 ## 2018
