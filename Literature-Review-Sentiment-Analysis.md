@@ -27,28 +27,11 @@ situation in protest movement even violent conflicts
 | 2 | In the Hongkong protest, online movement activists and _news media always use negative hash tags to frame issues_ of Hongkong police and set the public agenda on social media which offers them an opportunity to directly influence their audience's opinions, sentiment and even behavior through framing. |
 | 2 | In the process of gaining attention and framing, arousing the anger or negative emotion of the public is a strategy of mobilization in political movement. Anger is central to politics both as a diffuse sentiment citizens experience, and the emotion political organizers need to capture and channel, which they do by offering up an ‘enemy’ they identify as the source of the problem |
 
-
-## [Word-level Emotion Embedding based on Semi-Supervised Learning for Emotional Classification in Dialogue](https://sci-hub.se/10.1109/bigcomp.2019.8679196) (2019.14)
-`Sentiment` `Social Movement`
-- **Year & Author**: 2019, Young-Jun Lee
-- **Objective**: propose the emotion classification in dialogue based on the semisupervised word-level emotion embedding
-- **Problem Statement**：Emotion classification has been remarkable studies in recent years. However, most of works do not consider the context information such as a flow of emotions
-- **Methods**：
-  - It proposes an emotion classification model in dialogue. It has three mechanisms: a word-level emotion embedding, an utterance-level emotion representation, and an emotion classification in dialogue. 
-    - NNLM (probabilistic feedforward neural network language model)
-    - Continuous Bag-of-Words and Continuous Skip-Gram Model
-  - It proposes the word-level emotion embedding model based on the semi-supervised learning. Through this embedding, words can be labeled with emotions.
-    - Experiments the CNN model and the contextual LSTM
-- **Findings**:
-- **Dataset**: [Movie Dialog Dataset](http://doraemon.iis.sinica.edu.tw/emotionlines/download.html)
-- **Experiment**:
-- **Conclusion**: 
-
 ## [SemEval-2019 Task 3: EmoContext Contextual Emotion Detection in Text](https://www.aclweb.org/anthology/S19-2005.pdf) (2019.15)
 `Sentiment` `Social Movement`
 - **Year & Author**: 2019, Ankush Chatterjee (Microsoft)
 - **Objective**:
-- **Problem Statement**
+- **Problem Statement**: For instance, as humans, on reading “Why don’t you ever text me!” we can either interpret it as a sad or angry emotion and the same ambiguity exists for machines.
 - **Methods**：
 - **Findings**:
 - **Dataset**:
