@@ -32,18 +32,6 @@
 - **Experiment**:
 - **Conclusion**: 
 
-
-## [SemEval-2019 Task 3: EmoContext Contextual Emotion Detection in Text](https://www.aclweb.org/anthology/S19-2005.pdf) (2019.15)
-`Sentiment` `SemEval-2019 Task 3` `Glove` `LSTM`
-- **Year & Author**: 2019, Ankush Chatterjee (Microsoft)
-- **Objective**: To be able to understand human emotion from a dialog
-- **Problem Statement**: For instance, as humans, on reading “Why don’t you ever text me!” we can either interpret it as a sad or angry emotion and the same ambiguity exists for machines.
-- **Methods**：Deep Learning: Glove (100 Dimension) and LSTM, Emoji2Vec
-- **Findings**: Compared to other competitors, BERT, ELMO, and Glove are frequent used and delivered good result
-- **Dataset**: [Sam Eval 2019](https://aka.ms/emocontextdata). Manually labelled the data by 30 humans.
-- **Experiment**: 
-- **Conclusion**: Glove and LSTM in this paper is not top 15
-
 ## [NELEC at SemEval-2019 Task 3: Think Twice Before Going Deep](https://www.researchgate.net/publication/332300305_NELEC_at_SemEval-2019_Task_3_Think_Twice_Before_Going_Deep) (2019.16)
 `Sentiment` `SemEval-2019 Task 3` `NELEC (Neural and Lexical)`
 - **Year & Author**: 2020, Parag Agrawal (Microsoft)
@@ -63,6 +51,18 @@
 - **Dataset**: [Sam Eval 2019](https://aka.ms/emocontextdata)
 - **Experiment**:
 - **Conclusion**: out performs the existing baseline.
+
+## [On the Public Perception of Police Forces in Riot Events The Role of Emotions in Three Major Social Networks During the 2017 G20 Riots
+March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf) (2018.6)
+`XXX`
+- **Year & Author**: 
+- **Objective**: 
+- **Problem Statement**：
+- **Methods**：
+- **Findings**:
+- **Dataset**: 
+- **Experiment**:
+- **Conclusion**: 
 
 
 ***
@@ -97,3 +97,14 @@ situation in protest movement even violent conflicts
 | 2 | According to the research of Francis L. et al., emotions and social _anger (psychological factors) could have great influence_ on the public’s attitude as well as protest engagement behavior |
 | 2 | In the Hongkong protest, online movement activists and _news media always use negative hash tags to frame issues_ of Hongkong police and set the public agenda on social media which offers them an opportunity to directly influence their audience's opinions, sentiment and even behavior through framing. |
 | 2 | In the process of gaining attention and framing, arousing the anger or negative emotion of the public is a strategy of mobilization in political movement. Anger is central to politics both as a diffuse sentiment citizens experience, and the emotion political organizers need to capture and channel, which they do by offering up an ‘enemy’ they identify as the source of the problem |
+
+## [SemEval-2019 Task 3: EmoContext Contextual Emotion Detection in Text](https://www.aclweb.org/anthology/S19-2005.pdf) (2019.15)
+`Sentiment` `SemEval-2019 Task 3` `Glove` `LSTM`
+- **Year & Author**: 2019, Ankush Chatterjee (Microsoft)
+- **Objective**: To be able to understand human emotion from a dialog
+- **Problem Statement**: For instance, as humans, on reading “Why don’t you ever text me!” we can either interpret it as a sad or angry emotion and the same ambiguity exists for machines.
+- **Methods**：Deep Learning: Glove (100 Dimension) and LSTM, Emoji2Vec
+- **Findings**: Compared to other competitors, BERT, ELMO, and Glove are frequent used and delivered good result
+- **Dataset**: [Sam Eval 2019](https://aka.ms/emocontextdata). Manually labelled the data by 30 humans.
+- **Experiment**: 
+- **Conclusion**: Glove and LSTM in this paper is not top 15
