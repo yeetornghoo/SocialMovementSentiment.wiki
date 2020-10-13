@@ -66,12 +66,14 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf)
 * 2016.4 - [Modeling Precursors for Event Forecasting via Nested Multi-Instance Learning](https://www.kdd.org/kdd2016/papers/files/rfp1131-ningA.pdf) 💡
 * 2016.5 - [Advancing Fine-Grained Emotion Recognition in Short Text](https://core.ac.uk/download/pdf/148024505.pdf) 💡
 * 2016.6 - [Comparison of emotion lexicons](https://ieeexplore.ieee.org/document/7753440) 💡
-* 2016.7 - [A hybrid approach to the sentiment analysis problem at the sentence level](https://sci-hub.se/10.1016/j.knosys.2016.05.040)
+* 2016.7 - [A hybrid approach to the sentiment analysis problem at the sentence level](https://sci-hub.se/10.1016/j.knosys.2016.05.040): ✔️ `Hybrid` `SA`
 
 ## 2015
 * 2015.1 - [Computational Approach to Detecting and Predicting Occupy Protest Events](https://sci-hub.tw/10.1109/iiki.2015.28): `GDELT`
 * 2015.2 - [Metaheuristic algorithms for feature selection in sentiment analysis](https://sci-hub.tw/10.1109/sai.2015.7237148): `feature selection` `sentiment`
 * 2015.3 - [Sentiment cascades in the 15M movement](https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-015-0042-4)
+* 2015.4 - [A Hybrid Approach to Sentiment Analysis of News Comments](https://sci-hub.se/10.1109/icrito.2015.7359282)
+
 
 ## 2014
 * 2014.1 - [Using publicly visible social media to build detailed forecasts of civil unrest](https://security-informatics.springeropen.com/articles/10.1186/s13388-014-0004-6) 
