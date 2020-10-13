@@ -34,21 +34,29 @@ situation in protest movement even violent conflicts
 - **Problem Statement**: For instance, as humans, on reading “Why don’t you ever text me!” we can either interpret it as a sad or angry emotion and the same ambiguity exists for machines.
 - **Methods**：Deep Learning: Glove (100 Dimension) and LSTM, Emoji2Vec
 - **Findings**: Compared to other competitors, BERT, ELMO, and Glove are frequent used and delivered good result
-- **Dataset**: [Sam Eval 2019](https://aka.ms/emocontextdata)
+- **Dataset**: [Sam Eval 2019](https://aka.ms/emocontextdata). Manually labelled the data by 30 humans.
 - **Experiment**: 
 - **Conclusion**: Glove and LSTM in this paper is not top 15
 
-
 ## [NELEC at SemEval-2019 Task 3: Think Twice Before Going Deep](https://www.researchgate.net/publication/332300305_NELEC_at_SemEval-2019_Task_3_Think_Twice_Before_Going_Deep) (2019.16)
-`Sentiment` `SemEval-2019 Task 3` `Glove` `LSTM`
+`Sentiment` `SemEval-2019 Task 3` `NELEC (Neural and Lexical)`
 - **Year & Author**: 2020, Parag Agrawal (Microsoft)
 - **Objective**:
-- **Problem Statement**
+- **Problem Statement**: Present of multi model noise in chat data such as emoticons, slang, spelling mistakes, code mixed data makes existing deep learning solution perform poorly. because of the inability to robustly capture the covariates puts on cap on their performance
 - **Methods**：
+  - 3 layers recurrent deep learning. 100 epochs wit Cyclic Learning Rate
+  - Light-GBM model with 100 iterations (sub sampling of 0.7)
+  - Wise Word n-gram and Wise Char n-gram
+  - VAD (Valence Arousal Dominance)
+  - Emotion Intensity
+  - Lexical Count Features
+  - Lemmatization, WordNet (Synonyms), Normalization
+  - Pretrained Glove (Pennington et al.)
 - **Findings**:
+  - Significant performance gains with NELEC
 - **Dataset**: [Sam Eval 2019](https://aka.ms/emocontextdata)
 - **Experiment**:
-- **Conclusion**: 
+- **Conclusion**: out performs the existing baseline.
 
 ## [Learning Sentiment-Specific Word Embedding for Twitter Sentiment Classification](https://www.aclweb.org/anthology/P14-1146.pdf) (2019.15)
 `Sentiment` `Social Movement`
