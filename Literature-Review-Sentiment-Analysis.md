@@ -58,7 +58,7 @@ situation in protest movement even violent conflicts
 - **Experiment**:
 - **Conclusion**: out performs the existing baseline.
 
-## [Learning Sentiment-Specific Word Embedding for Twitter Sentiment Classification](https://www.aclweb.org/anthology/P14-1146.pdf) (2019.15)
+## [] ()
 `Sentiment` `Social Movement`
 - **Year & Author**: 
 - **Objective**:
