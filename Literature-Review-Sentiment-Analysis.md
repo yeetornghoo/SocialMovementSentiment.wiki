@@ -28,7 +28,7 @@ situation in protest movement even violent conflicts
 | 2 | In the process of gaining attention and framing, arousing the anger or negative emotion of the public is a strategy of mobilization in political movement. Anger is central to politics both as a diffuse sentiment citizens experience, and the emotion political organizers need to capture and channel, which they do by offering up an ‘enemy’ they identify as the source of the problem |
 
 ## [SemEval-2019 Task 3: EmoContext Contextual Emotion Detection in Text](https://www.aclweb.org/anthology/S19-2005.pdf) (2019.15)
-`Sentiment` `Social Movement`
+`Sentiment` `SemEval-2019 Task 3`
 - **Year & Author**: 2019, Ankush Chatterjee (Microsoft)
 - **Objective**:
 - **Problem Statement**: For instance, as humans, on reading “Why don’t you ever text me!” we can either interpret it as a sad or angry emotion and the same ambiguity exists for machines.
