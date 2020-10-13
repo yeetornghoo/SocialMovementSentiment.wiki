@@ -1,4 +1,4 @@
-## [Title](link) (YYYY.I)
+## [Social movement in stages: a reply to Schutziner and Goldberg](https://sci-hub.se/10.1111/jtsb.12205) (2019.4)
 `XXX`
 - **Year & Author**: 
 - **Objective**: 
@@ -9,6 +9,27 @@
 - **Experiment**:
 - **Conclusion**: 
 
+## [The Stages of Mass Mobilization: Separate Phenomena and Distinct Causal Mechanisms](https://sci-hub.se/10.1111/jtsb.12187) (2018.12)
+`XXX`
+- **Year & Author**: 
+- **Objective**: 
+- **Problem Statement**：
+- **Methods**：
+- **Findings**:
+- **Dataset**: 
+- **Experiment**:
+- **Conclusion**: 
+
+## [Activism via attention: interpretable spatiotemporal learning to forecast protest activities](https://sci-hub.se/10.1140/epjds/s13688-019-0183-y)  (2019.8)
+`XXX`
+- **Year & Author**: 
+- **Objective**: 
+- **Problem Statement**：
+- **Methods**：
+- **Findings**:
+- **Dataset**: 
+- **Experiment**:
+- **Conclusion**: 
 
 ## [The Emotions of Protest: Affective and Reactive Emotions In and Around Social Movements](https://link.springer.com/article/10.1023/A:1022175308081) (1998.1)
 
