@@ -31,6 +31,31 @@
 - **Experiment**:
 - **Conclusion**: 
 
+## [An analysis of emotion-exchange motifs in multiplex networks during emergency events](https://link.springer.com/article/10.1007/s41109-019-0115-6) (2019.10)
+`XXX`
+- **Year & Author**: 
+- **Objective**: 
+- **Problem Statement**：
+- **Methods**：
+- **Findings**:
+- **Dataset**: 
+- **Experiment**:
+- **Conclusion**: 
+
+## [Contesting Austerity: A Comparative Approach to the Cycles of Protest in Portugal and Spain under the Great Recession (2008-2015)](https://www.repository.cam.ac.uk/bitstream/handle/1810/294263/PhD%20Thesis%20TC.pdf?sequence=1) (2019.11)
+`XXX`
+- **Year & Author**: 
+- **Objective**: 
+- **Problem Statement**：
+- **Methods**：
+- **Findings**:
+- **Dataset**: 
+- **Experiment**:
+- **Conclusion**: 
+
+
+
+
 ## [The Emotions of Protest: Affective and Reactive Emotions In and Around Social Movements](https://link.springer.com/article/10.1023/A:1022175308081) (1998.1)
 
 | Page | Quote | Description |
@@ -43,3 +68,18 @@
 | 404 | There is a different emotions as transitory social roles, which are publicly defined and shaped as much as cognitive meanings are, and the emotions attendant to individual idiosyncrasies, personalities, and affective loyalties. The latter may be occasionally thwart the well-defined emotional expectations of those around one. But the **issue is not that of emotions, but of how individuals relate to social expectations**. There is always some individual variation in behavior, cognition and emptions response. This makes **social-scientific generalizations difficult, but no more so for emotions than for other aspects of social life**. |  |
 | 408 | The other exception is the collective-behavior approach, which traditionally acknowledged the importune of emotions - but by linking the anger of organized protestors to the fears of panics. For example John Ladland (1985:32; also McPhail, 1991), in describing the joys og crowds, recognizes the problematic emotions emphasized in the collective-behavior tradition, summed up in the image of a crowd: "with all the emotional baggage of irrationality, irritability, excess, fickleness, and violence.". Lofland seems to imply that **negative emotions such as fear and anger are closer to irrationality than positive ones such as joy**. And organized social movements, as opposed to crowds, still appear free from emotions. There is still a taint or suspicion of irrationality surrounding most emotions |  |
 |  |  |  |
+
+
+***
+
+## [XXX](YYY) (XXXX.XX)
+`XXX`
+- **Year & Author**: 
+- **Objective**: 
+- **Problem Statement**：
+- **Methods**：
+- **Findings**:
+- **Dataset**: 
+- **Experiment**:
+- **Conclusion**: 
+
