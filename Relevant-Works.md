@@ -34,6 +34,8 @@ Similarity and LSTM](http://www.inass.org/2019/2019083114.pdf): `LDA`
 * 2019.13 - [An evaluation of document clustering and topic modelling in two online social networks: Twitter and Reddit](https://sci-hub.se/10.1016/j.ipm.2019.04.002)
 * 2019.14 - [Word-level Emotion Embedding based on Semi-Supervised Learning for Emotional Classification in Dialogue](https://sci-hub.se/10.1109/bigcomp.2019.8679196): ✔️ `Word Embedding`
 * 2019.15 - [SemEval-2019 Task 3: EmoContext Contextual Emotion Detection in Text](https://www.aclweb.org/anthology/S19-2005.pdf): ✔️
+* 2019.16 - [NELEC at SemEval-2019 Task 3: Think Twice Before Going Deep](https://www.researchgate.net/publication/332300305_NELEC_at_SemEval-2019_Task_3_Think_Twice_Before_Going_Deep) 
+
 
 ## 2018
 * 2018.1 - [An Approach Towards Identification and Prevention of Riots by Analysis of Social Media Posts in Real-Time](https://sci-hub.tw/10.1109/confluence.2018.8442714): `NLP`, `SA`
