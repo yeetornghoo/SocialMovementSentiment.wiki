@@ -66,6 +66,7 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf)
 * 2016.4 - [Modeling Precursors for Event Forecasting via Nested Multi-Instance Learning](https://www.kdd.org/kdd2016/papers/files/rfp1131-ningA.pdf) 💡
 * 2016.5 - [Advancing Fine-Grained Emotion Recognition in Short Text](https://core.ac.uk/download/pdf/148024505.pdf) 💡
 * 2016.6 - [Comparison of emotion lexicons](https://ieeexplore.ieee.org/document/7753440) 💡
+* 2016.7 - [A hybrid approach to the sentiment analysis problem at the sentence level](https://sci-hub.se/10.1016/j.knosys.2016.05.040)
 
 ## 2015
 * 2015.1 - [Computational Approach to Detecting and Predicting Occupy Protest Events](https://sci-hub.tw/10.1109/iiki.2015.28): `GDELT`
