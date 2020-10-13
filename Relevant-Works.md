@@ -22,7 +22,7 @@
 ## 2019
 * 2019.1 - [Tracking Political Events in Social Media: A Case Study of Hong Kong Protests](https://sci-hub.se/10.1109/bigdata47090.2019.9006462): 👍 `SA`
 * 2019.2 - ~~[EmoMix: Building an Emotion Lexicon for Compound - Emotion Analysis](https://www.iccs-meeting.org/archive/iccs2019/papers/115360349.pdf)~~: ✔️ `Lexicon`
-* 2019.3 - ~~[Event Triggered Social Media Chatter: A New Modeling Framework](https://sci-hub.se/10.1109/tcss.2019.2897674)~~: 😑
+* 2019.3 - ~~[Event Triggered Social Media Chatter: A New Modeling Framework](https://sci-hub.se/10.1109/tcss.2019.2897674)~~
 * 2019.4 - [Social movement in stages: a reply to Schutziner and Goldberg](https://sci-hub.se/10.1111/jtsb.12205): 👍`SS`
 * 2019.5 - ~~[Twitter Data for Predicting Election Results: Insights from Emotion Classification](https://sci-hub.se/https://ieeexplore.ieee.org/document/8664560)~~: ✔️ `SA` `NRC`
 * 2019.6 - [Word-Level Emotion Embedding Based on Semi-Supervised Learning for Emotional Classification in Dialogue](https://sci-hub.se/10.1109/bigcomp.2019.8679196): 👍`SA`
@@ -35,22 +35,20 @@
 Similarity and LSTM](http://www.inass.org/2019/2019083114.pdf): ✔️ `LDA`
 * 2019.13 - [An evaluation of document clustering and topic modelling in two online social networks: Twitter and Reddit](https://sci-hub.se/10.1016/j.ipm.2019.04.002): 👍 `TM`
 * 2019.14 - ~~[Sentiment analysis for mining texts and social networks data: Methods and tools](https://www.researchgate.net/publication/335467930_Sentiment_analysis_for_mining_texts_and_social_networks_data_Methods_and_tools)~~: ✔️
-* 2019.15 - ~~[SemEval-2019 Task 3: EmoContext Contextual Emotion Detection in Text](https://www.aclweb.org/anthology/S19-2005.pdf)~~: 😑 Poor performance compared to other participants in SemEval-2019
+* 2019.15 - ~~[SemEval-2019 Task 3: EmoContext Contextual Emotion Detection in Text](https://www.aclweb.org/anthology/S19-2005.pdf)~~
 * 2019.16 - [NELEC at SemEval-2019 Task 3: Think Twice Before Going Deep](https://www.researchgate.net/publication/332300305_NELEC_at_SemEval-2019_Task_3_Think_Twice_Before_Going_Deep): 👍 3rd Place  
 * 2019.17 - ~~[Learning Sentiment-Specific Word Embedding for Twitter Sentiment Classification](https://www.aclweb.org/anthology/P14-1146.pdf)~~: ✔️ Sentiment Polarity (+ve and -ve) only and not moods
 
-
-
 ## 2018
-* 2018.1 - [An Approach Towards Identification and Prevention of Riots by Analysis of Social Media Posts in Real-Time](https://sci-hub.se/10.1109/confluence.2018.8442714): `NLP`, `SA`
-* 2018.2 - [Forecasting Civil Unrest Using Social Media and Protest Participation Theory](https://sci-hub.se/10.1109/tcss.2017.2763128): `GDELT`
-* 2018.3 - [Social pressure analysis of local events using social media data](https://sci-hub.se/https://ieeexplore.ieee.org/document/8374751): `LDA`
-* 2018.4 - [March with and Without Feet: The Talking About Protests and Beyond](https://link.springer.com/chapter/10.1007/978-3-030-01129-1_9) 💡
-* 2018.5 - [敬畏感的情绪成分分析：基于社交网络的文本挖掘](https://osf.io/mdw46/)
+* 2018.1 - ~~[An Approach Towards Identification and Prevention of Riots by Analysis of Social Media Posts in Real-Time](https://sci-hub.se/10.1109/confluence.2018.8442714)~~: `NLP` `SA`
+* 2018.2 - ~~[Forecasting Civil Unrest Using Social Media and Protest Participation Theory](https://sci-hub.se/10.1109/tcss.2017.2763128)~~: ✔️ `GDELT`
+* 2018.3 - ~~[Social pressure analysis of local events using social media data](https://sci-hub.se/https://ieeexplore.ieee.org/document/8374751)~~: `LDA`
+* 2018.4 - [March with and Without Feet: The Talking About Protests and Beyond](https://www.researchgate.net/publication/327747097_March_with_and_Without_Feet_The_Talking_About_Protests_and_Beyond_10th_International_Conference_SocInfo_2018_St_Petersburg_Russia_September_25-28_2018_Proceedings_Part_I/link/5c90e534a6fdcc38175d0539/download) 💡
+* 2018.5 - ~~[敬畏感的情绪成分分析：基于社交网络的文本挖掘](https://osf.io/mdw46/)~~
 * 2018.6 - [On the Public Perception of Police Forces in Riot Events The Role of Emotions in Three Major Social Networks During the 2017 G20 Riots
-March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf)
-* 2018.7 - [On the Public Perception of Police Forces in Riot Events](https://www.scitepress.org/Papers/2018/67633/67633.pdf) 💡
-* 2018.8 - [CARER: Contextualized Affect Representations for Emotion Recognition](https://www.aclweb.org/anthology/D18-1404/)
+March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf): 👍
+* 2018.7 - XXXX
+* 2018.8 - [CARER: Contextualized Affect Representations for Emotion Recognition](https://www.aclweb.org/anthology/D18-1404.pdf)
 * 2018.9 - [Emotions in everyday life during social movements: Prospective predictions of mental health](https://www.researchgate.net/publication/316861734_Emotions_in_everyday_life_during_social_movements_Prospective_predictions_of_mental_health)
 * 2018.10 - [Emotions in Social Movements](https://www.researchgate.net/publication/323345284_Emotions_in_Social_Movements) 👍
 * 2018.11 - [ULW-DMM: An Effective Topic Modeling Method for Microblog Short Text](https://sci-hub.se/10.1109/access.2018.2885987)
