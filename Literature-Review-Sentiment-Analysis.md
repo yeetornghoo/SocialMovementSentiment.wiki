@@ -28,16 +28,27 @@ situation in protest movement even violent conflicts
 | 2 | In the process of gaining attention and framing, arousing the anger or negative emotion of the public is a strategy of mobilization in political movement. Anger is central to politics both as a diffuse sentiment citizens experience, and the emotion political organizers need to capture and channel, which they do by offering up an ‘enemy’ they identify as the source of the problem |
 
 ## [SemEval-2019 Task 3: EmoContext Contextual Emotion Detection in Text](https://www.aclweb.org/anthology/S19-2005.pdf) (2019.15)
-`Sentiment` `SemEval-2019 Task 3`
+`Sentiment` `SemEval-2019 Task 3` `Glove` `LSTM`
 - **Year & Author**: 2019, Ankush Chatterjee (Microsoft)
 - **Objective**: To be able to understand human emotion from a dialog
 - **Problem Statement**: For instance, as humans, on reading “Why don’t you ever text me!” we can either interpret it as a sad or angry emotion and the same ambiguity exists for machines.
+- **Methods**：Deep Learning: Glove (100 Dimension) and LSTM, Emoji2Vec
+- **Findings**: Compared to other competitors, BERT, ELMO, and Glove are frequent used and delivered good result
+- **Dataset**: [Sam Eval 2019](https://aka.ms/emocontextdata)
+- **Experiment**: 
+- **Conclusion**: Glove and LSTM in this paper is not top 15
+
+
+## [NELEC at SemEval-2019 Task 3: Think Twice Before Going Deep](https://www.researchgate.net/publication/332300305_NELEC_at_SemEval-2019_Task_3_Think_Twice_Before_Going_Deep) (2019.16)
+`Sentiment` `SemEval-2019 Task 3` `Glove` `LSTM`
+- **Year & Author**: 2020, Parag Agrawal (Microsoft)
+- **Objective**:
+- **Problem Statement**
 - **Methods**：
 - **Findings**:
 - **Dataset**: [Sam Eval 2019](https://aka.ms/emocontextdata)
 - **Experiment**:
 - **Conclusion**: 
-
 
 ## [Learning Sentiment-Specific Word Embedding for Twitter Sentiment Classification](https://www.aclweb.org/anthology/P14-1146.pdf) (2019.15)
 `Sentiment` `Social Movement`
