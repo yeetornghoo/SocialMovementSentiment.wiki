@@ -71,7 +71,7 @@ noisy, and often results are not comparable across studies.
 - **Experiment**:
 - **Conclusion**: 
 
-## [Short Text Topic Modeling Techniques, Applications, and Performance: A Survey](https://sci-hub.se/10.1109/tkde.2020.2992485) (YYYY.I)
+## [Aspect-based Sentiment Analysis on mobile phone reviews with LDA](https://sci-hub.se/10.1145/3340997.3341012) (2020.6)
 `XXX`
 - **Year & Author**: 
 - **Objective**: 
@@ -82,7 +82,7 @@ noisy, and often results are not comparable across studies.
 - **Experiment**:
 - **Conclusion**: 
 
-## [Aspect-based Sentiment Analysis on mobile phone reviews with LDA](https://sci-hub.se/10.1145/3340997.3341012) (YYYY.I)
+## [Short Text Topic Modeling Techniques, Applications, and Performance: A Survey](https://sci-hub.se/10.1109/tkde.2020.2992485) (2020.7)
 `XXX`
 - **Year & Author**: 
 - **Objective**: 
@@ -92,6 +92,7 @@ noisy, and often results are not comparable across studies.
 - **Dataset**: 
 - **Experiment**:
 - **Conclusion**: 
+
 
 ## [Title](link) (YYYY.I)
 `XXX`
