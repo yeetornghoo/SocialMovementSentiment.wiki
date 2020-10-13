@@ -17,7 +17,7 @@
 * 2020.6 - [A review of topic modeling methods](https://sci-hub.se/10.1145/3340997.3341012)
 * 2020.7 - [Short Text Topic Modeling Techniques, Applications, and Performance: A Survey](https://sci-hub.se/10.1109/tkde.2020.2992485)
 * 2020.8 - [Hybrid Neural Network for Sina Weibo Sentiment Analysis](https://sci-hub.se/10.1109/tcss.2020.2998092): ✔️ `Hybrid`
-* 2020.9 - [Enhanced Twitter Sentiment Analysis Using Hybrid Approach and by Accounting Local Contextual Semantic(https://www.semanticscholar.org/paper/Enhanced-Twitter-Sentiment-Analysis-Using-Hybrid-by-Gupta-Joshi/47403a01e0ebf410618af30ca7829ab42869d0e6): ✔️ `Hybrid`
+* 2020.9 - [Enhanced Twitter Sentiment Analysis Using Hybrid Approach and by Accounting Local Contextual Semantic](https://www.semanticscholar.org/paper/Enhanced-Twitter-Sentiment-Analysis-Using-Hybrid-by-Gupta-Joshi/47403a01e0ebf410618af30ca7829ab42869d0e6): ✔️ `Hybrid`
 
 ## 2019
 * 2019.1 - [Tracking Political Events in Social Media: A Case Study of Hong Kong Protests](https://sci-hub.tw/10.1109/bigdata47090.2019.9006462)
