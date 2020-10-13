@@ -36,6 +36,8 @@ Similarity and LSTM](http://www.inass.org/2019/2019083114.pdf): `LDA`
 * 2019.15 - [SemEval-2019 Task 3: EmoContext Contextual Emotion Detection in Text](https://www.aclweb.org/anthology/S19-2005.pdf): 👎 Poor performance compared to other participants in SemEval-2019
 * 2019.16 - [NELEC at SemEval-2019 Task 3: Think Twice Before Going Deep](https://www.researchgate.net/publication/332300305_NELEC_at_SemEval-2019_Task_3_Think_Twice_Before_Going_Deep): 👍 3rd Place  
 * 2019.17 - [Learning Sentiment-Specific Word Embedding for Twitter Sentiment Classification](https://www.aclweb.org/anthology/P14-1146.pdf): 🔩 Sentiment Polarity (+ve and -ve) only and not moods
+* 2019.18 - [Sentiment analysis for mining texts and social networks data: Methods and tools](https://www.researchgate.net/publication/335467930_Sentiment_analysis_for_mining_texts_and_social_networks_data_Methods_and_tools)
+
 
 ## 2018
 * 2018.1 - [An Approach Towards Identification and Prevention of Riots by Analysis of Social Media Posts in Real-Time](https://sci-hub.tw/10.1109/confluence.2018.8442714): `NLP`, `SA`
