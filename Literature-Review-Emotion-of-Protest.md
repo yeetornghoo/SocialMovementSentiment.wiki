@@ -1,15 +1,22 @@
-## [Social movement in stages: a reply to Schutziner and Goldberg](https://sci-hub.se/10.1111/jtsb.12205) (2019.4)
+## [The Stages of Mass Mobilization: Separate Phenomena and Distinct Causal Mechanisms](https://sci-hub.se/10.1111/jtsb.12187) (2018.12)
 `XXX`
-- **Year & Author**: 
-- **Objective**: 
+- **Year & Author**: 2018, Doron Shultziner
+- **Objective**: to decomposes mass mobilization into three main phenomena: origins, protest and outcome
 - **Problem Statement**：
 - **Methods**：
 - **Findings**:
+
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/wiki/lr/lr-2018.12-1.jpg)
+  - Stage 1: Origin
+    - Aggrieved (`Angry`)
+    - `Fear`: afraid or pessimistic to do anything about it.
+    - Inspiration and hope (`trust`)
+
 - **Dataset**: 
 - **Experiment**:
 - **Conclusion**: 
 
-## [The Stages of Mass Mobilization: Separate Phenomena and Distinct Causal Mechanisms](https://sci-hub.se/10.1111/jtsb.12187) (2018.12)
+## [Social movement in stages: a reply to Schutziner and Goldberg](https://sci-hub.se/10.1111/jtsb.12205) (2019.4)
 `XXX`
 - **Year & Author**: 
 - **Objective**: 
