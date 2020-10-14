@@ -23,7 +23,7 @@
 * 2019.1 - [Tracking Political Events in Social Media: A Case Study of Hong Kong Protests](https://sci-hub.se/10.1109/bigdata47090.2019.9006462): 👍 `SA`
 * 2019.2 - ~~[EmoMix: Building an Emotion Lexicon for Compound - Emotion Analysis](https://www.iccs-meeting.org/archive/iccs2019/papers/115360349.pdf)~~: ✔️ `Lexicon`
 * 2019.3 - ~~[Event Triggered Social Media Chatter: A New Modeling Framework](https://sci-hub.se/10.1109/tcss.2019.2897674)~~
-* 2019.4 - [Social movement in stages: a reply to Schutziner and Goldberg](https://sci-hub.se/10.1111/jtsb.12205): 👍`SS`
+* 2019.4 - ~~[Social movement in stages: a reply to Schutziner and Goldberg](https://sci-hub.se/10.1111/jtsb.12205)~~
 * 2019.5 - ~~[Twitter Data for Predicting Election Results: Insights from Emotion Classification](https://sci-hub.se/https://ieeexplore.ieee.org/document/8664560)~~: ✔️ `SA` `NRC`
 * 2019.6 - [Word-Level Emotion Embedding Based on Semi-Supervised Learning for Emotional Classification in Dialogue](https://sci-hub.se/10.1109/bigcomp.2019.8679196): 👍`SA`
 * 2019.7 - [Sentiment Analysis and Emotion Extraction: A Review of Research Paradigm](https://sci-hub.se/10.1109/icasert.2019.8934654): 👍`SA`
