@@ -59,8 +59,8 @@ transformation and punctuation removal
 - **Conclusion**: LDA has better performance than other, PCA second, NMF third
 
 ## [Aspect-based Sentiment Analysis on mobile phone reviews with LDA](https://sci-hub.se/10.1145/3340997.3341012) (2020.6)
-`XXX`
-- **Year & Author**: 
+`TM` `LDA`
+- **Year & Author**: 2020, Ye Yiran
 - **Objective**:  aspects should also be weighted for highlighting significance of various aspects appropriate to a domain
 - **Problem Statement**：
 - **Methods**：
@@ -70,15 +70,16 @@ transformation and punctuation removal
 - **Dataset**: Amazon Dataset
 
 ## [Short Text Topic Modeling Techniques, Applications, and Performance: A Survey](https://sci-hub.se/10.1109/tkde.2020.2992485) (2020.7)
-`XXX`
-- **Year & Author**: 
-- **Objective**: 
-- **Problem Statement**：
-- **Methods**：
+`Topic modeling` `Short text` `Sparseness` `Short text topic modeling`
+- **Year & Author**: 2020, Jipeng Qiang
+- **Objective**: Comprehensive review of various short text topic modeling techniques proposed in the literature
+- **Problem Statement**：Traditional long text topic modeling algorithms (e.g., PLSA and LDA) based on word co-occurrences cannot solve this problem very well since only very limited word co-occurrence information is available in short texts. 
 - **Findings**:
-- **Dataset**: 
-- **Experiment**:
-- **Conclusion**: 
+  - Dirichlet multinomial mixture (DMM) based methods:
+  - Global word co-occurrences based methods
+  - Self-aggregation based methods
+- **Dataset**: 6 datasets to verify the models
+- **Conclusion**: word embeddings (LF-DMM, GPU-DMM, and GPUPDMM) are the most promising in short text topic modeling,
 
 ## [An evaluation of document clustering and topic modelling in two online social networks: Twitter and Reddit](https://sci-hub.se/10.1016/j.ipm.2019.04.002) (2019.13)
 `Twitter` `Reddit`
@@ -88,7 +89,15 @@ clustering methods, and we include a Latent Dirichlet Allocation topic model for
 - **Problem Statement**：Many techniques have been developed over the years, ranging from text mining and clustering methods to latent topic models and neural embedding approaches. However, many of these methods deliver poor results when applied to OSN data as such text is notoriously short and
 noisy, and often results are not comparable across studies.
 - **Methods**：
+  1. Data Preparation: nltk (tokenize), TfidfVectorizer function from sklearn 0.19.1 for the tfidf method and the weighted word2vec
+  2. Feature representations: tf-idf, word2vec, bag of words, doc2vec
+  3. Clustering: k-means clustering algorithm, hierarchical agglomerative clustering algorithm, Non-negative Matrix Factorisation
+(NMF) algorithm, DBSCAN clustering algorithm
 - **Findings**:
 - **Dataset**: 
-- **Experiment**:
+  - Twitter stream filtered by #Auspol, 29,283 tweets
+  - RepLab 2013 competition Twitter data, 2657 tweets
+  - Reddit data from May 2015, 40,000 parent comments
 - **Conclusion**: 
+  - doc2vec and tf-idf weighted mean word embedding representations delivered better results than simple averages of word embedding vectors in document clustering tasks
+  - k-means clustering provided the best performance with doc2vec embeddings
