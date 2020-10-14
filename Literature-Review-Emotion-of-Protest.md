@@ -1,5 +1,5 @@
 ## [The Stages of Mass Mobilization: Separate Phenomena and Distinct Causal Mechanisms](https://sci-hub.se/10.1111/jtsb.12187) (2018.12)
-`XXX`
+`Mass Mobilization` `Moods`
 - **Year & Author**: 2018, Doron Shultziner
 - **Objective**: to decomposes mass mobilization into three main phenomena: origins, protest and outcome
 - **Problem Statement**：The notion that mass mobilization has analytically important stages is underappreciated in the literature
