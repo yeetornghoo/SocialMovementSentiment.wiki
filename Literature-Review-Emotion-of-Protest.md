@@ -43,17 +43,6 @@ or transformation of the protest to include or shift to institutionalized effort
 - **Conclusion**: Schultziner is correct to note that the analysis of social movement stages has been wrongly neglected for decades. But he has just scratched the surface. Introducing stages into our analysis of social movements' interactions with their full environment
 - **Remark**: This papar suggest to break into smaller stage. I think for my study, I only need 3 major stages 
 
-## [Activism via attention: interpretable spatiotemporal learning to forecast protest activities](https://sci-hub.se/10.1140/epjds/s13688-019-0183-y)  (2019.8)
-`XXX`
-- **Year & Author**: 
-- **Objective**: 
-- **Problem Statement**：
-- **Methods**：
-- **Findings**:
-- **Dataset**: 
-- **Experiment**:
-- **Conclusion**: 
-
 ## [An analysis of emotion-exchange motifs in multiplex networks during emergency events](https://link.springer.com/article/10.1007/s41109-019-0115-6) (2019.10)
 `XXX`
 - **Year & Author**: 
