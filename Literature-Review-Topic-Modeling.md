@@ -61,13 +61,13 @@ transformation and punctuation removal
 ## [Aspect-based Sentiment Analysis on mobile phone reviews with LDA](https://sci-hub.se/10.1145/3340997.3341012) (2020.6)
 `XXX`
 - **Year & Author**: 
-- **Objective**: 
+- **Objective**:  aspects should also be weighted for highlighting significance of various aspects appropriate to a domain
 - **Problem Statement**：
 - **Methods**：
-- **Findings**:
-- **Dataset**: 
-- **Experiment**:
-- **Conclusion**: 
+  1. Topic Modeling: LDA 
+  2. Download Data and Label topic and sentiment (SentiWordNet, +ve and -ve)
+- **Findings**: The accuracy of aspect screen was measured at 81%, aspect camera was measured at 77%, and aspect battery was measured at 79%
+- **Dataset**: Amazon Dataset
 
 ## [Short Text Topic Modeling Techniques, Applications, and Performance: A Survey](https://sci-hub.se/10.1109/tkde.2020.2992485) (2020.7)
 `XXX`
@@ -92,18 +92,3 @@ noisy, and often results are not comparable across studies.
 - **Dataset**: 
 - **Experiment**:
 - **Conclusion**: 
-
-## [Title](link) (YYYY.I)
-`XXX`
-- **Year & Author**: 
-- **Objective**: 
-- **Problem Statement**：
-- **Methods**：
-- **Findings**:
-- **Dataset**: 
-- **Experiment**:
-- **Conclusion**: 
-
-
-***
-# Experiment
