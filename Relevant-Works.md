@@ -45,7 +45,7 @@ Similarity and LSTM](http://www.inass.org/2019/2019083114.pdf): ✔️ `LDA`
 * 2018.1 - ~~[An Approach Towards Identification and Prevention of Riots by Analysis of Social Media Posts in Real-Time](https://sci-hub.se/10.1109/confluence.2018.8442714)~~: `NLP` `SA`
 * 2018.2 - ~~[Forecasting Civil Unrest Using Social Media and Protest Participation Theory](https://sci-hub.se/10.1109/tcss.2017.2763128)~~: ✔️ `GDELT`
 * 2018.3 - ~~[Social pressure analysis of local events using social media data](https://sci-hub.se/https://ieeexplore.ieee.org/document/8374751)~~: `LDA`
-* 2018.4 - [March with and Without Feet: The Talking About Protests and Beyond](https://www.researchgate.net/publication/327747097_March_with_and_Without_Feet_The_Talking_About_Protests_and_Beyond_10th_International_Conference_SocInfo_2018_St_Petersburg_Russia_September_25-28_2018_Proceedings_Part_I/link/5c90e534a6fdcc38175d0539/download) 💡
+* 2018.4 - [March with and Without Feet: The Talking About Protests and Beyond](https://www.researchgate.net/publication/327747097_March_with_and_Without_Feet_The_Talking_About_Protests_and_Beyond_10th_International_Conference_SocInfo_2018_St_Petersburg_Russia_September_25-28_2018_Proceedings_Part_I/link/5c90e534a6fdcc38175d0539/download) ✔️
 * 2018.5 - ~~[敬畏感的情绪成分分析：基于社交网络的文本挖掘](https://osf.io/mdw46/)~~
 * 2018.6 - [On the Public Perception of Police Forces in Riot Events The Role of Emotions in Three Major Social Networks During the 2017 G20 Riots
 March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf): 👍
@@ -65,7 +65,7 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf): 👍
 ## 2016
 * 2016.1 - [Comparison of Emotion Lexicons](https://ieeexplore.ieee.org/document/7753440)
 * 2016.2 - [The Emotions of Protest: Affective and Reactive Emotions in and around Social Movements](https://sci-hub.se/10.2307/684696)
-* 2016.3 - [Social Media Participation in an Activist Movement for Racial Equality](http://www.munmund.net/pubs/BLM_ICWSM16.pdf) 💡
+* 2016.3 - [Social Media Participation in an Activist Movement for Racial Equality](http://www.munmund.net/pubs/BLM_ICWSM16.pdf): ✔️ This paper can be reference for `prediction`
 * 2016.4 - [Modeling Precursors for Event Forecasting via Nested Multi-Instance Learning](https://www.kdd.org/kdd2016/papers/files/rfp1131-ningA.pdf) 💡
 * 2016.5 - [Advancing Fine-Grained Emotion Recognition in Short Text](https://core.ac.uk/download/pdf/148024505.pdf) 💡
 * 2016.6 - [Comparison of emotion lexicons](https://ieeexplore.ieee.org/document/7753440) 💡
@@ -85,7 +85,7 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf): 👍
 
 ## 2013
 * 2013.1 - [Emotions of Protest](https://www.researchgate.net/publication/270876523_Emotions_of_Protest)
-* 2013.2 - [The Digital Evolution of Occupy Wall Street](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3667169/) 💡
+* 2013.2 - [The Digital Evolution of Occupy Wall Street](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3667169/): ✔️
 * 2013.3 - [The social psychology of protest](https://journals.sagepub.com/doi/abs/10.1177/0011392113479314) 💡
 * 2013.4 - [The Political Psychology of Protest](https://doi.org/10.1027/1016-9040/a000156) 💡
 
