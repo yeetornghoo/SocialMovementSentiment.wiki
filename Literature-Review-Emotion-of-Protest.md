@@ -72,19 +72,3 @@ or transformation of the protest to include or shift to institutionalized effort
 | 402 | **Affects** and **Reactive** emotions are 2 ends of continuum with a grey area in the middle. At one end, love for a parent of loyalty to a country are usually strong and abiding affects, in the context of which many specific emotions reactions can come and go. `Anger` over a decision, at the other extreme, is usually a short-term response. In between are cases such as a respect of a political leader, which can be an ongoing affect or a responses to a particular action or a combination of the two. `fear` of abstract entities such as war or proposed nuclear reaction. also in the middle are what are the frequently labeled "mood": chronic or recurring feelings that do no always have a direct objective. They may begin as, and are shaped by, reactions, but they linger | Should identify the food as **Affects** and **Reactive**? |
 | 404 | There is a different emotions as transitory social roles, which are publicly defined and shaped as much as cognitive meanings are, and the emotions attendant to individual idiosyncrasies, personalities, and affective loyalties. The latter may be occasionally thwart the well-defined emotional expectations of those around one. But the **issue is not that of emotions, but of how individuals relate to social expectations**. There is always some individual variation in behavior, cognition and emptions response. This makes **social-scientific generalizations difficult, but no more so for emotions than for other aspects of social life**. |  |
 | 408 | The other exception is the collective-behavior approach, which traditionally acknowledged the importune of emotions - but by linking the anger of organized protestors to the fears of panics. For example John Ladland (1985:32; also McPhail, 1991), in describing the joys og crowds, recognizes the problematic emotions emphasized in the collective-behavior tradition, summed up in the image of a crowd: "with all the emotional baggage of irrationality, irritability, excess, fickleness, and violence.". Lofland seems to imply that **negative emotions such as fear and anger are closer to irrationality than positive ones such as joy**. And organized social movements, as opposed to crowds, still appear free from emotions. There is still a taint or suspicion of irrationality surrounding most emotions |  |
-|  |  |  |
-
-
-***
-
-## [XXX](YYY) (XXXX.XX)
-`XXX`
-- **Year & Author**: 
-- **Objective**: 
-- **Problem Statement**：
-- **Methods**：
-- **Findings**:
-- **Dataset**: 
-- **Experiment**:
-- **Conclusion**: 
-
