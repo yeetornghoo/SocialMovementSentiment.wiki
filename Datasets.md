@@ -29,3 +29,4 @@ on emotional events, written by 3000 people from different cultural backgrounds.
 https://elephrame.com/
 https://rmit.figshare.com/articles/dataset/2011_UK_Riots_Tweets/12356069
 https://fatalencounters.org/
+https://docs.google.com/spreadsheets/d/1dKmaV_JiWcG8XBoRgP8b4e9Eopkpgt7FL7nyspvzAsE/edit#gid=0
