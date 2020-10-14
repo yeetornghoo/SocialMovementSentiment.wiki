@@ -32,8 +32,7 @@
     - recognition of shared grievances or targets across individuals and groups
     - development of communication or signaling among those with grievances
     - target responses
-  - **Stage 2: Protest**
-    - “protest” could involve stages of initial protest, gathering size of protests or
+  - **Stage 2: Protest**: "protest" could involve stages of initial protest, gathering size of protests or
 fractionalization and internal polarization of the movement leading to shrinking protests, possible
 radicalization of the movement and adoption of more violent or disruptive tactics, interactions with
 counter‐movements that challenge the movement, and evolving state tactics of repression and
