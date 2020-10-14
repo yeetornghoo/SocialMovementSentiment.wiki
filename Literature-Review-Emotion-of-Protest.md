@@ -2,22 +2,22 @@
 `XXX`
 - **Year & Author**: 2018, Doron Shultziner
 - **Objective**: to decomposes mass mobilization into three main phenomena: origins, protest and outcome
-- **Problem Statement**：
-- **Methods**：
+- **Problem Statement**：The notion that mass mobilization has analytically important stages is underappreciated in the literature
 - **Findings**:
+  - **Stage 1: Origin**
+    - moral shock, Aggrieved (`Angry` is a prime motivator to action)
+    - `Fear`: afraid or pessimistic to do anything about it.
+    - Inspiration and hope (`trust`)
+  - **Stage 2: Protest**
+    - Transitions from negative emotions (shame, sadness, humiliation and depression) into positive emotions and moods such as pride, `joy`, hope (`trust`)
+    - Emotions of `anger` and enthusiasm may help activists overcome fear and rational self‐interest calculations, while dominance of other emotions such as fear and anxiety can hinder action
+  - **Stage 3: Outcome**
 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/wiki/lr/lr-2018.12-1.jpg)
-  
-    - Stage 1: Origin
-      - moral shock, Aggrieved (`Angry` is a prime motivator to action)
-      - `Fear`: afraid or pessimistic to do anything about it.
-      - Inspiration and hope (`trust`)
-    - Stage 2: Protest
+
+- **Conclusion**: The stages of origins, protest and outcome often follow similar patterns in mass movements, and within closely related phenomena such as democratization and revolutions (della Porta & Rossi, 2013, p. 4).
 
 
-- **Dataset**: 
-- **Experiment**:
-- **Conclusion**: 
 
 ## [Social movement in stages: a reply to Schutziner and Goldberg](https://sci-hub.se/10.1111/jtsb.12205) (2019.4)
 `XXX`
