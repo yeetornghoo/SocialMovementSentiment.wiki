@@ -44,28 +44,21 @@ or transformation of the protest to include or shift to institutionalized effort
 - **Remark**: This papar suggest to break into smaller stage. I think for my study, I only need 3 major stages 
 
 ## [An analysis of emotion-exchange motifs in multiplex networks during emergency events](https://link.springer.com/article/10.1007/s41109-019-0115-6) (2019.10)
-`XXX`
-- **Year & Author**: 
+`emotion-exchange` `motifs` `SA`
+- **Year & Author**: 2019, Ema Kušen
 - **Objective**: 
-- **Problem Statement**：
+  - Analysis of the emotion-exchange patterns that arise from Twitter messages sent during emergency events
+  - First, we examine whether common motifs exist that are shared across multiple topic-wise related events (in our case: shootings and terror attacks). 
+   - Second, we examine temporal aspects of the functional roles that different motifs play in each of the events we analyze.
+- **Problem Statement**：During crisis events, human behavior and the attitude towards the crisis is influenced by the information people have access to
 - **Methods**：
+  1. Data Collection: Download from Twitter by using APO
+  2. Emotion Labelling: NRC emotion-word lexicon and  AFINN lexicon for the intensity of an affect
+  3. Motif detection: ESU subgraph enumeration algorithm
 - **Findings**:
-- **Dataset**: 
-- **Experiment**:
-- **Conclusion**: 
-
-## [Contesting Austerity: A Comparative Approach to the Cycles of Protest in Portugal and Spain under the Great Recession (2008-2015)](https://www.repository.cam.ac.uk/bitstream/handle/1810/294263/PhD%20Thesis%20TC.pdf?sequence=1) (2019.11)
-`XXX`
-- **Year & Author**: 
-- **Objective**: 
-- **Problem Statement**：
-- **Methods**：
-- **Findings**:
-- **Dataset**: 
-- **Experiment**:
-- **Conclusion**: 
-
-
+  - In our data-sets, `fear` is a common dominant emotion in all data-sets, with `anger` and `sadness` consistently following after the expression of fear in the post-event period
+   - In comparison, anger and sadness consistently express two different types of reactions to the event, either fury and hate towards the one to blame
+   - upon learning about a shooting or a terror attack when we observe a high intensity of fear, anger, and sadness
 
 
 ## [The Emotions of Protest: Affective and Reactive Emotions In and Around Social Movements](https://link.springer.com/article/10.1023/A:1022175308081) (1998.1)
