@@ -9,36 +9,36 @@
 # Papers
 
 ## 2020
-* 2020.1 - ~~[Online Social Media Interaction and Offline Protest Movement: Patterns in 2019 Hong Kong](https://ieeexplore.ieee.org/document/9181329)~~: ✔️ `SnowNLP` `SA`
-* 2020.2 - ~~[Location based Human Behavior Analysis on Products or Events](https://sci-hub.se/https://ieeexplore.ieee.org/document/9155869)~~: ✔️ `SA`
-* 2020.3 - ~~[Social Media and Protest Attitudes During Movement Abeyance: A Study of Hong Kong University Students](https://ijoc.org/index.php/ijoc/article/view/14917/3225)~~: ✔️ `Social Science`
+* 2020.1 - [Online Social Media Interaction and Offline Protest Movement: Patterns in 2019 Hong Kong](https://ieeexplore.ieee.org/document/9181329): ✔️ `SnowNLP` `SA`
+* 2020.2 - [Location based Human Behavior Analysis on Products or Events](https://sci-hub.se/https://ieeexplore.ieee.org/document/9155869): ✔️ `SA`
+* 2020.3 - [Social Media and Protest Attitudes During Movement Abeyance: A Study of Hong Kong University Students](https://ijoc.org/index.php/ijoc/article/view/14917/3225): ✔️ `Social Science`
 * 2020.4 - [A review of topic modeling methods](https://www.sciencedirect.com/science/article/abs/pii/S0306437920300703): 👍 `TM`
 * 2020.5 - [Using Topic Modeling Methods for Short-Text Data: A Comparative Analysis](https://www.frontiersin.org/articles/10.3389/frai.2020.00042/full): 👍 `TM`
 * 2020.6 - [Aspect-based Sentiment Analysis on mobile phone reviews with LDA](https://sci-hub.se/10.1145/3340997.3341012): 👍 `TM`
 * 2020.7 - [Short Text Topic Modeling Techniques, Applications, and Performance: A Survey](https://sci-hub.se/10.1109/tkde.2020.2992485): 👍 `TM`
 * 2020.8 - [Hybrid Neural Network for Sina Weibo Sentiment Analysis](https://sci-hub.se/10.1109/tcss.2020.2998092):  👍 `Hybrid` `SA`
-* 2020.9 - ~~[Enhanced Twitter Sentiment Analysis Using Hybrid Approach and by Accounting Local Contextual Semantic](https://www.semanticscholar.org/paper/Enhanced-Twitter-Sentiment-Analysis-Using-Hybrid-by-Gupta-Joshi/47403a01e0ebf410618af30ca7829ab42869d0e6)~~: ✔️ `Hybrid`
+* 2020.9 - [Enhanced Twitter Sentiment Analysis Using Hybrid Approach and by Accounting Local Contextual Semantic](https://www.semanticscholar.org/paper/Enhanced-Twitter-Sentiment-Analysis-Using-Hybrid-by-Gupta-Joshi/47403a01e0ebf410618af30ca7829ab42869d0e6): ✔️ `Hybrid`
 
 ## 2019
 * 2019.1 - [Tracking Political Events in Social Media: A Case Study of Hong Kong Protests](https://sci-hub.se/10.1109/bigdata47090.2019.9006462): 👍 `SA`
-* 2019.2 - ~~[EmoMix: Building an Emotion Lexicon for Compound - Emotion Analysis](https://www.iccs-meeting.org/archive/iccs2019/papers/115360349.pdf)~~: ✔️ `Lexicon`
+* 2019.2 - [EmoMix: Building an Emotion Lexicon for Compound - Emotion Analysis](https://www.iccs-meeting.org/archive/iccs2019/papers/115360349.pdf): ✔️ `Lexicon`
 * 2019.3 - ~~[Event Triggered Social Media Chatter: A New Modeling Framework](https://sci-hub.se/10.1109/tcss.2019.2897674)~~
 * 2019.4 - ~~[Social movement in stages: a reply to Schutziner and Goldberg](https://sci-hub.se/10.1111/jtsb.12205)~~
-* 2019.5 - ~~[Twitter Data for Predicting Election Results: Insights from Emotion Classification](https://sci-hub.se/https://ieeexplore.ieee.org/document/8664560)~~: ✔️ `SA` `NRC`
+* 2019.5 - [Twitter Data for Predicting Election Results: Insights from Emotion Classification](https://sci-hub.se/https://ieeexplore.ieee.org/document/8664560): ✔️ `SA` `NRC`
 * 2019.6 - [Word-Level Emotion Embedding Based on Semi-Supervised Learning for Emotional Classification in Dialogue](https://sci-hub.se/10.1109/bigcomp.2019.8679196): 👍`SA`
 * 2019.7 - [Sentiment Analysis and Emotion Extraction: A Review of Research Paradigm](https://sci-hub.se/10.1109/icasert.2019.8934654): 👍`SA`
 * 2019.8 - ~~[Activism via attention: interpretable spatiotemporal learning to forecast protest activities](https://sci-hub.se/10.1140/epjds/s13688-019-0183-y)~~: `SS`
-* 2019.9 - ~~[A scalable machine learning approach for measuring violent and peaceful forms of political protest participation with social media data](https://sci-hub.se/10.1371/journal.pone.0212834)~~: ✔️
+* 2019.9 - [A scalable machine learning approach for measuring violent and peaceful forms of political protest participation with social media data](https://sci-hub.se/10.1371/journal.pone.0212834): ✔️
 * 2019.10 - [An analysis of emotion-exchange motifs in multiplex networks during emergency events](https://link.springer.com/article/10.1007/s41109-019-0115-6): 👍 `SA`
-* 2019.11 - [Contesting Austerity: A Comparative Approach to the Cycles of Protest in Portugal and Spain under the Great Recession (2008-2015)](https://www.repository.cam.ac.uk/bitstream/handle/1810/294263/PhD%20Thesis%20TC.pdf?sequence=1): 👍 `SA`
+* 2019.11 - [Contesting Austerity: A Comparative Approach to the Cycles of Protest in Portugal and Spain under the Great Recession (2008-2015)](https://www.repository.cam.ac.uk/bitstream/handle/1810/294263/PhD%20Thesis%20TC.pdf?sequence=1): ✔️ `SA`
 * 2019.12 - [Sentiment Analysis of Hotel Reviews Using Latent Dirichlet Allocation, Semantic
 Similarity and LSTM](http://www.inass.org/2019/2019083114.pdf): ✔️ `LDA`
 * 2019.13 - [An evaluation of document clustering and topic modelling in two online social networks: Twitter and Reddit](https://sci-hub.se/10.1016/j.ipm.2019.04.002): 👍 `TM`
-* 2019.14 - ~~[Sentiment analysis for mining texts and social networks data: Methods and tools](https://www.researchgate.net/publication/335467930_Sentiment_analysis_for_mining_texts_and_social_networks_data_Methods_and_tools)~~: ✔️
+* 2019.14 - [Sentiment analysis for mining texts and social networks data: Methods and tools](https://www.researchgate.net/publication/335467930_Sentiment_analysis_for_mining_texts_and_social_networks_data_Methods_and_tools): ✔️
 * 2019.15 - ~~[SemEval-2019 Task 3: EmoContext Contextual Emotion Detection in Text](https://www.aclweb.org/anthology/S19-2005.pdf)~~
 * 2019.16 - [NELEC at SemEval-2019 Task 3: Think Twice Before Going Deep](https://www.researchgate.net/publication/332300305_NELEC_at_SemEval-2019_Task_3_Think_Twice_Before_Going_Deep): 👍 3rd Place  
-* 2019.17 - ~~[Learning Sentiment-Specific Word Embedding for Twitter Sentiment Classification](https://www.aclweb.org/anthology/P14-1146.pdf)~~: ✔️ Sentiment Polarity (+ve and -ve) only and not moods
-* 2019.18 - [Stages do matter; and there are even more of them to consider](https://sci-hub.se/10.1111/jtsb.12206)
+* 2019.17 - [Learning Sentiment-Specific Word Embedding for Twitter Sentiment Classification](https://www.aclweb.org/anthology/P14-1146.pdf): ✔️ Sentiment Polarity (+ve and -ve) only and not moods
+* 2019.18 - ~~[Stages do matter; and there are even more of them to consider](https://sci-hub.se/10.1111/jtsb.12206)~~
 
 
 ## 2018
