@@ -3,6 +3,7 @@
 - **Year & Author**: 2018, Doron Shultziner
 - **Objective**: to decomposes mass mobilization into three main phenomena: origins, protest and outcome
 - **Problem Statement**：The notion that mass mobilization has analytically important stages is underappreciated in the literature
+- **Methods**：literature review
 - **Findings**:
   - **Stage 1: Origin**
     - moral shock, Aggrieved (`Angry` is a prime motivator to action)
@@ -18,17 +19,29 @@
 - **Conclusion**: The stages of origins, protest and outcome often follow similar patterns in mass movements, and within closely related phenomena such as democratization and revolutions (della Porta & Rossi, 2013, p. 4).
 
 
-
-## [Social movement in stages: a reply to Schutziner and Goldberg](https://sci-hub.se/10.1111/jtsb.12205) (2019.4)
-`XXX`
-- **Year & Author**: 
-- **Objective**: 
-- **Problem Statement**：
-- **Methods**：
+## [Stages do matter; and there are even more of them to consider](https://sci-hub.se/10.1111/jtsb.12206) (2019.18)
+`Replied to 2018.12`
+- **Year & Author**: 2019, Jack A. Goldstone
+- **Objective**: Replied to 2018.12
+- **Problem Statement**：Paper 2018.12 too simple
+- **Methods**：literature review
 - **Findings**:
-- **Dataset**: 
-- **Experiment**:
-- **Conclusion**: 
+  - **Stage 1: Origin**: "origin" stage may have different stages
+    - grievance development
+    - grievance diffusion
+    - recognition of shared grievances or targets across individuals and groups
+    - development of communication or signaling among those with grievances
+    - target responses
+  - **Stage 2: Protest**
+    - “protest” could involve stages of initial protest, gathering size of protests or
+fractionalization and internal polarization of the movement leading to shrinking protests, possible
+radicalization of the movement and adoption of more violent or disruptive tactics, interactions with
+counter‐movements that challenge the movement, and evolving state tactics of repression and
+counter‐tactics of protest by the movement. Finally, the stage of protest might include expansion
+or transformation of the protest to include or shift to institutionalized efforts to pursue its goals
+  - **Stage 3: Outcome**: "outcomes" stage, the interactions among movements, publics, and other actors and institutions can lead to situations in which even group success – changing target policies and behaviors in the desired way – can lead to outcomes that are quite different from what the group had desired.
+- **Conclusion**: Schultziner is correct to note that the analysis of social movement stages has been wrongly neglected for decades. But he has just scratched the surface. Introducing stages into our analysis of social movements' interactions with their full environment
+- **Remark**: This papar suggest to break into smaller stage. I think for my study, I only need 3 major stages 
 
 ## [Activism via attention: interpretable spatiotemporal learning to forecast protest activities](https://sci-hub.se/10.1140/epjds/s13688-019-0183-y)  (2019.8)
 `XXX`
