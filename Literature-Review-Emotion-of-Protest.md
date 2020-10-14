@@ -7,10 +7,13 @@
 - **Findings**:
 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/wiki/lr/lr-2018.12-1.jpg)
-  - Stage 1: Origin
-    - Aggrieved (`Angry`)
-    - `Fear`: afraid or pessimistic to do anything about it.
-    - Inspiration and hope (`trust`)
+  
+    - Stage 1: Origin
+      - moral shock, Aggrieved (`Angry` is a prime motivator to action)
+      - `Fear`: afraid or pessimistic to do anything about it.
+      - Inspiration and hope (`trust`)
+    - Stage 2: Protest
+
 
 - **Dataset**: 
 - **Experiment**:
