@@ -13,9 +13,25 @@ Secondary dataset download from internet, it can be used to train the model for 
 
 ## Benchmark Dataset
 - ISEAR (International Survey on Emotion Antecedents and Reactions) [link 1](http://www.affective-sciences.org/researchmaterial), [Link 2](https://github.com/PoorvaRane/Emotion-Detector/blob/master/ISEAR.csv)
+- [SemEval 2018 - Task 1](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SemEval-2018-Task-1:-Affect-in-Tweets)
+- [SemEval 2019 - Task3](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SemEval-2019-Task-3:-EmoContext:-Contextual-Emotion-Detection-in-Text)
 
-- [SamEval 2018 - Task 1](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SamEval-2018-Task-1:-Affect-in-Tweets)
-- [SamEval 2019 - Task3](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SamEval-2019-Task-3:-EmoContext:-Contextual-Emotion-Detection-in-Text)
+
+| Plutchik's | SemEval 2018 | SemEval 2019 | ISEAR |
+| ------------- | ------------- | ------------- | ------------- |
+| fear| 1242 | | |
+| anger| 2544 | | |
+| sadness| | | |
+| trust| | | |
+| joy| 2477 | | |
+| surprise| | | |
+| anticipation| 978 | | |
+| disgust| 2602 | | |
+|  | Love (700) | | |
+|  | Love (700) | | |
+|  | Love (700) | | |
+
+
 
 # NOTE:
 We consider the nine benchmark datasets from Bostan and Klinger (2018)’s Unified Dataset, which vary in terms of their size, domain, quality and taxonomy. In the interest of space, we only discuss three of these datasets here, chosen based on their diversity of domains. In our experiments,
