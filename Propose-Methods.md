@@ -6,7 +6,7 @@ From data collection, preparation, sentiment classification and label raw data
 - Labeled datasets: Each of the datasets has different mood class. Need to combine them to a standard mood
 - Unlabeled datasets: 
   - First use SQL to extract only high retweet and favorite tweets (high impact), 
-  - Find the mood class and intensity by using NRC. 
+  - Find the mood class and intensity by using NRC. (Need to discuss [benchmark dataset](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Datasets/_edit#benchmark-dataset))
   - Use pandas to filter intensity score < x (May be the top 25% on the bell curve)
 ### Data Preparation
 Standard Data Cleaning and NLP steps ([here](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning))
@@ -15,7 +15,8 @@ Standard Data Cleaning and NLP steps ([here](https://github.com/yeetornghoo/Soci
 - Will try 3 approaches **DTM** (Dynamic Topic Models), **CTTM** (Continuous-Time Topic Modeling), and **SATM** (Self-Aggregating Topic Models)
 ### Sentiment Analysis
 - [LR](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Literature-Review-Sentiment-Analysis)
-- Will try 3 Glove and BERT
+- Will try Glove and BERT, Hybrid Method (NRC and ML)
+
 
 ## Part 2
 This section is to understanding the social movement cycle by using statistic method. According to the [LR](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Literature-Review-Emotion-of-Protest), especially **Doron Shultziner**. He proposed that the cycle should have 3 stages (Origin, Protest, Outcome). The mood and sequence that he described (`Anger`, `Fear`, and `Sad`) are quite similar to my preliminary check on [Minnesota tweets](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-1)). I think I can continue on this direction to make sure the Part A above is accurate and label the mood on more tweets. Use Statistic method (Time Serues, Anova? TBC) to prove it. (Show Dr by using Tableau)
