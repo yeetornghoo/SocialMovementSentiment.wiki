@@ -8,6 +8,7 @@ Changed from 5 Sept 2020 to 15 Oct 2020
   - Start Development? Can use LAB?
   - Sample Thesis?
   - Publication? on Medium.com ([1](https://medium.com/@carlson.hoo/reading-the-emotions-of-blacklivesmatter-minnesota-2e64d9ca7216), [2](https://medium.com/@carlson.hoo/multi-class-sentiment-lexicon-comparison-44f22833562e))
+  - All material on github, public and open
 
 *****
 
