@@ -19,19 +19,20 @@ Secondary dataset download from internet, it can be used to train the model for 
 
 | Plutchik's | SemEval 2018 | SemEval 2019 | ISEAR |
 | ------------- | ------------- | ------------- | ------------- |
-| fear| 1242 | | |
-| anger| 2544 | | |
-| sadness| | | |
-| trust| | | |
-| joy| 2477 | | |
-| surprise| | | |
+| fear| 1242 |  | 1,074 |
+| anger| 2,544 | 5,506 | 1,079 |
+| sadness| 2,008 | 5,463 | 1,082 |
+| trust| 357 | | |
+| joy| 2,477 | Happy (4,243) | 1,094 |
+| surprise| 361 | | |
 | anticipation| 978 | | |
-| disgust| 2602 | | |
-|  | Love (700) | | |
-|  | Love (700) | | |
-|  | Love (700) | | |
-
-
+| disgust| 2,602 | | 1,066 |
+| | Love (700) | | |
+| | optimism (1984) | | |
+| | pessimism (795) | | |
+| |  | Others (14,984) | |
+| | | | shame (1071 ) |
+| | | | guilt (1,049) |
 
 # NOTE:
 We consider the nine benchmark datasets from Bostan and Klinger (2018)’s Unified Dataset, which vary in terms of their size, domain, quality and taxonomy. In the interest of space, we only discuss three of these datasets here, chosen based on their diversity of domains. In our experiments,
