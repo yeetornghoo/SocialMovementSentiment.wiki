@@ -3,6 +3,7 @@ Changed from 5 Sept 2020 to 15 Oct 2020
 - [Literature Review / Related Work](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Relevant-Works)
 - [Research Objective / Question](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Research-Objectives)
 - [Method](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Propose-Methods)
+- What next? Proposal (English/Malay), Start Development? Can use LAB?
 
 *****
 
