@@ -6,7 +6,7 @@ From data collection, preparation, sentiment classification and label raw data
 - Labeled datasets: Each of the datasets has different mood class. Need to combine them to a standard mood
 - Unlabeled datasets: 
   - First use SQL to extract only high retweet and favorite tweets (high impact), 
-  - Find the mood class and intensity by using NRC. (Need to discuss [benchmark dataset](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Datasets/_edit#benchmark-dataset))
+  - Find the mood class and intensity by using NRC. (❓ Need to discuss [benchmark dataset](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Datasets/_edit#benchmark-dataset))
   - Use pandas to filter intensity score < x (May be the top 25% on the bell curve)
 ### Data Preparation
 Standard Data Cleaning and NLP steps ([here](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning))
