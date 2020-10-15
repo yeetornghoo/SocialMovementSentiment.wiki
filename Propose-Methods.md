@@ -3,10 +3,12 @@ From data collection, preparation, sentiment classification and label raw data
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/wiki/lr/mwthod-01-dataset.jpg)
 ### Data Collection
 - Combine 3 labeled datasets and 2 unlabeled datasets to build training dataset
-- Labeled datasets: Each of the datasets has different mood class. Need to combine them to a standard mood
+- Labeled datasets: 
+  - Each of the datasets has different mood class, need to combine them to a [standard mood] 
+  - ❓ It is okay to ignore some mood not in Plutchik's. [Refer Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Datasets#benchmark-dataset) 
 - Unlabeled datasets: 
   - First use SQL to extract only high retweet and favorite tweets (high impact), 
-  - Find the mood class and intensity by using NRC. (❓ Need to discuss [benchmark dataset](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Datasets/_edit#benchmark-dataset))
+  - Find the mood class and intensity by using NRC. [Refer dataset](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Datasets#primary-dataset)
   - Use pandas to filter intensity score < x (May be the top 25% on the bell curve)
 ### Data Preparation
 Standard Data Cleaning and NLP steps ([here](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning))
