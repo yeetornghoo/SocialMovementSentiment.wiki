@@ -1,10 +1,4 @@
 ### 🕐 25 Sept 2020
-- Studies have been done
-  - [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
-  - [Lexicon Library / Combined Mood Set](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Grained-Sentiment-Classification-By-Lexicon)
-  - [Live Tweet Dataset - BLM Mennesota Tweets](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-1)) to discuss following
-  - To determine the sentiment mood by __Intensity Score__ or __Tweet Count__
-  - __NRC__ or __DepecheMood++__
 - [Literature Review / Related Work](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Relevant-Works)
 - [Research Objective / Question](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Research-Objectives)
 - [Method](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Propose-Methods)
