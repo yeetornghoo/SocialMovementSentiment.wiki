@@ -1,19 +1,13 @@
 ### 🕐 25 Sept 2020
-- [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
-  - Already Implemented the data cleaning and NLP steps
-    - Combine Lemmatized word and standard word - because it check by Lexicon word, so extra word as long as not in the lexicon should not be a problem
-    - Do not handle emoji, hashtag, and sarcasms
-- [Lexicon Library / Combined Mood Set](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Grained-Sentiment-Classification-By-Lexicon)
-  - Lexicon Mode to classify the sentiment. Simple sum the intensity and count the number of tweets.
-  - Constructed a standard single mood set that can be used for NRC and DepecheMood++ for easy comparison
+- Studies have been done
+  - [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
+  - [Lexicon Library / Combined Mood Set](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Grained-Sentiment-Classification-By-Lexicon)
   - [Live Tweet Dataset - BLM Mennesota Tweets](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-1)) to discuss following
-    - To determine the sentiment mood by __Intensity Score__ or __Tweet Count__
-    - __NRC__ or __DepecheMood++__
-  - Performance Comparison on Benchmark Dataset
-    - [ISEAR](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/ISEAR-(International-Survey-on-Emotion-Antecedents-and-Reactions))
-    - [SamEval 2018](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SamEval-2018-Task-1:-Affect-in-Tweets)
-    - [SamEval 2019](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SamEval-2019-Task-3:-EmoContext:-Contextual-Emotion-Detection-in-Text)
+  - To determine the sentiment mood by __Intensity Score__ or __Tweet Count__
+  - __NRC__ or __DepecheMood++__
+- [Literature Review / Related Work](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Relevant-Works)
 - [Research Objective / Question](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Research-Objectives)
+- [Method](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Propose-Methods)
 
 *****
 
