@@ -19,5 +19,7 @@ From the Research Objective 1 and 2 above, use one of the topic or sentiment tre
 * [Minneapolis Police Use Of Force](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Secondary-Dataset:-Minneapolis-Police-Use-of-Force)
 * [Minneapolis Shots Fired](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Secondary-Dataset:-Minneapolis-Shots-Fired)
 * [Saint Paul Crime Incidents](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Secondary-Dataset:--Saint-Paul-Crime-Incidents)
+
 <br /><br /><br /><br />
+
 See Method [here](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Propose-Methods)
