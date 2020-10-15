@@ -49,7 +49,7 @@ Similarity and LSTM](http://www.inass.org/2019/2019083114.pdf): ✔️ `LDA`
 * 2018.5 - ~~[敬畏感的情绪成分分析：基于社交网络的文本挖掘](https://osf.io/mdw46/)~~
 * 2018.6 - [On the Public Perception of Police Forces in Riot Events The Role of Emotions in Three Major Social Networks During the 2017 G20 Riots
 March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf): 👍
-* 2018.7 - [Stages of Hong Kong's democratic movement](https://sci-hub.se/10.1177/2057891118815777) 💡
+* 2018.7 - ~~[Stages of Hong Kong's democratic movement](https://sci-hub.se/10.1177/2057891118815777)~~
 * 2018.8 - [CARER: Contextualized Affect Representations for Emotion Recognition](https://www.aclweb.org/anthology/D18-1404.pdf)
 * 2018.9 - [Emotions in everyday life during social movements: Prospective predictions of mental health](https://www.researchgate.net/publication/316861734_Emotions_in_everyday_life_during_social_movements_Prospective_predictions_of_mental_health)
 * 2018.10 - [Emotions in Social Movements](https://www.researchgate.net/publication/323345284_Emotions_in_Social_Movements) 👍
