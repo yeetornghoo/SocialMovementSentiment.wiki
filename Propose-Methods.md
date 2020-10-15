@@ -1,6 +1,9 @@
+# Overall
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/wiki/overall-method.png)
+
 ## Part 1
 From data collection, preparation, sentiment classification and label raw data
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/wiki/lr/mwthod-01-dataset.jpg)
+
 ### Data Collection
 - Combine 3 labeled datasets and 2 unlabeled datasets to build training dataset
 - Labeled datasets: 
