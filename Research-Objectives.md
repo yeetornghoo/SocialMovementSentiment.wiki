@@ -3,6 +3,11 @@
 ### Research Objective 1: Topic Modeling and Sentiment Analysis
 - In most of the social movement, always has grievances toward something. In most of the case it will have support or oppose the grievances. In order to make it more accurate. **TM** (Topic Modeling) method is needed to filter out the tweets by topics.
 - Sentiment Analysis / Classification will be executed on the tweets already group by topic. Techniques are GloVe and BERT
+- ❓ Questions
+  - Do you see if my research need Topic Modeling? 
+  - Is Topic Modeling has research value?
+  - Is Aspect-Based and Topic Modeling the same?
+- See [Method: Part A](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Propose-Methods#part-1)
 
 ### Research Objective 2: Riot Cycle
 * To understand from Phycology and Social Science point of view, how the Riot, Social Movement, Civil Uprising Cycle or Stages are. 
@@ -11,6 +16,8 @@
 * Preliminary Assessment
   * [Black Lives Matter Tweets (Minnesota)](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-1))
   * [Black Lives Matter Tweets (Washington D.C)](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-2))
+- ❓ Questions
+  - Do you see if my research need Topic Modeling? Is Topic Modeling has research value?
 
 ### Research Objective 3: Predict Police Cases (Correlation to Sentiment)
 From the Research Objective 1 and 2 above, use one of the topic or sentiment trend line to do prediction of police cases reported. Below are the 5 example I investigated.
