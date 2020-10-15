@@ -3,12 +3,21 @@ use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are 
 - [#BlackLivesMetter Minnesota](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-1))
 - [#BlackLivesMetter Washington D.C](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-2))
 
+#### Other Activities
+- [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
+- Experiment on Tweets data above with 3 Lexicon Libraries. [Ref](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Grained-Sentiment-Classification-By-Lexicon)
+
+#### ❓ Questions
+- It is okay to combined and ignored some mood we don't need or part of Plutchik's
+- Seem like NRC has better result, and some papers also mentioned that. it is okay to use NRC?
+
 ## Benchmark Dataset
 - ISEAR (International Survey on Emotion Antecedents and Reactions) [link 1](http://www.affective-sciences.org/researchmaterial), [Link 2](https://github.com/PoorvaRane/Emotion-Detector/blob/master/ISEAR.csv)
 - [SemEval 2018 - Task 1](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SemEval-2018-Task-1:-Affect-in-Tweets)
 - [SemEval 2019 - Task3](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SemEval-2019-Task-3:-EmoContext:-Contextual-Emotion-Detection-in-Text)
 
-❓ Can we do this? Combine from few dataset become training set
+#### ❓ Questions
+- It is okay to combined and ignored some mood we don't need or part of Plutchik's
 
 | Plutchik's | SemEval 2018 | SemEval 2019 | ISEAR |
 | ------------- | ------------- | ------------- | ------------- |
