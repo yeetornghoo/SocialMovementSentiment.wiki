@@ -55,6 +55,7 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf): 👍
 * 2018.10 - [Emotions in Social Movements](https://www.researchgate.net/publication/323345284_Emotions_in_Social_Movements) 👍
 * 2018.11 - [ULW-DMM: An Effective Topic Modeling Method for Microblog Short Text](https://sci-hub.se/10.1109/access.2018.2885987)
 * 2018.12 - [The Stages of Mass Mobilization: Separate Phenomena and Distinct Causal Mechanisms](https://sci-hub.se/10.1111/jtsb.12187): `SS`
+* 2018.13 - [DL Team at SemEval-2018 Task 1: Tweet Affect Detection using Sentiment Lexicons and Embeddings](https://www.aclweb.org/anthology/S18-1025.pdf)
 
 ## 2017
 * 2017.1 - [Identifying Emotions in Social Media: Comparison of Word-Emotion Lexicons](https://www.researchgate.net/publication/317688084_Identifying_Emotions_in_Social_Media_Comparison_of_Word-Emotion_Lexicons)
