@@ -11,18 +11,6 @@
 # Papers
 
 
-
-## [Sentiment Analysis and Emotion Extraction: A Review of Research Paradigm](https://sci-hub.se/10.1109/icasert.2019.8934654) (2019.7)
-`XXX`
-- **Year & Author**: 
-- **Objective**: 
-- **Problem Statement**：
-- **Methods**：
-- **Findings**:
-- **Dataset**: 
-- **Experiment**:
-- **Conclusion**: 
-
 ## [NELEC at SemEval-2019 Task 3: Think Twice Before Going Deep](https://www.researchgate.net/publication/332300305_NELEC_at_SemEval-2019_Task_3_Think_Twice_Before_Going_Deep) (2019.16)
 `Sentiment` `SemEval-2019 Task 3` `NELEC (Neural and Lexical)`
 - **Year & Author**: 2020, Parag Agrawal (Microsoft)
