@@ -19,23 +19,22 @@ use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are 
 #### ❓ Questions
 - It is okay to combined and ignored some mood we don't need or part of Plutchik's
 
-| Plutchik's | SemEval 2018 | SemEval 2019 | ISEAR |
-| ------------- | ------------- | ------------- | ------------- |
-| fear| 1242 |  | 1,074 |  |
-| anger| 2,544 | 5,506 | 1,079 |
-| sadness| 2,008 | 5,463 | 1,082 |
-| trust| 357 | | |
-| joy| 2,477 | Happy (4,243) | 1,094 |
-| surprise| 361 | | |
-| anticipation| 978 | | |
-| disgust| 2,602 | | 1,066 |
-| | Love (700) | | |
-| | optimism (1984) | | |
-| | pessimism (795) | | |
-| |  | Others (14,984) | |
-| | | | shame (1071 ) |
-| | | | guilt (1,049) |
-
+| Plutchik's | Ekman’s | SemEval 2018 | SemEval 2019 | ISEAR |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| fear| fear | 1242 |  | 1,074 |  |
+| anger| anger | 2,544 | 5,506 | 1,079 |
+| sadness| sadness | 2,008 | 5,463 | 1,082 |
+| trust| | 357 | | |
+| joy| happiness | 2,477 | Happy (4,243) | 1,094 |
+| surprise| surprise | 361 | | |
+| anticipation| | 978 | | |
+| disgust| disgust | 2,602 | | 1,066 |
+| | | Love (700) | | |
+| | | optimism (1984) | | |
+| | | pessimism (795) | | |
+| | |  | Others (14,984) | |
+| | |  | | shame (1071 ) |
+| | |  | | guilt (1,049) |
 
 
 ## Secondary Dataset
