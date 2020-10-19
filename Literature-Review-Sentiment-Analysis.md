@@ -1,25 +1,16 @@
+# Comparison
 
-## [Hybrid Neural Network for Sina Weibo Sentiment Analysis](https://sci-hub.se/10.1109/tcss.2020.2998092) (2020.8)
-`XXX`
-- **Year & Author**: 
-- **Objective**: 
-- **Problem Statement**：
-- **Methods**：
-- **Findings**:
-- **Dataset**: 
-- **Experiment**:
-- **Conclusion**: 
+| Paper | Author | Techniques | Dataset | Performance |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
 
-## [Word-Level Emotion Embedding Based on Semi-Supervised Learning for Emotional Classification in Dialogue](https://sci-hub.se/10.1109/bigcomp.2019.8679196) (2019.6)
-`XXX`
-- **Year & Author**: 
-- **Objective**: 
-- **Problem Statement**：
-- **Methods**：
-- **Findings**:
-- **Dataset**: 
-- **Experiment**:
-- **Conclusion**: 
+# Papers
+
+
 
 ## [Sentiment Analysis and Emotion Extraction: A Review of Research Paradigm](https://sci-hub.se/10.1109/icasert.2019.8934654) (2019.7)
 `XXX`
@@ -108,3 +99,27 @@ situation in protest movement even violent conflicts
 - **Dataset**: [Sam Eval 2019](https://aka.ms/emocontextdata). Manually labelled the data by 30 humans.
 - **Experiment**: 
 - **Conclusion**: Glove and LSTM in this paper is not top 15
+
+## [Word-Level Emotion Embedding Based on Semi-Supervised Learning for Emotional Classification in Dialogue](https://sci-hub.se/10.1109/bigcomp.2019.8679196) (2019.6)
+`Ekmans’s six basic emotions` `word-level`
+- **Year & Author**: 2019, Young-Jun Lee
+- **Objective**: to consider the contextual information in dialogue, such as the emotion flow
+- **Problem Statement**：Traditional method cannot handle contextual information in dialogue
+- **Methods**：
+  1. Word Level Embedded Sentiment: NRC
+  2. Sentence / Utterance Level Sentiment: Single Layer LSTM
+- **Findings**: N/A
+- **Dataset**: EmotionLines: dataset with emotions labeling (six Ekman’s basic emotions plus the neutral emotion)
+- **Experiment**: N/A
+- **Conclusion**: N/A
+
+## [XXX](YYY) (ZZZZ.CCC)
+`XXX`
+- **Year & Author**: 
+- **Objective**: 
+- **Problem Statement**：
+- **Methods**：
+- **Findings**:
+- **Dataset**: 
+- **Experiment**:
+- **Conclusion**: 
