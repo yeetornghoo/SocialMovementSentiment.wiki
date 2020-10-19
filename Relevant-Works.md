@@ -26,7 +26,7 @@
 * 2019.4 - ~~[Social movement in stages: a reply to Schutziner and Goldberg](https://sci-hub.se/10.1111/jtsb.12205)~~
 * 2019.5 - [Twitter Data for Predicting Election Results: Insights from Emotion Classification](https://sci-hub.se/https://ieeexplore.ieee.org/document/8664560): ✔️ `SA` `NRC`
 * 2019.6 - [Word-Level Emotion Embedding Based on Semi-Supervised Learning for Emotional Classification in Dialogue](https://sci-hub.se/10.1109/bigcomp.2019.8679196): `SA`
-* 2019.7 - [Sentiment Analysis and Emotion Extraction: A Review of Research Paradigm](https://sci-hub.se/10.1109/icasert.2019.8934654): 👍`SA`
+* 2019.7 - [Sentiment Analysis and Emotion Extraction: A Review of Research Paradigm](https://sci-hub.se/10.1109/icasert.2019.8934654): `SA`
 * 2019.8 - ~~[Activism via attention: interpretable spatiotemporal learning to forecast protest activities](https://sci-hub.se/10.1140/epjds/s13688-019-0183-y)~~: `SS`
 * 2019.9 - [A scalable machine learning approach for measuring violent and peaceful forms of political protest participation with social media data](https://sci-hub.se/10.1371/journal.pone.0212834): ✔️
 * 2019.10 - [An analysis of emotion-exchange motifs in multiplex networks during emergency events](https://link.springer.com/article/10.1007/s41109-019-0115-6): 👍 `SA`
