@@ -31,8 +31,7 @@
 - **Experiment**:
 - **Conclusion**: out performs the existing baseline.
 
-## [On the Public Perception of Police Forces in Riot Events The Role of Emotions in Three Major Social Networks During the 2017 G20 Riots
-March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf) (2018.6)
+## [On the Public Perception of Police Forces in Riot Events The Role of Emotions in Three Major Social Networks During the 2017 G20 Riots March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf) (2018.6)
 `XXX`
 - **Year & Author**: 
 - **Objective**: 
