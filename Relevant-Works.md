@@ -17,8 +17,8 @@
 * 2020.6 - [Aspect-based Sentiment Analysis on mobile phone reviews with LDA](https://sci-hub.se/10.1145/3340997.3341012): 👍 `TM`
 * 2020.7 - [Short Text Topic Modeling Techniques, Applications, and Performance: A Survey](https://sci-hub.se/10.1109/tkde.2020.2992485): 👍 `TM`
 * 2020.8 - [Hybrid Neural Network for Sina Weibo Sentiment Analysis](https://sci-hub.se/10.1109/tcss.2020.2998092): `Hybrid` `SA`
-* 2020.9 - [Enhanced Twitter Sentiment Analysis Using Hybrid Approach and by Accounting Local Contextual Semantic](https://www.semanticscholar.org/paper/Enhanced-Twitter-Sentiment-Analysis-Using-Hybrid-by-Gupta-Joshi/47403a01e0ebf410618af30ca7829ab42869d0e6): ✔️ `Hybrid`
-* 2020.10 - [Manipulating emotions for ground truth emotion analysis](https://arxiv.org/pdf/2006.08952.pdf): 👍
+* 2020.9 - [Enhanced Twitter Sentiment Analysis Using Hybrid Approach and by Accounting Local Contextual Semantic](https://www.semanticscholar.org/paper/Enhanced-Twitter-Sentiment-Analysis-Using-Hybrid-by-Gupta-Joshi/47403a01e0ebf410618af30ca7829ab42869d0e6): ✔️`Hybrid`
+* 2020.10 - [Manipulating emotions for ground truth emotion analysis](https://arxiv.org/pdf/2006.08952.pdf):✔️
 
 
 ## 2019
@@ -111,8 +111,6 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf): 👍
 
 ## 1969
 * 1969.1 - [phases of civil disturbance characteristics and problems](https://apps.dtic.mil/dtic/tr/fulltext/u2/689461.pdf)
-
-💡: To Read | ✔️:Red | 👍: Read & Good | 😑: No relevant 
 
 ***
 # Web References
