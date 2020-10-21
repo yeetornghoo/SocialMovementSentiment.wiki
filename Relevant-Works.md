@@ -19,7 +19,7 @@
 * 2020.8 - [Hybrid Neural Network for Sina Weibo Sentiment Analysis](https://sci-hub.se/10.1109/tcss.2020.2998092): `Hybrid` `SA`
 * 2020.9 - [Enhanced Twitter Sentiment Analysis Using Hybrid Approach and by Accounting Local Contextual Semantic](https://www.semanticscholar.org/paper/Enhanced-Twitter-Sentiment-Analysis-Using-Hybrid-by-Gupta-Joshi/47403a01e0ebf410618af30ca7829ab42869d0e6): ✔️`Hybrid`
 * 2020.10 - [Manipulating emotions for ground truth emotion analysis](https://arxiv.org/pdf/2006.08952.pdf):✔️
-
+* 2020.11 - [A comparative analysis of emotion prediction on a text by cnn, lstm and bi-lstm](http://www.jetir.org/papers/JETIRDP06008.pdf)
 
 ## 2019
 * 2019.1 - [Tracking Political Events in Social Media: A Case Study of Hong Kong Protests](https://sci-hub.se/10.1109/bigdata47090.2019.9006462): 👍 `SA`
