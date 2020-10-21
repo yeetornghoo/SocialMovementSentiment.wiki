@@ -10,17 +10,26 @@
 
 # Papers
 
-## []() (2020.10)
-`XXX`
-- **Year & Author**: 
-- **Objective**: T
-- **Problem Statement**：
+## [A comparative analysis of emotion prediction on a text by cnn, lstm and bi-lstm](http://www.jetir.org/papers/JETIRDP06008.pdf) (2020.10)
+`cnn` `lstm` `bi-lstm` `sentiment` `emotion`
+- **Year & Author**: 2020, A. Shunmuga sundari 
+- **Objective**: To compare Convolutional Neural Network (CNN), Long Short Term Memory (Conv - LSTM) and Bidirectional Long Short Term Memory (BILSTM) and see which one has better performance.
+- **Problem Statement**：Identifies sentiment like joy, sadness, fear, anger and the like. And also the attributes of the expression such
+as its Polarity, Subject and the Opinion holder who express the sentiment. Ciphering of emotion and emotion intensity portrait by a text is a very challenging task. Crucial step of emotion analysis is feature extraction from the text because it defines the accuracy of emotion prediction
 - **Methods**：
-  1.  
+  1. Data Preprocessing: Data Cleansing, Stemming, Tokenize (1,2 and n words)
+  2. Feature Extraction: (a) Sentiment NRC (b) Word Embedding by Google News and GloVE
+  3. Train Model: CNN, LSTM, BI-LSTM
 - **Findings**:
-- **Dataset**: 
+  - **Anger**: CNN scores 0.6127, LSTM scores 0.653 and BI-LSTM scores 0.685. 
+  - **fear**: CNN, LSTM, BI-LSTM scores 0.6124, 0.715 and 0.732  
+  - **Joy**: CNN scores 0.6054, LSTM scores 0.646 and BI-LSTM scores 0.672. 
+  - **Sad**: CNN scores 0.6127, LSTM scores 0.653 and BI-LSTM scores 0.685. 
+- **Dataset**: The evaluation dataset (Mohammad and BravoMarquez, 2017) [14] comprises of four emotions i.e. anger, fear, sadness and joy. The training set contains 857, 1147, 786 & 823 tweets for anger, fear, sadness and joy, respectively. The test set contains 760, 995, 673 & 714 tweets, respectively
+for each domain.
 - **Experiment**:
-- **Conclusion**: 
+- **Conclusion**: Among all the models Bi-LSTM scores much better results for each emotion and get higher average score. As a result BI-LSTM comes with a high average score (0.7085) in predicting emotions. 
+
 
 ## [NELEC at SemEval-2019 Task 3: Think Twice Before Going Deep](https://www.researchgate.net/publication/332300305_NELEC_at_SemEval-2019_Task_3_Think_Twice_Before_Going_Deep) (2019.16)
 `Sentiment` `SemEval-2019 Task 3` `NELEC (Neural and Lexical)`
