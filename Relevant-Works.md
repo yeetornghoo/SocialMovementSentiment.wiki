@@ -2,7 +2,7 @@
 * [Emotion of Protest](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Literature-Review-Emotion-of-Protest)
 * [Sentiment Analysis](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Literature-Review-Sentiment-Analysis)
 * [Topic Modelling](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Literature-Review-Topic-Modeling)
-* Prediction
+* [Time Series]（https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Literature-Review-Time-Series）
 
 ***
 
