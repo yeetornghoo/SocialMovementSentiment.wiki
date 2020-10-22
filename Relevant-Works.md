@@ -120,6 +120,7 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf): 👍
 * [2 latent methods for dimension reduction and topic modeling](https://towardsdatascience.com/2-latent-methods-for-dimension-reduction-and-topic-modeling-20ff6d7d547)
 * [3 silver bullets of word embeddings in NLP](https://towardsdatascience.com/3-silver-bullets-of-word-embedding-in-nlp-10fa8f50cc5a)
 * [The Movement Action Plan: A Strategic Framework Describing The Eight Stages of Successful Social Movements](https://www.historyisaweapon.com/defcon1/moyermap.html)
+* https://dataaspirant.com/five-most-popular-similarity-measures-implementation-in-python/
 ***
 # Youtube
 * [The Search for Emotions, Creativity, and Fairness in Language: Saif M Mohammad](https://www.youtube.com/watch?v=q_ehexD_drA) 👍
