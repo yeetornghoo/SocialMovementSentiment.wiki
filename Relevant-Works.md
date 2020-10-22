@@ -108,6 +108,8 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf): 👍
 * 1998.1 - [The Emotions of Protest: Affective and Reactive Emotions In and Around Social Movements](https://link.springer.com/article/10.1023/A:1022175308081)
   - There would be no social movement, if we did not have emotion responses to the development near or far. Some time the emotion is strong enough for the people to search out the protest group by their own.
 
+## 1994
+* 1994.1 - [ Using Dynamic Time Warping to Find Patterns in Time Series](https://www.aaai.org/Papers/Workshops/1994/WS-94-03/WS94-03-031.pdf)
 
 ## 1969
 * 1969.1 - [phases of civil disturbance characteristics and problems](https://apps.dtic.mil/dtic/tr/fulltext/u2/689461.pdf)
@@ -120,7 +122,9 @@ March 2018](https://www.scitepress.org/Papers/2018/67633/67633.pdf): 👍
 * [2 latent methods for dimension reduction and topic modeling](https://towardsdatascience.com/2-latent-methods-for-dimension-reduction-and-topic-modeling-20ff6d7d547)
 * [3 silver bullets of word embeddings in NLP](https://towardsdatascience.com/3-silver-bullets-of-word-embedding-in-nlp-10fa8f50cc5a)
 * [The Movement Action Plan: A Strategic Framework Describing The Eight Stages of Successful Social Movements](https://www.historyisaweapon.com/defcon1/moyermap.html)
+#### Time Series
 * https://dataaspirant.com/five-most-popular-similarity-measures-implementation-in-python/
+* https://towardsdatascience.com/dynamic-time-warping-3933f25fcdd
 ***
 # Youtube
 * [The Search for Emotions, Creativity, and Fairness in Language: Saif M Mohammad](https://www.youtube.com/watch?v=q_ehexD_drA) 👍
