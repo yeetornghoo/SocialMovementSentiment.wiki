@@ -5,4 +5,9 @@
 - https://matrixprofile.org/#:~:text=The%20matrix%20profile%20is%20a,scalable%20and%20largely%20parameter%2Dfree.
 - http://www.maths.usyd.edu.au/u/jchan/Consult/W10_CompareTwoTimeSeries.pdf
 - https://github.com/alexminnaar/time-series-classification-and-clustering
+- https://stats.stackexchange.com/questions/172226/proving-similarities-of-two-time-series
+- https://stats.stackexchange.com/questions/19103/how-to-statistically-compare-two-time-series
 - http://www.maths.usyd.edu.au/u/jchan/Consult/W10_CompareTwoTimeSeries.pdf
+- https://medium.com/analytics-steps/introduction-to-time-series-analysis-time-series-forecasting-machine-learning-methods-models-ecaa76a7b0e3
+- https://towardsdatascience.com/dynamic-time-warping-3933f25fcdd
+- https://towardsdatascience.com/the-complete-guide-to-time-series-analysis-and-forecasting-70d476bfe775
