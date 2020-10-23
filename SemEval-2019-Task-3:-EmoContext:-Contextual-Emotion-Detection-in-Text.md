@@ -35,12 +35,12 @@ Table below shows the number of tweets classified the mood by using the lexicon 
 
 
 ### SamEval 2019 Versus NRC
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SemEval2018_Task1/img/bar_sameval2018_vs_nrc.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/SemEval2018_Task1/img/bar_sameval2018_vs_nrc.png)
 
 ### SamEval 2019 Versus DepecheMood++
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SemEval2018_Task1/img/bar_sameval2018_vs_dpm.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/SemEval2018_Task1/img/bar_sameval2018_vs_dpm.png)
 
 ### SamEval 2019 Versus Emo SenticNet
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SemEval2018_Task1/img/bar_sameval2018_vs_esn.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/SemEval2018_Task1/img/bar_sameval2018_vs_esn.png)
 
 ## References / Citation
