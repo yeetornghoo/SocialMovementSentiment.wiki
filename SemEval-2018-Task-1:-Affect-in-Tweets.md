@@ -6,13 +6,13 @@ Repository Folder: [dataset/SemEval2018_Task1](https://github.com/yeetornghoo/So
 
 ## Data Cleaning and NLP Tasks
 1. [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
-   - Filtered by only english - [01-post-translate-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SemEval2018_Task1/01-post-translate-dataset.csv) (7,025 records)
+   - Filtered by only english - [01-post-translate-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/SemEval2018_Task1/01-post-translate-dataset.csv) (7,025 records)
    - Cleaned Tweets - [02-post-cleaning-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SemEval2018_Task1/02-post-cleaning-dataset.csv) 
-   - Tokenized and Lemmatized - [03-post-nlp-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SemEval2018_Task1/03-post-nlp-dataset.csv) 
+   - Tokenized and Lemmatized - [03-post-nlp-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/SemEval2018_Task1/03-post-nlp-dataset.csv) 
 
 2. [Sentiment Classification](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon)
-   - Labelled With Standard Sentiment Mode - [04-post-sentiment-True-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SemEval2018_Task1/04-post-sentiment-True-dataset.csv)
-   - Labelled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SemEval2018_Task1/04-post-sentiment-False-dataset.csv)
+   - Labelled With Standard Sentiment Mode - [04-post-sentiment-True-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/SemEval2018_Task1/04-post-sentiment-True-dataset.csv)
+   - Labelled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/SemEval2018_Task1/04-post-sentiment-False-dataset.csv)
 
 ## Assessment
 Table below shows the number of tweets classified the mood by using the lexicon libaries. It is not not confusion matrix (matched mood).
@@ -25,12 +25,12 @@ Table below shows the number of tweets classified the mood by using the lexicon 
 | **Total Match** | **3739** | **292** | **1508** |
 
 ### SamEval 2018 Versus NRC
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SamEval2019_Task3/img/bar_sameval2019_vs_nrc.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/SamEval2019_Task3/img/bar_sameval2019_vs_nrc.png)
 
 ### SamEval 2018 Versus DepecheMood++
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SamEval2019_Task3/img/bar_sameval2019_vs_dpm.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/SamEval2019_Task3/img/bar_sameval2019_vs_dpm.png)
 
 ### SamEval 2018 Versus Emo SenticNet
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SamEval2019_Task3/img/bar_sameval2019_vs_esn.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/SamEval2019_Task3/img/bar_sameval2019_vs_esn.png)
 
 ## References / Citation
