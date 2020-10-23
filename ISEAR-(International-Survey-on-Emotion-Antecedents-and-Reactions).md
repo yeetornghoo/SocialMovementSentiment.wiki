@@ -10,8 +10,8 @@ Repository Folder: dataset/ISEAR
    - Tokenized and Lemmatized - [03-post-nlp-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/ISEAR/03-post-nlp-ISEAR.txt) 
 
 2. [Sentiment Classification](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon)
-   - Labelled With Standard Sentiment Mode - [04-post-sentiment-True-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/ISEAR/04-post-sentiment-True-ISEAR.txt)
-   - Labelled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/ISEAR/04-post-sentiment-False-ISEAR.txt)
+   - Labelled With Standard Sentiment Mode - [04-post-sentiment-True-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/ISEAR/04-post-sentiment-True-ISEAR.txt)
+   - Labelled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/ISEAR/04-post-sentiment-False-ISEAR.txt)
 
 ## Assessment
 Table below shows the number of tweets classified the mood by using the lexicon libaries. It is not not confusion matrix (matched mood).
@@ -33,13 +33,13 @@ Table below shows the number of tweets classified the mood by using the lexicon 
 | | | inspired (5599) | |
 
 ### ISEAR Versus NRC
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/ISEAR/img/bar_isear_vs_nrc.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/ISEAR/img/bar_isear_vs_nrc.png)
 
 ### ISEAR Versus DepecheMood++
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/ISEAR/img/bar_isear_vs_dpm.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/ISEAR/img/bar_isear_vs_dpm.png)
 
 ### ISEAR Versus Emo SenticNet
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/ISEAR/img/bar_isear_vs_esn.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/ISEAR/img/bar_isear_vs_esn.png)
 
 ## References / Citation
 - 2020 - [GoEmotions: A Dataset of Fine-Grained Emotions](https://www.aclweb.org/anthology/2020.acl-main.372.pdf)
