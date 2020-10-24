@@ -6,8 +6,5 @@ __Description__: Police Incidents for 2020 from the Police Information Managemen
 
 ## Data Visualization
 
-### Number of Tweets versus Number Police Incident by Description
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/SecondDataset/MinneapolisPoliceIncident/img/lineplot_comparison_by_offense.png)
-
-### Number of Tweets versus Number Police Incident by Offense Type
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/SecondDataset/MinneapolisPoliceIncident/img/lineplot_comparison_by_description.png)
+### Number of Tweets versus Number Police Incident by Offence
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/SecondDataset/MinneapolisPoliceIncident/img/lineplot_comparison_by_offense_anger.png)
