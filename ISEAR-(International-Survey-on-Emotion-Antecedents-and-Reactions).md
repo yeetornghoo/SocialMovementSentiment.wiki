@@ -33,13 +33,13 @@ Table below shows the number of tweets classified the mood by using the lexicon 
 | | | inspired (5599) | |
 
 ### ISEAR Versus NRC
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/ISEAR/img/bar_isear_vs_nrc.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bar_isear_vs_nrc.png)
 
 ### ISEAR Versus DepecheMood++
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/ISEAR/img/bar_isear_vs_dpm.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bar_isear_vs_dpm.png)
 
 ### ISEAR Versus Emo SenticNet
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/ISEAR/img/bar_isear_vs_esn.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bar_isear_vs_esn.png)
 
 ## References / Citation
 - 2020 - [GoEmotions: A Dataset of Fine-Grained Emotions](https://www.aclweb.org/anthology/2020.acl-main.372.pdf)
