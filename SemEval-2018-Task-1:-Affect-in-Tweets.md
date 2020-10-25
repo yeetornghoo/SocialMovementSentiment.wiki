@@ -2,7 +2,7 @@
 Task Page: https://competitions.codalab.org/competitions/17751 \
 Dataset: http://saifmohammad.com/WebDocs/AIT-2018/AIT2018-DATA/SemEval2018-Task1-all-data.zip \
 Dataset Size: 7,102 Records \
-Repository Folder: [dataset/SemEval2018_Task1](https://github.com/yeetornghoo/SocialMovementSentiment/tree/master/dataset/SemEval2018_Task1)
+Repository Folder: [dataset/labeled/SemEval2018_Task1](https://github.com/yeetornghoo/SocialMovementSentiment/tree/master/dataset/labeled/SemEval2018_Task1)
 
 ## Data Cleaning and NLP Tasks
 1. [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
