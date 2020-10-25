@@ -27,7 +27,7 @@ All the dataset will be combined according to the Plutchik's mood standard
 | |  | | ~~shame (1071 )~~ |  | |  | 
 | |  | | ~~guilt (1,049)~~ |  | |  | 
 
-## Unlabeled Datasets
+## Raw / Unlabeled Datasets
 use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are those tweets (Experiment) labeled with mood by using 3 lexicon Libraries to compare the performance
 - [#BlackLivesMetter Minnesota](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-1))
 - [#BlackLivesMetter Washington D.C](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-2))
