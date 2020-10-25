@@ -2,10 +2,11 @@
 
 ## Labeled / Benchmark Datasets
 Following 3 sets of dataset will be used
-- [ISEAR (International Survey on Emotion Antecedents and Reactions)](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/ISEAR-(International-Survey-on-Emotion-Antecedents-and-Reactions))
-- [SemEval 2018 - Task 1](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SemEval-2018-Task-1:-Affect-in-Tweets)
-- [SemEval 2019 - Task3](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SemEval-2019-Task-3:-EmoContext:-Contextual-Emotion-Detection-in-Text)
-- [Crowdflower](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-World---CROWDFLOWER)
+- [ISEAR (International Survey on Emotion Antecedents and Reactions)](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-ISEAR)
+- [SemEval 2018 - Task 1](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SemEval-2018-Task-1)
+- [SemEval 2019 - Task3](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SemEval-2019-Task-3)
+- [Crowdflower](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-CROWDFLOWER)
+- [SmileTwitters](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SMILE-Twitter-Emotion-dataset)
 
 All the dataset will be combined according to the Plutchik's mood standard
 
