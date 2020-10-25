@@ -1,7 +1,7 @@
 ## Dataset Detail
 Dataset: https://github.com/PoorvaRane/Emotion-Detector/blob/master/ISEAR.csv \
 Dataset Size: 17,028 Records \
-Repository Folder: dataset/ISEAR
+Repository Folder: dataset/labeled/ISEAR
 
 ## Data Cleaning and NLP Tasks
 1. [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
