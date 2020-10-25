@@ -1,7 +1,7 @@
 Task Page: https://www.humanizing-ai.com/emocontext.html \
 Dataset: https://aka.ms/emocontextdata  \
 Dataset Size: 30,158 Records \
-Repository Folder: [dataset/SamEval2019_Task3](https://github.com/yeetornghoo/SocialMovementSentiment/tree/master/dataset/SamEval2019_Task3)
+Repository Folder: [dataset/labeled/SemEval2019_Task3](https://github.com/yeetornghoo/SocialMovementSentiment/tree/master/dataset/labeled/SemEval2019_Task3)
 
 ### Data Cleaning and NLP Tasks
 1. [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
