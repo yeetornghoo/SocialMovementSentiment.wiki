@@ -16,11 +16,19 @@ Repository Folder: [dataset/labeled/crownflower](https://github.com/yeetornghoo/
 Table below shows the number of tweets classified the mood by using the lexicon libraries. It is not not confusion matrix (matched mood).
 | Crownflower | NRC| DepecheMood++ | Emo SenticMood |
 | ------------- | ------------- | ------------- | ------------- |
-| anger |  |  |  |
-| fear |  |    |  |
-| joy |  |  |  |
-| sadness |  |  |  |
-| **Total Match** |  |  |  |
+| worry (8459) |  |  |  |
+| anger (110) |  |  |  |
+| sadness (5165) |  |  |  |
+| boredom (179) |  |  |  |
+| empty (827) |  |  |  |
+| enthusiasm (759) |  |  |  |
+| fun (1776) |  |  |  |
+| happiness (5209) |  |  |  |
+| hate (1323) |  |  |  |
+| love (3842) |  |  |  |
+| neutral (8638) |  |  |  |
+| relief (1526) |  |  |  |
+| surprise (2187) |  |  |  |
 
 ### Accuracy Check
 #### NRC
