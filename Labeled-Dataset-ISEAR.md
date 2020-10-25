@@ -1,4 +1,5 @@
 ## Dataset Detail
+Name: International Survey on Emotion Antecedents and Reactions
 Dataset: https://github.com/PoorvaRane/Emotion-Detector/blob/master/ISEAR.csv \
 Dataset Size: 17,028 Records \
 Repository Folder: dataset/labeled/ISEAR
