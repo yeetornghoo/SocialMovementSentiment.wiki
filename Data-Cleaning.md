@@ -10,10 +10,13 @@ eg. /dataset/{dataset name}/0_process.py
 * Saved outcome /dataset/{dataset name}/01-post-translate-dataset.csv
 
 #### Step 2: Replace word and Spelling Error Correction on "tweet_text"
+* Remove Special Characters
+* Remove URL (e.g. https://, http://, ftp://)
+* Remove Username (e.g. @USERNAME)
+* Remove # and Split Hashtag by Upper Case (e.g. "IHateYou" to "I Hate You")
+
+
 * Replace word. For example He's to He is, Don't to Do not
-* Remove @USERNAME
-* Remove # and Split Hashtag by Upper Case (e.g. "ILoveYou" to "I Love You")
-* Replace Emoji to String (⚠️ No further action on it)
 * Saved outcome /dataset/{dataset name}/02-post-cleaning-dataset.csv
 #### Step 4:
 * Tokenized "tweet_text"
