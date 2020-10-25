@@ -1,7 +1,7 @@
 Task Page: https://www.humanizing-ai.com/emocontext.html \
 Dataset: https://aka.ms/emocontextdata  \
 Dataset Size: 30,158 Records \
-Repository Folder: [dataset/labeled/SemEval2019_Task3](https://github.com/yeetornghoo/SocialMovementSentiment/tree/master/dataset/labeled/SemEval2019_Task3)
+Repository Folder: [dataset/labeled/SemEval2019_Task3]
 
 ### Data Cleaning and NLP Tasks
 1. [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
@@ -35,12 +35,12 @@ Table below shows the number of tweets classified the mood by using the lexicon 
 
 
 ### SamEval 2019 Versus NRC
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/SemEval2018_Task1/img/bar_sameval2018_vs_nrc.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/bar_sameval2018_vs_nrc.png)
 
 ### SamEval 2019 Versus DepecheMood++
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/SemEval2018_Task1/img/bar_sameval2018_vs_dpm.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelld/SemEval2018_Task1/img/bar_sameval2018_vs_dpm.png)
 
 ### SamEval 2019 Versus Emo SenticNet
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/SemEval2018_Task1/img/bar_sameval2018_vs_esn.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/bar_sameval2018_vs_esn.png)
 
 ## References / Citation
