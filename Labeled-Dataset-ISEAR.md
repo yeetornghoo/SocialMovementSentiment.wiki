@@ -11,12 +11,10 @@ Repository Folder: dataset/labeled/ISEAR
    - Tokenized and Lemmatized - [03-post-nlp-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/ISEAR/03-post-nlp-ISEAR.txt) 
 
 2. [Sentiment Classification](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon)
-   - Labelled With Standard Sentiment Mode - [04-post-sentiment-True-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/ISEAR/04-post-sentiment-True-ISEAR.txt)
    - Labelled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/ISEAR/04-post-sentiment-False-ISEAR.txt)
 
 ## Assessment
-Table below shows the number of tweets classified the mood by using the lexicon libaries. It is not not confusion matrix (matched mood).
-| ISEAR | NRC | DepecheMood++ | Emo SenticNet |
+| Dataset | NRC | DepecheMood++ | Emo SenticNet |
 | ------------- | ------------- | ------------- | ------------- |
 | anger (1079) | anger (590) | angry (382) | anger (1) |
 | disgust (1066) | disgust (247) | | |
@@ -33,13 +31,14 @@ Table below shows the number of tweets classified the mood by using the lexicon 
 | | | dontcare (162) | |
 | | | inspired (5599) | |
 
-### ISEAR Versus NRC
+### Accuracy Check
+#### NRC
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bar_isear_vs_nrc.png)
 
-### ISEAR Versus DepecheMood++
+#### DepecheMood++
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bar_isear_vs_dpm.png)
 
-### ISEAR Versus Emo SenticNet
+#### EmoSenticNet
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bar_isear_vs_esn.png)
 
 ## References / Citation
