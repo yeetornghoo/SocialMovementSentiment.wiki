@@ -1,6 +1,6 @@
 # Training Dataset
 
-![](https://github.com/yeetornghoo/SocialMovementSentiment/raw/master/wiki/methodology-dataset.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/raw/master/wiki/page-dataset/methodology-dataset.png)
 
 ## Methodology
 Due to the project is to do opinionated word on mood and do not have much similar labeled dataset available, hence labeled dataset for this project need to be crafted. However, it has some challanges there the labeled dataset is not 100% same domain, hence the raw data (tweets) will be used to improve the context of the training data more close to the domain, in order to do that, Lexicon Libaries will be used (NRC, DepecheMood, EmoSentinet). Please see the following steps for more information.
@@ -9,8 +9,11 @@ Due to the project is to do opinionated word on mood and do not have much simila
 2. Run test on NRC, Depechemood and EcoSentiment lexicon to check which lexicon has better accuracy and understand 
 3. Join the datasets and group them into the mood set by using Plutchik's standard
 4. Download the tweets from twitter by related keywords.
+5. Only use the high impact tweets where the number of retweet and favorite higher than specific value
 5. Apply Lexicon Library with score intensity to classify the tweets
 6. Extract the tweets with high intensity score (represent high accuracy) and join with the labeled dataset
+
+![](https://github.com/yeetornghoo/SocialMovementSentiment/raw/master/wiki/page-dataset/unlabeled-data-extractoin.jpg)
 
 ## Labeled / Benchmark Datasets
 Following labeled datasets are examined (Please click on the link below to see the result). Table below shows the mapping for each of the datasets to Rebert Plutchik's Emotion Wheel Standard
