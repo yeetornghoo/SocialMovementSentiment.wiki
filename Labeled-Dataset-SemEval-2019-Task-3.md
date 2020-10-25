@@ -31,12 +31,12 @@ Repository Folder: dataset/labeled/SemEval2019_Task3
 
 ### Accuracy Check
 #### NRC
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SamEval2019_Task3/img/bar_sameval2019_vs_nrc.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/bar_sameval2019_vs_nrc.png)
 
 #### DepecheMood++
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SamEval2019_Task3/img/bar_sameval2019_vs_dpm.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/bar_sameval2019_vs_dpm.png)
 
 #### EmoSenticNet
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SamEval2019_Task3/img/bar_sameval2019_vs_esn.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/bar_sameval2019_vs_esn.png)
 
 ## References / Citation
