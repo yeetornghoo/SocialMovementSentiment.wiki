@@ -4,13 +4,11 @@ Data Cleaning is one of the important steps in NLP. It helps to make sure the ba
 eg. /dataset/blm_minesota/0_process.py
 
 #### Step 1
-* Remove Unwanted Attributes
-* Clone the original tweet text "text" (treat as backup) to additional attribute "tweet_text" (Cleaning done on this attribute)
-#### Step 2: 
-* Detected Tweet Language on "tweet_text"
-* Use google translate to detect the langague of the tweets. remove all none english tweets.
+* Use `googletrans` (Google Translate) to detect the language of the tweets. 
+* Only label as English if the `confidence` value return from googletrans is > 0.95
+* Remove all None English Tweets
 * Saved outcome /dataset/blm_minesota/01-post-translate-dataset.csv
-#### Step 3: Replace word and Spelling Error Correction on "tweet_text"
+#### Step 2: Replace word and Spelling Error Correction on "tweet_text"
 * Replace word. For example He's to He is, Don't to Do not
 * Remove @USERNAME
 * Remove # and Split Hashtag by Upper Case (e.g. "ILoveYou" to "I Love You")
