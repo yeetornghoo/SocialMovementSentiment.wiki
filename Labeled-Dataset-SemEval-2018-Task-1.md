@@ -11,12 +11,10 @@ Repository Folder: dataset/labeled/SemEval2018_Task1
    - Tokenized and Lemmatized - [03-post-nlp-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/SemEval2018_Task1/03-post-nlp-dataset.csv) 
 
 2. [Sentiment Classification](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon)
-   - Labelled With Standard Sentiment Mode - [04-post-sentiment-True-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/SemEval2018_Task1/04-post-sentiment-True-dataset.csv)
    - Labelled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/SemEval2018_Task1/04-post-sentiment-False-dataset.csv)
 
 ## Assessment
-Table below shows the number of tweets classified the mood by using the lexicon libaries. It is not not confusion matrix (matched mood).
-| SamEval 2018 | NRC| DepecheMood++ | Emo SenticMood |
+| Dataset | NRC| DepecheMood++ | Emo SenticMood |
 | ------------- | ------------- | ------------- | ------------- |
 | anger | 49.94% (834/1670) | 9.10% (152/1670) | 0.06% (1/1670) |
 | fear | 42.50% (947/2228) |  2.87% (64/2228)  | 0.54% (12/2228)  |
@@ -24,13 +22,14 @@ Table below shows the number of tweets classified the mood by using the lexicon 
 | sadness | 52.73% (802/1521) | 3.16% (48/1521) | 2.69% (41/1521) |
 | **Total Match** | **3739** | **292** | **1508** |
 
-### SemEval 2018 Versus NRC
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SamEval2019_Task3/img/bar_sameval2019_vs_nrc.png)
+### Accuracy Check
+#### NRC
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/bar_sameval2018_vs_nrc.png)
 
-### SemEval 2018 Versus DepecheMood++
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SamEval2019_Task3/img/bar_sameval2019_vs_dpm.png)
+#### DepecheMood++
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/bar_sameval2018_vs_dpm.png)
 
-### SemEval 2018 Versus Emo SenticNet
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SamEval2019_Task3/img/bar_sameval2019_vs_esn.png)
+#### EmoSenticNet
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/bar_sameval2018_vs_esn.png)
 
 ## References / Citation
