@@ -1,3 +1,6 @@
+![](https://github.com/yeetornghoo/SocialMovementSentiment/raw/master/wiki/methodology-part1.png)
+
+
 ## Primary Dataset
 use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are those tweets (Experiment) labeled with mood by using 3 lexicon Libraries to compare the performance
 - [#BlackLivesMetter Minnesota](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-1))
