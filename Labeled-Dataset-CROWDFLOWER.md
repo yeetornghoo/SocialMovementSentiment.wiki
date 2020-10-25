@@ -1,6 +1,6 @@
 ## Dataset Detail
 Dataset: https://data.world/crowdflower/sentiment-analysis-in-text \
-Dataset Size: XXX Records \
+Dataset Size: 40,000 Records \
 Repository Folder: [dataset/labeled/crownflower](https://github.com/yeetornghoo/SocialMovementSentiment/tree/master/dataset/labeled/crownflower)
 
 ## Data Cleaning and NLP Tasks
