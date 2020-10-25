@@ -2,28 +2,29 @@
 
 ## Labeled / Benchmark Datasets
 Following 3 sets of dataset will be used
-- ISEAR (International Survey on Emotion Antecedents and Reactions) [link 1](http://www.affective-sciences.org/researchmaterial), [Link 2](https://github.com/PoorvaRane/Emotion-Detector/blob/master/ISEAR.csv)
+- [ISEAR (International Survey on Emotion Antecedents and Reactions)](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/ISEAR-(International-Survey-on-Emotion-Antecedents-and-Reactions))
 - [SemEval 2018 - Task 1](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SemEval-2018-Task-1:-Affect-in-Tweets)
 - [SemEval 2019 - Task3](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SemEval-2019-Task-3:-EmoContext:-Contextual-Emotion-Detection-in-Text)
+- [Crowdflower](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-World---CROWDFLOWER)
 
 All the dataset will be combined according to the Plutchik's mood standard
 
-| Plutchik's | SemEval 2018 | SemEval 2019 | ISEAR | Total |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| fear| 1242 |  | 1,074 |  | 2,316 |
-| anger| 2,544 | 5,506 | 1,079 | 9,129 |
-| sadness| 2,008 | 5,463 | 1,082 | 8,553 |
-| trust | 357 | | | 357 |
-| joy | 2,477 | Happy (4,243) | 1,094 | 7,814 |
-| surprise | 361 | | | 361 |
-| anticipation | 978 | | | 978 |
-| disgust | 2,602 | | 1,066 | 3,668 |
-| | ~~Love (700)~~ | | |  |
-| | ~~optimism (1984)~~ | | |  |
-| | ~~pessimism (795)~~ | | |  |
-| |  | ~~Others (14,984)~~ | |  |
-| |  | | ~~shame (1071 )~~ |  |
-| |  | | ~~guilt (1,049)~~ |  |
+| Plutchik's | SemEval 2018 | SemEval 2019 | ISEAR | Crowdflower | B | C | Total |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| fear| 1242 |  | 1,074 |  |  |  |  | 2,316 |
+| anger| 2,544 | 5,506 | 1,079 |  |  |  | 9,129 |
+| sadness| 2,008 | 5,463 | 1,082 |  |  |  | 8,553 |
+| trust | 357 | | |  |  |  | 357 |
+| joy | 2,477 | Happy (4,243) | 1,094 |  |  |  | 7,814 |
+| surprise | 361 | | |  |  |  | 361 |
+| anticipation | 978 | | |  |  |  | 978 |
+| disgust | 2,602 | | 1,066 |  |  |  | 3,668 |
+| | ~~Love (700)~~ | | |  | |  |  | 
+| | ~~optimism (1984)~~ | | |  | |  |  | 
+| | ~~pessimism (795)~~ | | |  | |  |  | 
+| |  | ~~Others (14,984)~~ | |  | |  |  | 
+| |  | | ~~shame (1071 )~~ |  | |  |  | 
+| |  | | ~~guilt (1,049)~~ |  | |  |  | 
 
 ## Unlabeled Datasets
 use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are those tweets (Experiment) labeled with mood by using 3 lexicon Libraries to compare the performance
