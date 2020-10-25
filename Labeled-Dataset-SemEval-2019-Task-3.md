@@ -10,13 +10,10 @@ Repository Folder: dataset/labeled/SemEval2019_Task3
    - Tokenized and Lemmatized - [03-post-nlp-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SamEval2019_Task3/03-post-nlp-dataset.csv) 
 
 2. [Sentiment Classification](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon)
-   - Labelled With Standard Sentiment Mode - [04-post-sentiment-True-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SamEval2019_Task3/04-post-sentiment-True-dataset.csv)
    - Labelled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/SemEval2019_Task3/04-post-sentiment-False-dataset.csv)
 
-
 ## Assessment
-Table below shows the number of tweets classified the mood by using the lexicon libaries. It is not not confusion matrix (matched mood).
-| SamEval 2019 | NRC| DepecheMood++ | Emo SenticMood |
+| Dataset | NRC| DepecheMood++ | Emo SenticMood |
 | ------------- | ------------- | ------------- | ------------- |
 | anger (5497) | anger (2296) | angry (481) | anger (2) |
 | happy (4210) | joy (5920) | happy (116) | joy (24464) |
@@ -32,15 +29,14 @@ Table below shows the number of tweets classified the mood by using the lexicon 
 |  |  | dontcare (1284) |  |
 |  |  | inspired (17269) |  |
 
+### Accuracy Check
+#### NRC
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SamEval2019_Task3/img/bar_sameval2019_vs_nrc.png)
 
+#### DepecheMood++
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SamEval2019_Task3/img/bar_sameval2019_vs_dpm.png)
 
-### SamEval 2019 Versus NRC
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/bar_sameval2018_vs_nrc.png)
-
-### SamEval 2019 Versus DepecheMood++
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/bar_sameval2018_vs_dpm.png)
-
-### SamEval 2019 Versus Emo SenticNet
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/bar_sameval2018_vs_esn.png)
+#### EmoSenticNet
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SamEval2019_Task3/img/bar_sameval2019_vs_esn.png)
 
 ## References / Citation
