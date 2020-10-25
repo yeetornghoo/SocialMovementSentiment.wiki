@@ -1,7 +1,7 @@
 ## Dataset Detail
 Dataset: https://figshare.com/articles/smile_annotations_final_csv/3187909 \
 Dataset Size: 3,085 Records \
-Repository Folder: [dataset/labeled/crownflower](https://github.com/yeetornghoo/SocialMovementSentiment/tree/master/dataset/labeled/smile_twitter)
+Repository Folder: dataset/labeled/smile_twitter
 
 ## Data Cleaning and NLP Tasks
 1. [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
@@ -13,7 +13,6 @@ Repository Folder: [dataset/labeled/crownflower](https://github.com/yeetornghoo/
    - Labeled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/04-post-sentiment-False-dataset.csv)
 
 ## Assessment
-Table below shows the number of tweets classified the mood by using the lexicon libraries. It is not not confusion matrix (matched mood).
 | Dataset | NRC| DepecheMood++ | Emo SenticMood |
 | ------------- | ------------- | ------------- | ------------- |
 | angry (57) |  |  |  |
