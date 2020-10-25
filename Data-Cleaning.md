@@ -3,6 +3,8 @@ Data Cleaning is one of the important steps in NLP. It helps to make sure the ba
 **Python file: /dataset/{BENCHMARK DATASET}/0_process.py** \
 eg. /dataset/{dataset name}/0_process.py
 
+![](https://github.com/yeetornghoo/SocialMovementSentiment/raw/master/wiki/page-data-cleaning/data_cleaning_1.png)
+
 #### Step 1
 * Use `googletrans` (Google Translate) to detect the language of the tweets. 
 * Only label as English if the "confidence" value return from googletrans is > 0.95
