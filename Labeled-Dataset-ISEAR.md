@@ -1,14 +1,14 @@
 ## Dataset Detail
 Name: International Survey on Emotion Antecedents and Reactions
 Dataset: https://github.com/PoorvaRane/Emotion-Detector/blob/master/ISEAR.csv \
-Dataset Size: 17,028 Records \
+Dataset Size: 7,516 Records \
 Repository Folder: dataset/labeled/ISEAR
 
-## Data Cleaning and NLP Tasks
+### Data Cleaning and NLP Tasks
 1. [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
-   - Filtered by only English - [01-post-translate-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/ISEAR/01-post-translate-ISEAR.txt) (17,028 records)
-   - Cleaned Tweets - [02-post-cleaning-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/ISEAR/02-post-cleaning-ISEAR.txt) 
-   - Tokenized and Lemmatized - [03-post-nlp-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/ISEAR/03-post-nlp-ISEAR.txt) 
+   - Step 1: Translation (7,515 Records)
+   - Step 2: Data Cleaning (7,515 Records)
+   - ~~Step 3: Spelling Correction~~
 
 2. [Sentiment Classification](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon)
    - Labelled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/ISEAR/04-post-sentiment-False-ISEAR.txt)
