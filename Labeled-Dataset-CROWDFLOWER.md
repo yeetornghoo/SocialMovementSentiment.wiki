@@ -1,7 +1,7 @@
 ## Dataset Detail
 Dataset: https://data.world/crowdflower/sentiment-analysis-in-text \
 Dataset Size: 40,000 Records \
-Repository Folder: [dataset/labeled/crownflower](https://github.com/yeetornghoo/SocialMovementSentiment/tree/master/dataset/labeled/crownflower)
+Repository Folder: dataset/labeled/crownflower
 
 ## Data Cleaning and NLP Tasks
 1. [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
@@ -13,8 +13,7 @@ Repository Folder: [dataset/labeled/crownflower](https://github.com/yeetornghoo/
    - Labeled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/04-post-sentiment-False-dataset.csv)
 
 ## Assessment
-Table below shows the number of tweets classified the mood by using the lexicon libraries. It is not not confusion matrix (matched mood).
-| Crownflower | NRC| DepecheMood++ | Emo SenticMood |
+| Dataset | NRC| DepecheMood++ | Emo SenticMood |
 | ------------- | ------------- | ------------- | ------------- |
 | worry (8459) |  |  |  |
 | anger (110) |  |  |  |
