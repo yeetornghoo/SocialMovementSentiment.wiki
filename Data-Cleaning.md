@@ -9,19 +9,22 @@ Data Cleaning is one of the important steps in NLP. It helps to make sure the ba
 * Use `googletrans` (Google Translate) to detect the language of the tweets. 
 * Only label as English if the "confidence" value return from googletrans is > 0.95
 * Remove all None English Tweets
-Saved outcome /dataset/{dataset name}/01-post-translate-dataset.csv
+
+📁 Saved outcome as **01-post-translate-dataset.csv**
 
 #### Step 2: Data Cleaning
 * Remove Special Characters
 * Remove URL (e.g. https://, http://, ftp://)
 * Remove Username (e.g. @USERNAME)
 * Spelling Correction (Basic)
-Saved outcome /dataset/{dataset name}/02-post-cleaning-dataset.csv
+
+📁 Saved outcome as **02-post-cleaning-dataset.csv**
 
 #### Step 3: Spelling Correction
 * Spelling Correction by Self Manage [Dictionary](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/lib/manual_correction/correction.csv)
 * Spelling Correction by [https://www.tu-darmstadt.de/](https://www.informatik.tu-darmstadt.de/ukp/research_6/data/spelling_correction/spelling_difficulty_prediction_/index.en.jsp) and the source is [here](https://github.com/yeetornghoo/SocialMovementSentiment/tree/master/lib/efc_spelling/EFC)
-Saved outcome /dataset/{dataset name}/03-post-spelling-dataset.csv
+
+📁 Saved outcome as **03-post-spelling-dataset.csv**
 
 ****
 
