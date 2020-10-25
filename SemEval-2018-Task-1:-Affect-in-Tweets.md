@@ -2,7 +2,7 @@
 Task Page: https://competitions.codalab.org/competitions/17751 \
 Dataset: http://saifmohammad.com/WebDocs/AIT-2018/AIT2018-DATA/SemEval2018-Task1-all-data.zip \
 Dataset Size: 7,102 Records \
-Repository Folder: [dataset/labeled/SemEval2018_Task1](https://github.com/yeetornghoo/SocialMovementSentiment/tree/master/dataset/labeled/SemEval2018_Task1)
+Repository Folder: dataset/labeled/SemEval2018_Task1
 
 ## Data Cleaning and NLP Tasks
 1. [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
@@ -24,13 +24,13 @@ Table below shows the number of tweets classified the mood by using the lexicon 
 | sadness | 52.73% (802/1521) | 3.16% (48/1521) | 2.69% (41/1521) |
 | **Total Match** | **3739** | **292** | **1508** |
 
-### SamEval 2018 Versus NRC
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/SamEval2019_Task3/img/bar_sameval2019_vs_nrc.png)
+### SemEval 2018 Versus NRC
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SamEval2019_Task3/img/bar_sameval2019_vs_nrc.png)
 
-### SamEval 2018 Versus DepecheMood++
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/SamEval2019_Task3/img/bar_sameval2019_vs_dpm.png)
+### SemEval 2018 Versus DepecheMood++
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SamEval2019_Task3/img/bar_sameval2019_vs_dpm.png)
 
-### SamEval 2018 Versus Emo SenticNet
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/SamEval2019_Task3/img/bar_sameval2019_vs_esn.png)
+### SemEval 2018 Versus Emo SenticNet
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SamEval2019_Task3/img/bar_sameval2019_vs_esn.png)
 
 ## References / Citation
