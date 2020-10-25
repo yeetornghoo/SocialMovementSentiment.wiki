@@ -14,9 +14,7 @@ eg. /dataset/{dataset name}/0_process.py
 * Remove URL (e.g. https://, http://, ftp://)
 * Remove Username (e.g. @USERNAME)
 * Remove # and Split Hashtag by Upper Case (e.g. "IHateYou" to "I Hate You")
-
-
-* Replace word. For example He's to He is, Don't to Do not
+* Spelling Correction (Basic)
 * Saved outcome /dataset/{dataset name}/02-post-cleaning-dataset.csv
 #### Step 4:
 * Tokenized "tweet_text"
