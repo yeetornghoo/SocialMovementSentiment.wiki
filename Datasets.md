@@ -1,10 +1,38 @@
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/raw/master/wiki/methodology-part1.png)
 
+## Labeled / Benchmark Datasets
+Following 3 sets of dataset will be used
+- ISEAR (International Survey on Emotion Antecedents and Reactions) [link 1](http://www.affective-sciences.org/researchmaterial), [Link 2](https://github.com/PoorvaRane/Emotion-Detector/blob/master/ISEAR.csv)
+- [SemEval 2018 - Task 1](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SemEval-2018-Task-1:-Affect-in-Tweets)
+- [SemEval 2019 - Task3](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SemEval-2019-Task-3:-EmoContext:-Contextual-Emotion-Detection-in-Text)
 
-## Primary Dataset
+All the dataset will be combined according to the Plutchik's mood standard
+
+| Plutchik's | SemEval 2018 | SemEval 2019 | ISEAR | Total |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| fear| 1242 |  | 1,074 |  | 2,316 |
+| anger| 2,544 | 5,506 | 1,079 | 9,129 |
+| sadness| 2,008 | 5,463 | 1,082 | 8,553 |
+| trust | 357 | | | 357 |
+| joy | 2,477 | Happy (4,243) | 1,094 | 7,814 |
+| surprise | 361 | | | 361 |
+| anticipation | 978 | | | 978 |
+| disgust | 2,602 | | 1,066 | 3,668 |
+| | ~~Love (700)~~ | | |  |
+| | ~~optimism (1984)~~ | | |  |
+| | ~~pessimism (795)~~ | | |  |
+| |  | ~~Others (14,984)~~ | |  |
+| |  | | ~~shame (1071 )~~ |  |
+| |  | | ~~guilt (1,049)~~ |  |
+
+## Unlabeled Datasets
 use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are those tweets (Experiment) labeled with mood by using 3 lexicon Libraries to compare the performance
 - [#BlackLivesMetter Minnesota](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-1))
 - [#BlackLivesMetter Washington D.C](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-2))
+
+
+****
+
 
 #### Other Activities
 - [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
@@ -14,30 +42,10 @@ use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are 
 - It is okay to combined and ignored some mood we don't need or part of Plutchik's
 - Seem like NRC has better result, and some papers also mentioned that. it is okay to use NRC?
 
-## Benchmark Dataset
-- ISEAR (International Survey on Emotion Antecedents and Reactions) [link 1](http://www.affective-sciences.org/researchmaterial), [Link 2](https://github.com/PoorvaRane/Emotion-Detector/blob/master/ISEAR.csv)
-- [SemEval 2018 - Task 1](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SemEval-2018-Task-1:-Affect-in-Tweets)
-- [SemEval 2019 - Task3](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/SemEval-2019-Task-3:-EmoContext:-Contextual-Emotion-Detection-in-Text)
 
-#### ❓ Questions
-- It is okay to combined and ignored some mood we don't need or part of Plutchik's
 
-| Plutchik's | Ekman’s | SemEval 2018 | SemEval 2019 | ISEAR |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| fear| fear | 1242 |  | 1,074 |  |
-| anger| anger | 2,544 | 5,506 | 1,079 |
-| sadness| sadness | 2,008 | 5,463 | 1,082 |
-| trust| | 357 | | |
-| joy| happiness | 2,477 | Happy (4,243) | 1,094 |
-| surprise| surprise | 361 | | |
-| anticipation| | 978 | | |
-| disgust| disgust | 2,602 | | 1,066 |
-| | | Love (700) | | |
-| | | optimism (1984) | | |
-| | | pessimism (795) | | |
-| | |  | Others (14,984) | |
-| | |  | | shame (1071 ) |
-| | |  | | guilt (1,049) |
+
+
 
 
 ## Secondary Dataset
