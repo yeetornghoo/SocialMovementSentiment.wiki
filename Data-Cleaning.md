@@ -20,7 +20,9 @@ Saved outcome /dataset/{dataset name}/01-post-translate-dataset.csv
 * Remove Emoji
 Saved outcome /dataset/{dataset name}/02-post-cleaning-dataset.csv
 
-#### Step 3: NLP
+#### Step 3: Spelling Correction
+
+#### Step 4: NLP
 * Tokenized "tweet_text"
 * Correct Spelling Error (Correction Word File /dataset/_custome/correction.csv)
 * Tokenized and Lemmatized on "tweet_text" and saved to "lemma_tweet_text"
