@@ -1,4 +1,4 @@
-# Training Dataset
+# Training Datasets
 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/raw/master/wiki/page-dataset/methodology-dataset.png)
 
@@ -84,7 +84,7 @@ on emotional events, written by 3000 people from different cultural backgrounds.
 3. Emotion-Stimulus (Ghazi et al., 2015) contains annotations for 2.4k sentences generated based on FrameNet’s emotion-directed frames. Their taxonomy is anger, disgust, fear, joy, sadness, shame and surprise
 
 ### Random Dataset To be Verifed
-https://elephrame.com/
-https://rmit.figshare.com/articles/dataset/2011_UK_Riots_Tweets/12356069
-https://fatalencounters.org/
-https://docs.google.com/spreadsheets/d/1dKmaV_JiWcG8XBoRgP8b4e9Eopkpgt7FL7nyspvzAsE/edit#gid=0
+* https://elephrame.com/
+* https://rmit.figshare.com/articles/dataset/2011_UK_Riots_Tweets/12356069
+* https://fatalencounters.org/
+* https://docs.google.com/spreadsheets/d/1dKmaV_JiWcG8XBoRgP8b4e9Eopkpgt7FL7nyspvzAsE/edit#gid=0
