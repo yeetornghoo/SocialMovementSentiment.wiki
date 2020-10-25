@@ -21,13 +21,5 @@ Saved outcome /dataset/{dataset name}/01-post-translate-dataset.csv
 Saved outcome /dataset/{dataset name}/02-post-cleaning-dataset.csv
 
 #### Step 3: Spelling Correction
-
-#### Step 4: NLP
-* Tokenized "tweet_text"
-* Correct Spelling Error (Correction Word File /dataset/_custome/correction.csv)
-* Tokenized and Lemmatized on "tweet_text" and saved to "lemma_tweet_text"
-* "text": Original Tweet
-* "tweet_text": Tokenized Cleaned Tweets
-* "lemma_tweet_text": Tokenized Cleaned, Lemmataized Tweets
-* ⚠️ During Sentiment Labelling for Lexicon, I used both standard form and lemmatized form.
-Saved outcome /dataset/{dataset name}/03-post-nlp-dataset.csv
+* Spelling Correction by Self Manage [Dictionary](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/lib/manual_correction/correction.csv)
+* Spelling Correction by [https://www.tu-darmstadt.de/](https://www.informatik.tu-darmstadt.de/ukp/research_6/data/spelling_correction/spelling_difficulty_prediction_/index.en.jsp) and the source is [here](https://github.com/yeetornghoo/SocialMovementSentiment/tree/master/lib/efc_spelling/EFC)
