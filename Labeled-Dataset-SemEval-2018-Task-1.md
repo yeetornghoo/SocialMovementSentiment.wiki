@@ -6,8 +6,8 @@ Repository Folder: dataset/labeled/SemEval2018_Task1
 
 ## Data Cleaning and NLP Tasks
 1. [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
-   - Step 1: Translation (7,020 Records)
-   - Step 2: Data Cleaning (7,020 Records)
+   - Step 1: Translation (From 7,102 to 7,020 Records)
+   - Step 2: Data Cleaning
    - Step 3: Spelling Correction
 
 2. [Sentiment Classification](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon)
