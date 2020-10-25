@@ -7,7 +7,7 @@ eg. /dataset/{dataset name}/0_process.py
 * Use `googletrans` (Google Translate) to detect the language of the tweets. 
 * Only label as English if the "confidence" value return from googletrans is > 0.95
 * Remove all None English Tweets
-* Saved outcome /dataset/{dataset name}/01-post-translate-dataset.csv
+Saved outcome /dataset/{dataset name}/01-post-translate-dataset.csv
 
 #### Step 2: Replace word and Spelling Error Correction on "tweet_text"
 * Remove Special Characters
@@ -15,7 +15,9 @@ eg. /dataset/{dataset name}/0_process.py
 * Remove Username (e.g. @USERNAME)
 * Remove # and Split Hashtag by Upper Case (e.g. "IHateYou" to "I Hate You")
 * Spelling Correction (Basic)
-* Saved outcome /dataset/{dataset name}/02-post-cleaning-dataset.csv
+* Remove Emoji
+Saved outcome /dataset/{dataset name}/02-post-cleaning-dataset.csv
+
 #### Step 4:
 * Tokenized "tweet_text"
 * Correct Spelling Error (Correction Word File /dataset/_custome/correction.csv)
