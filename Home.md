@@ -4,6 +4,7 @@
 - [Discussion MOM](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Discussion)
 
 # Data Preparation Stage
-- [Prepare Datasets](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Datasets)
+- [Training Datasets](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Datasets)
+- [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
 
 
