@@ -1,4 +1,4 @@
-![](https://github.com/yeetornghoo/SocialMovementSentiment/raw/master/wiki/methodology-part1.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/raw/master/wiki/methodology-dataset.png)
 
 ## Labeled / Benchmark Datasets
 Following 3 sets of dataset will be used
