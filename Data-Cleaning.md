@@ -23,3 +23,4 @@ Saved outcome /dataset/{dataset name}/02-post-cleaning-dataset.csv
 #### Step 3: Spelling Correction
 * Spelling Correction by Self Manage [Dictionary](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/lib/manual_correction/correction.csv)
 * Spelling Correction by [https://www.tu-darmstadt.de/](https://www.informatik.tu-darmstadt.de/ukp/research_6/data/spelling_correction/spelling_difficulty_prediction_/index.en.jsp) and the source is [here](https://github.com/yeetornghoo/SocialMovementSentiment/tree/master/lib/efc_spelling/EFC)
+Saved outcome /dataset/{dataset name}/03-post-spelling-dataset.csv
