@@ -5,14 +5,14 @@ Data Cleaning is one of the important steps in NLP. It helps to make sure the ba
 <br /><br />
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/raw/master/wiki/page-data-cleaning/data_cleaning_1.png)
 
-#### Step 1: Translation
+## Step 1: Translation
 * Use `googletrans` (Google Translate) to detect the language of the tweets. 
 * Only label as English if the "confidence" value return from googletrans is > 0.95
 * Remove all None English Tweets
 
 📁 Saved outcome as **01-post-translate-dataset.csv**
 
-#### Step 2: Data Cleaning
+## Step 2: Data Cleaning
 * Remove Special Characters
 * Remove URL (e.g. https://, http://, ftp://)
 * Remove Username (e.g. @USERNAME)
@@ -20,13 +20,8 @@ Data Cleaning is one of the important steps in NLP. It helps to make sure the ba
 
 📁 Saved outcome as **02-post-cleaning-dataset.csv**
 
-#### Step 3: Spelling Correction
+## Step 3: Spelling Correction
 * Spelling Correction by Self Manage [Dictionary](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/lib/manual_correction/correction.csv)
 * Spelling Correction by [https://www.tu-darmstadt.de/](https://www.informatik.tu-darmstadt.de/ukp/research_6/data/spelling_correction/spelling_difficulty_prediction_/index.en.jsp) and the source is [here](https://github.com/yeetornghoo/SocialMovementSentiment/tree/master/lib/efc_spelling/EFC)
 
 📁 Saved outcome as **03-post-spelling-dataset.csv**
-
-****
-
-* Remove Emoji
-* Remove # and Split Hashtag by Upper Case (e.g. "IHateYou" to "I Hate You")
