@@ -18,13 +18,13 @@ The dataset is executed by using [Lexicon](https://github.com/yeetornghoo/Social
 
 | Dataset | NRC | DepecheMood++ | Emo SenticNet |
 | ------------- | ------------- | ------------- | ------------- |
-| anger (1079) | anger (590) | angry (382) | anger (1) |
-| disgust (1066) | disgust (247) | | |
-| fear (1075) | fear (744) | afraid (49) | fear (8) |
-| joy (1091) | joy (1316) | happy (7) | joy (6968) |
-| sadness (1080) | sadness (1231) | sad (280) | sadness (165) |
-| guilt (1050) |  | | |
-| shame (1071) |  | | |
+| anger (1,079) | anger (590) | angry (382) | anger (1) |
+| disgust (1,066) | disgust (247) | | |
+| fear (1,075) | fear (744) | afraid (49) | fear (8) |
+| joy (1,091) | joy (1316) | happy (7) | joy (6968) |
+| sadness (1,082) | sadness (1231) | sad (280) | sadness (165) |
+| guilt (1,050) |  | | |
+| shame (1,071) |  | | |
 | | anticipation (856) | | |
 | | surprise (160) | | surprise (3) |
 | | trust (1846) | | |
