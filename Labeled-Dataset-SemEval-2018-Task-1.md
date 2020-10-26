@@ -8,7 +8,7 @@ Repository Folder: dataset/labeled/SemEval2018_Task1
 1. [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
    - Step 1: Translation (7,020 Records)
    - Step 2: Data Cleaning (7,020 Records) 
-   - ~~Step 3: Spelling Correction~~
+   - Step 3: Spelling Correction (7,020 Records) 
 
 2. [Sentiment Classification](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon)
    - Labelled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/SemEval2018_Task1/04-post-sentiment-False-dataset.csv)
