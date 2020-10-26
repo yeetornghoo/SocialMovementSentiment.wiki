@@ -21,24 +21,24 @@ Following labeled datasets are examined (Please click on the link below to see t
 - [SemEval 2018 - Task 1](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SemEval-2018-Task-1)
 - [SemEval 2019 - Task3](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SemEval-2019-Task-3)
 - [Crowdflower](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-CROWDFLOWER)
-- [SmileTwitters](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SMILE-Twitter-Emotion-dataset)
+- ~~[SmileTwitters](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SMILE-Twitter-Emotion-dataset)~~
 
-| Plutchik's | SemEval 2018 | SemEval 2019 | ISEAR | Crowdflower | SmileTwitter | Total |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| fear| 1242 |  | 1,074 |  |  |  | 2,316 |
-| anger| 2,544 | 5,506 | 1,079 |  |  | 9,129 |
-| sadness| 2,008 | 5,463 | 1,082 |  |  | 8,553 |
-| trust | 357 | | |  |  | 357 |
-| joy | 2,477 | Happy (4,243) | 1,094 |  |  | 7,814 |
-| surprise | 361 | | |  |  | 361 |
-| anticipation | 978 | | |  |  | 978 |
-| disgust | 2,602 | | 1,066 |  |  | 3,668 |
-| | ~~Love (700)~~ | | |  | |  | 
-| | ~~optimism (1984)~~ | | |  |  |  | 
-| | ~~pessimism (795)~~ | | |  |  |  | 
-| |  | ~~Others (14,984)~~ | | |  |  | 
-| |  | | ~~shame (1071 )~~ |  | |  | 
-| |  | | ~~guilt (1,049)~~ |  | |  | 
+| Plutchik's | SemEval 2018 | SemEval 2019 | ISEAR | Crowdflower | Total |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| fear| 1242 |  | 1,074 |  |  |  2,316 |
+| anger| 2,544 | 5,506 | 1,079 |  |  9,129 |
+| sadness| 2,008 | 5,463 | 1,082 |  |  8,553 |
+| trust | 357 | | |  |  357 |
+| joy | 2,477 | Happy (4,243) | 1,094 |  |  7,814 |
+| surprise | 361 | | |  |  361 |
+| anticipation | 978 | | |  |  978 |
+| disgust | 2,602 | | 1,066 |  |  3,668 |
+| | ~~Love (700)~~ | | |  | |
+| | ~~optimism (1984)~~ | | | | |
+| | ~~pessimism (795)~~ | | | | |
+| | | ~~Others (14,984)~~ | | | |
+| | | | ~~shame (1071 )~~ | | |
+| | | | ~~guilt (1,049)~~ | | |
 
 ## Raw / Unlabeled Datasets
 use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are those tweets (Experiment) labeled with mood by using 3 lexicon Libraries to compare the performance
