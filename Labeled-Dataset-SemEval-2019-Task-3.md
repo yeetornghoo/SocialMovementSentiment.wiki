@@ -23,8 +23,8 @@ The dataset is executed by using [Lexicon](https://github.com/yeetornghoo/Social
 | Dataset | NRC| DepecheMood++ | Emo SenticMood |
 | ------------- | ------------- | ------------- | ------------- |
 | anger (5,496) 🤏 | anger (2296) | angry (481) | anger (2) |
-| happy (4,202) 🤏 `joy` | joy (5920) | happy (116) | joy (24464) |
-| sad (5,453) 🤏 `sadness` | sadness (3734) | sad (231) | sadness (1070) |
+| joy (4,202) 🤏 `happy` | joy (5920) | happy (116) | joy (24464) |
+| sadness (5,453) 🤏 `sad` | sadness (3734) | sad (231) | sadness (1070) |
 | others (14,862) |  |  |  |
 |  | anticipation (2576) |  |  |
 |  | disgust (568) |  | disgust (9) |
