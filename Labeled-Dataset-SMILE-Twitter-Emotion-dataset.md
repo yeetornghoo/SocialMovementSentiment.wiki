@@ -5,9 +5,9 @@ Repository Folder: dataset/labeled/smile_twitter
 
 ## Data Cleaning and NLP Tasks
 1. [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
-   - Step 1: Translation (2,814 Records)
-   - Step 2: Data Cleaning (2,814 Records) 
-   - ~~Step 3: Spelling Correction~~
+   - Step 1: Translation (2,807 Records)
+   - Step 2: Data Cleaning (2,807 Records)
+   - Step 3: Spelling Correction (2,807 Records)
 
 2. [Sentiment Classification](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon)
    - Labeled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/04-post-sentiment-False-dataset.csv)
