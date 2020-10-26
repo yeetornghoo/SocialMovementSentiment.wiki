@@ -11,5 +11,5 @@ Repository Folder: dataset/labeled/smile_twitter
 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/count.jpg)
 
-# Conclusion:
-The dataset is highly imbalance. Will not proceed
+## Conclusion:
+The dataset is highly imbalance. Will NOT be used
