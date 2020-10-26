@@ -32,4 +32,4 @@ Data Cleaning is one of the important steps in NLP. It helps to make sure the ba
 Sample Output
 
 <br /><br />
-![](https://github.com/yeetornghoo/SocialMovementSentiment/raw/master/wiki/page-data-cleaning/dataset.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/raw/master/wiki/page-data-cleaning/dataset.jpg)
