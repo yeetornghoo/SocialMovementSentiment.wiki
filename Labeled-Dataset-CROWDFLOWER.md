@@ -5,9 +5,9 @@ Repository Folder: dataset/labeled/crownflower
 
 ## Data Cleaning and NLP Tasks
 1. [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
-   - Step 1: Translation (39,231 Records)
-   - Step 2: Data Cleaning (39,231 Records) 
-   - ~~Step 3: Spelling Correction~~
+   - Step 1: Translation (39,230 Records)
+   - Step 2: Data Cleaning (39,230 Records) 
+   - Step 3: Spelling Correction (39,230 Records) 
 
 2. [Sentiment Classification](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon)
    - Labeled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/04-post-sentiment-False-dataset.csv)
