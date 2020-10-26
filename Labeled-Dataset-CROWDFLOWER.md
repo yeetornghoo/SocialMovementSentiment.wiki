@@ -24,9 +24,9 @@ The dataset is executed by using [Lexicon](https://github.com/yeetornghoo/Social
 | surprise (2,159) 🤏 |  |  |  |
 | anger (109) 🤏 |  |  |  |
 | sadness (5,114) 🤏 |  |  |  |
-| worry (8,369) 🤏 `fear` |  |  |  |
-| happiness (5,089) 🤏 `joy` |  |  |  |
-| hate (1,303) 🤏 `disgust` |  |  |  |
+| fear (8,369) 🤏 `worry` |  |  |  |
+| joy (5,089) 🤏 `happiness` |  |  |  |
+| disgust (1,303) 🤏 `hate` |  |  |  |
 | boredom (178) |  |  |  |
 | empty (795) |  |  |  |
 | enthusiasm (744) |  |  |  |
