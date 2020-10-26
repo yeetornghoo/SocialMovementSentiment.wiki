@@ -1,21 +1,21 @@
-## Dataset Detail
+# Dataset Detail
 Task Page: https://competitions.codalab.org/competitions/17751 \
 Dataset: http://saifmohammad.com/WebDocs/AIT-2018/AIT2018-DATA/SemEval2018-Task1-all-data.zip \
 Dataset Size: 7,102 Records \
 Repository Folder: dataset/labeled/SemEval2018_Task1
 
-## Data Cleaning and NLP Tasks
-1. [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
-   - Step 1: Translation (7,020 Records)
-   - Step 2: Data Cleaning (7,020 Records) 
-   - Step 3: Spelling Correction (7,020 Records) 
+# Preliminary Check
+### Data Cleaning and NLP Tasks
+Perform [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning) and check the class
+* Step 1: Translation (7,020 Records)
+* Step 2: Data Cleaning (7,020 Records) 
+* Step 3: Spelling Correction (7,020 Records) 
 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/count.jpg)
 
-2. [Sentiment Classification](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon)
-   - Labelled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/SemEval2018_Task1/04-post-sentiment-False-dataset.csv)
+# Preliminary Test 
+The dataset is executed by using [Lexicon](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon). Table below shows the comparison of the original mood and newly labeled mood.
 
-## Assessment
 | Dataset | NRC| DepecheMood++ | Emo SenticMood |
 | ------------- | ------------- | ------------- | ------------- |
 | anger | 49.94% (834/1670) | 9.10% (152/1670) | 0.06% (1/1670) |
