@@ -13,8 +13,6 @@ Perform [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/w
 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/count.jpg)
 
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/count_p.jpg)
-
 # Preliminary Test 
 The dataset is executed by using [Lexicon](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon). Table below shows the comparison of the original mood and newly labeled mood.
 
