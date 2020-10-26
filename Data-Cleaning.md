@@ -31,6 +31,11 @@ Data Cleaning is one of the important steps in NLP. It helps to make sure the ba
 
 <br /><br />
 
-#### Sample Output
+## Sample Dataset
 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/raw/master/wiki/page-data-cleaning/dataset.jpg)
+
+Columns Explanation
+* ori_sentiment - Original Sentiment From the dataset
+* tweet_text - Cleaned and Spelling Corrected Tweet test
+* sentiment - Final / Plutchik's Standard
