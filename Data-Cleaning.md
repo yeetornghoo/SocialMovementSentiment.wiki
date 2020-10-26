@@ -29,7 +29,8 @@ Data Cleaning is one of the important steps in NLP. It helps to make sure the ba
 
 📁 Saved outcome as **03-post-spelling-dataset.csv**
 
-Sample Output
-
 <br /><br />
+
+#### Sample Output
+
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/raw/master/wiki/page-data-cleaning/dataset.jpg)
