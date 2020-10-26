@@ -17,19 +17,19 @@ The dataset is executed by using [Lexicon](https://github.com/yeetornghoo/Social
 
 | Dataset | NRC| DepecheMood++ | Emo SenticMood |
 | ------------- | ------------- | ------------- | ------------- |
-| worry (8459) |  |  |  |
-| anger (110) |  |  |  |
-| sadness (5165) |  |  |  |
-| boredom (179) |  |  |  |
-| empty (827) |  |  |  |
-| enthusiasm (759) |  |  |  |
-| fun (1776) |  |  |  |
-| happiness (5209) |  |  |  |
-| hate (1323) |  |  |  |
-| love (3842) |  |  |  |
-| neutral (8638) |  |  |  |
-| relief (1526) |  |  |  |
-| surprise (2187) |  |  |  |
+| worry (8,369) |  |  |  |
+| anger (109) |  |  |  |
+| sadness (5,114) |  |  |  |
+| boredom (178) |  |  |  |
+| empty (795) |  |  |  |
+| enthusiasm (744) |  |  |  |
+| fun (1,746) |  |  |  |
+| happiness (5,089) |  |  |  |
+| hate (1,303) |  |  |  |
+| love (3,7963) |  |  |  |
+| neutral (8,348) |  |  |  |
+| relief (1,513) |  |  |  |
+| surprise (2,159) |  |  |  |
 
 ### Accuracy Check
 #### NRC
