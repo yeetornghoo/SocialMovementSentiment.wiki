@@ -1,21 +1,21 @@
-## Dataset Detail
+# Dataset Detail
 Name: International Survey on Emotion Antecedents and Reactions
 Dataset: https://github.com/PoorvaRane/Emotion-Detector/blob/master/ISEAR.csv \
 Dataset Size: 7,516 Records \
 Repository Folder: dataset/labeled/ISEAR
 
+# Preliminary Check
 ### Data Cleaning and NLP Tasks
-1. [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
-   - Step 1: Translation (7,514 Records)
-   - Step 2: Data Cleaning (7,514 Records)
-   - Step 3: Spelling Correction (7,514 Records)
+Perform [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning) and check the class
+* Step 1: Translation (7,514 Records)
+* Step 2: Data Cleaning (7,514 Records)
+* Step 3: Spelling Correction (7,514 Records)
 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/count.jpg)
 
-2. [Sentiment Classification](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon)
-   - Labelled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/ISEAR/04-post-sentiment-False-ISEAR.txt)
+# Preliminary Test 
+The dataset is executed by using [Lexicon](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon). Table below shows the comparison of the original mood and newly labeled mood.
 
-## Assessment
 | Dataset | NRC | DepecheMood++ | Emo SenticNet |
 | ------------- | ------------- | ------------- | ------------- |
 | anger (1079) | anger (590) | angry (382) | anger (1) |
