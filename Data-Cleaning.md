@@ -28,3 +28,8 @@ Data Cleaning is one of the important steps in NLP. It helps to make sure the ba
 * Rename the mood according to Plutchik's Standard
 
 📁 Saved outcome as **03-post-spelling-dataset.csv**
+
+Sample Output
+
+<br /><br />
+![](https://github.com/yeetornghoo/SocialMovementSentiment/raw/master/wiki/page-data-cleaning/dataset.png)
