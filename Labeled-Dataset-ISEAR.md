@@ -10,6 +10,8 @@ Repository Folder: dataset/labeled/ISEAR
    - Step 2: Data Cleaning (7,514 Records)
    - Step 3: Spelling Correction (7,514 Records)
 
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/count.jpg)
+
 2. [Sentiment Classification](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon)
    - Labelled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labelled/ISEAR/04-post-sentiment-False-ISEAR.txt)
 
