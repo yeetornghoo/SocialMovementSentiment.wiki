@@ -12,6 +12,10 @@ Repository Folder: dataset/labeled/crownflower
 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/count.jpg)
 
+* Step 4: Rename the columns name to Plutchik's (39,230 Records) 
+
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/count_p.jpg)
+
 # Preliminary Test 
 The dataset is executed by using [Lexicon](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon). Table below shows the comparison of the original mood and newly labeled mood.
 
