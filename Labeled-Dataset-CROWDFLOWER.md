@@ -9,6 +9,8 @@ Repository Folder: dataset/labeled/crownflower
    - Step 2: Data Cleaning (39,230 Records) 
    - Step 3: Spelling Correction (39,230 Records) 
 
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/count.jpg)
+
 2. [Sentiment Classification](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon)
    - Labeled With Lexicon Own Sentiment Mode - [04-post-sentiment-False-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/04-post-sentiment-False-dataset.csv)
 
