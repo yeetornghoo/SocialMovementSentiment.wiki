@@ -39,7 +39,7 @@ Highlight in Yellow : Matched | Red is the highest
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bar_isear_vs_nrc.png)
 From the image below, NRC is good in detecting `fear`, `joy`, and `sadness`
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/nrc_ori_labeled_comparison.jpg)
-From the image below, you can see the `joy`
+From the image below, you can see the `joy` and `trust` has relatively high score (outlier) 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/nrc_labeled_boxplot.jpg)
 
 
