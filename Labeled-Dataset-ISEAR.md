@@ -89,7 +89,7 @@ File: [Google Colab](https://colab.research.google.com/drive/1KQV3B2b-DIeaWUWRQn
 
 ***
 
-# Machine Learning Experiment
+# Baseline Model Experiment
 This section will use the ISEAR dataset to test on Machine Leaning algorithm
 
 | Experiment | Methods | Accuracy | F1 | Precision | Recall |
