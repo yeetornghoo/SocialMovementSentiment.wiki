@@ -63,3 +63,13 @@ From the image below, you can see the `joy` and `trust` has relatively high scor
 - 2019 - [Emotions in texts](https://pubs.ascee.org/index.php/businta/article/view/256)
 - 2019 - [Crowdsourcing and Validating Event-focused Emotion Corpora for German and English](https://arxiv.org/abs/1905.13618)
 - 2019 - [Classifying Text-Based Emotions Using Logistic Regression](https://vfast.org/journals/index.php/VTCS/article/view/551)
+
+
+
+***
+
+# Machine Learning Experiment
+This section will use the ISEAR dataset to test on Machine Leaning algorithm
+
+## Experiment 01
+URL: [Google Colab 01](https://colab.research.google.com/drive/1DI19xV5qWZZzvfmiCjmibnzCLKATAiz-?authuser=1#scrollTo=CSxaMvb3Fxy9)
