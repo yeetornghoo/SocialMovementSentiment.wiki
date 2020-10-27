@@ -71,5 +71,16 @@ From the image below, you can see the `joy` and `trust` has relatively high scor
 # Machine Learning Experiment
 This section will use the ISEAR dataset to test on Machine Leaning algorithm
 
+| Experiment | Methods | Accuracy | F1 | Precision | Recall |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 01 | 9:1, BOW, MultinomialNB | 0.68 | 0.68 | 0.68 | 0.68 |
+| 01 | 9:1, BOW, SVN| 0.68 | 0.67 | 0.68 | 0.68 |
+| 01 | 9:1, BOW, Linear | 0.65 | 0.65 | 0.65 | 0.66 |
+| 01 | 9:1, TD-IDF, MultinomialNB | 0.69 | 0.68 | 0.69 | 0.69 |
+| 01 | 9:1, TD-IDF, SVN| 0.70 | 0.70 | 0.71 | 0.70 |
+| 01 | 9:1, TD-IDF, Linear | 0.68 | 0.68 | 0.68 | 0.68 |
+| | | | | | |
+| | | | | | |
+
 ## Experiment 01
 URL: [Google Colab 01](https://colab.research.google.com/drive/1DI19xV5qWZZzvfmiCjmibnzCLKATAiz-?authuser=1#scrollTo=CSxaMvb3Fxy9)
