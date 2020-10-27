@@ -64,7 +64,28 @@ From the image below, you can see the `joy` and `trust` has relatively high scor
 - 2019 - [Crowdsourcing and Validating Event-focused Emotion Corpora for German and English](https://arxiv.org/abs/1905.13618)
 - 2019 - [Classifying Text-Based Emotions Using Logistic Regression](https://vfast.org/journals/index.php/VTCS/article/view/551)
 
+***
 
+# Data Analysis
+This section is to understand the data
+
+File: [Google Colab](https://colab.research.google.com/drive/1KQV3B2b-DIeaWUWRQn5O6kWRdR8d2rdw?authuser=1)
+
+### Anger
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/anger_wordfreq.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/anger_wordcloud.png)
+### Disgust
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/disgust_wordfreq.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/disgust_wordcloud.png)
+### Fear
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/fear_wordfreq.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/fear_wordcloud.png)
+### Joy
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/joy_wordfreq.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/joy_wordcloud.png)
+### Sadness
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/sadness_wordfreq.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/sadness_wordcloud.png)
 
 ***
 
