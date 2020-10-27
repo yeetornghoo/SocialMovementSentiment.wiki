@@ -25,20 +25,21 @@ Following labeled datasets are examined (Please click on the link below to see t
 
 | Plutchik's | SemEval 2018 | SemEval 2019 | ISEAR | Crowdflower | Total |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| fear| 2,230 | - | 1,075 |  |  |  2,316 |
-| anger| 1,675 | 5,496 | 1,079 |  |  9,129 |
-| sadness| 1,523 | 5,453 | 1,082 |  |  8,553 |
-| trust | - | - | - | |  357 |
-| joy | 1,592 | Happy (4,202) | 1,094 |  |  7,814 |
-| surprise | - | - | - |  |  361 |
+| fear| 2,230 | - | 1,075 | 8,369 `worry` | 11,674 |
+| anger| 1,675 | 5,496 | 1,079 | 109 | 8,359 |
+| sadness| 1,523 | 5,453 | 1,082 | 5,114 | 13,172 |
+| trust | - | - | - | - | - |
+| joy | 1,592 | 4,202 `happy` | 1,094 | 5,089 `happiness` | 11,977 |
+| surprise | - | - | - | 2,159 | 2,159 |
 | anticipation | - | - | - |  |  978 |
-| disgust | - | - | 1,066 |  |  3,668 |
-| | | | - |  | |
-| | | | -  | | |
-| | | | - | | |
-| | | ~~Others (14,982)~~ | - | | |
-| | | | ~~shame (1,071 )~~ | | |
-| | | | ~~guilt (1,050)~~ | | |
+| disgust | - | - | 1,066 | 1,303 `hate` | 2,369 |
+| | | | - | 178 `boredom` | |
+| | | | - | 795 `empty` | |
+| | | | - | 744 `enthusiasm` | |
+| | | 14,982 `others` | - | 1,746 `fun` | |
+| | | | 1,071 `shame` | 3,7963 `love` | |
+| | | | 1,050 `guilt` | 8,348 `neutral` | |
+| | | | | 1,513 `relief` | |
 
 ## Raw / Unlabeled Datasets
 use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are those tweets (Experiment) labeled with mood by using 3 lexicon Libraries to compare the performance
