@@ -33,13 +33,15 @@ Following labeled datasets are examined (Please click on the link below to see t
 | surprise | - | - | - | 2,159 | 2,159 |
 | anticipation | - | - | - | - | - |
 | disgust | - | - | 1,066 | 1,303 `hate` | 2,369 |
+| | | | 1,071 `shame` | | |
+| | | | 1,050 `guilt` | | |
+| | | 14,982 `others` | | 8,348 `neutral` | |
 | | | | - | 178 `boredom` | |
 | | | | - | 795 `empty` | |
 | | | | - | 744 `enthusiasm` | |
-| | | 14,982 `others` | - | 1,746 `fun` | |
-| | | | 1,071 `shame` | 3,7963 `love` | |
-| | | | 1,050 `guilt` | 8,348 `neutral` | |
 | | | | | 1,513 `relief` | |
+| | | | | 1,746 `fun` | |
+| | | | | 3,7963 `love` | |
 
 ## Raw / Unlabeled Datasets
 use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are those tweets (Experiment) labeled with mood by using 3 lexicon Libraries to compare the performance
