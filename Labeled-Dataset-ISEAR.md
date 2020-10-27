@@ -11,7 +11,7 @@ Perform [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/w
 * Step 2: Data Cleaning (7,514 Records)
 * Step 3: Spelling Correction (7,514 Records)
 
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/count.jpg)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/count.jpg)
 
 # Preliminary Test 
 The dataset is executed by using [Lexicon](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon). Table below shows the comparison of the original mood and newly labeled mood.
@@ -34,8 +34,14 @@ The dataset is executed by using [Lexicon](https://github.com/yeetornghoo/Social
 | | | inspired (5599) | |
 
 ### Accuracy Check
+Highlight in Yellow : Matched | Red is the highest
 #### NRC
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bar_isear_vs_nrc.png)
+From the image below, NRC is good in detecting `fear`, `joy`, and `sadness`
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/nrc_ori_labeled_comparison.jpg)
+From the image below, you can see the `joy`
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/nrc_labeled_boxplot.jpg)
+
 
 #### DepecheMood++
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bar_isear_vs_dpm.png)
