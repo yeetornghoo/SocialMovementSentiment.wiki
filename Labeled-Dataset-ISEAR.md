@@ -53,7 +53,8 @@ From the image below, you can see the `joy` and `trust` has relatively high scor
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/esn_labeled_boxplot.jpg)
 
 # Conclusion
-For dataset ISEAR, NRC perform better in this preliminary 
+* For dataset ISEAR, NRC perform better in this preliminary 
+* `guilt` (1,050) and `shame` (1,071) will be excluded form training dataset
 
 ## References / Citation
 - 2020 - [GoEmotions: A Dataset of Fine-Grained Emotions](https://www.aclweb.org/anthology/2020.acl-main.372.pdf)
