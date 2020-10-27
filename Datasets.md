@@ -31,7 +31,7 @@ Following labeled datasets are examined (Please click on the link below to see t
 | trust | - | - | - | - | - |
 | joy | 1,592 | 4,202 `happy` | 1,094 | 5,089 `happiness` | 11,977 |
 | surprise | - | - | - | 2,159 | 2,159 |
-| anticipation | - | - | - |  |  978 |
+| anticipation | - | - | - | - | - |
 | disgust | - | - | 1,066 | 1,303 `hate` | 2,369 |
 | | | | - | 178 `boredom` | |
 | | | | - | 795 `empty` | |
