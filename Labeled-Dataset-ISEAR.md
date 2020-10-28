@@ -92,6 +92,9 @@ File: [Google Colab](https://colab.research.google.com/drive/1KQV3B2b-DIeaWUWRQn
 # Baseline Model Experiment
 This section will use the ISEAR dataset to test on Machine Leaning algorithm
 
+## Experiment 01
+URL: [Google Colab 01](https://colab.research.google.com/drive/1DI19xV5qWZZzvfmiCjmibnzCLKATAiz-?authuser=1#scrollTo=CSxaMvb3Fxy9)
+
 | Experiment | Methods | Accuracy | F1 | Precision | Recall | CM |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 01 | 9:1, BOW, MultinomialNB | 0.68 | 0.68 | 0.68 | 0.68 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bow_nm.png) |
@@ -103,5 +106,4 @@ This section will use the ISEAR dataset to test on Machine Leaning algorithm
 | | | | | | | |
 | | | | | | | |
 
-## Experiment 01
-URL: [Google Colab 01](https://colab.research.google.com/drive/1DI19xV5qWZZzvfmiCjmibnzCLKATAiz-?authuser=1#scrollTo=CSxaMvb3Fxy9)
+
