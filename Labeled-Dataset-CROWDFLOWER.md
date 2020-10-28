@@ -81,3 +81,22 @@ File: [Google Colab](https://colab.research.google.com/drive/16oRybSswzjDxl7ktpx
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/disgust_wordfreq.png)
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/disgust_wordcloud.png)
 
+***
+
+# Baseline Model Experiment
+This section will use the ISEAR dataset to test on Machine Leaning algorithm
+
+## Experiment 01
+URL: [Google Colab 01](https://colab.research.google.com/drive/1DI19xV5qWZZzvfmiCjmibnzCLKATAiz-?authuser=1#scrollTo=CSxaMvb3Fxy9)
+
+| Experiment | Methods | Accuracy | F1 | Precision | Recall | CM |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 01 | 9:1, BOW, MultinomialNB | 0.47 | 0.24 | 0.33 | 0.26 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/bow_MultinomialNB_confusion_matrix.png) |
+| 01 | 9:1, BOW, SVN| 0.43 | 0.28 | 0.39 | 0.28 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/bow_SVN_confusion_matrix.png) |
+| 01 | 9:1, BOW, Linear | 0.45 | 0.32 | 0.33 | 0.31 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/bow_LinearSVC_confusion_matrix.png) |
+| 01 | 9:1, TD-IDF, MultinomialNB | 0.44 | 0.17 | 0.23 | 0.21 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/tdidf_MultinomialNB_confusion_matrix.png) |
+| 01 | 9:1, TD-IDF, SVN| 0.46 | 0.30 | 0.41 | 0.29 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/tdidf_SVN_confusion_matrix.png) |
+| 01 | 9:1, TD-IDF, Linear | 0.47 | 0.32 | 0.35 | 0.31 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/tdidf_LinearSVC_confusion_matrix.png) |
+| | | | | | | |
+| | | | | | | |
+
