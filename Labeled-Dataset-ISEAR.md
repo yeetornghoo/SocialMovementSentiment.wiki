@@ -92,16 +92,16 @@ File: [Google Colab](https://colab.research.google.com/drive/1KQV3B2b-DIeaWUWRQn
 # Baseline Model Experiment
 This section will use the ISEAR dataset to test on Machine Leaning algorithm
 
-| Experiment | Methods | Accuracy | F1 | Precision | Recall |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 01 | 9:1, BOW, MultinomialNB | 0.68 | 0.68 | 0.68 | 0.68 |
-| 01 | 9:1, BOW, SVN| 0.68 | 0.67 | 0.68 | 0.68 |
-| 01 | 9:1, BOW, Linear | 0.65 | 0.65 | 0.65 | 0.66 |
-| 01 | 9:1, TD-IDF, MultinomialNB | 0.69 | 0.68 | 0.69 | 0.69 |
-| 01 | 9:1, TD-IDF, SVN| 0.70 | 0.70 | 0.71 | 0.70 |
-| 01 | 9:1, TD-IDF, Linear | 0.68 | 0.68 | 0.68 | 0.68 |
-| | | | | | |
-| | | | | | |
+| Experiment | Methods | Accuracy | F1 | Precision | Recall | CM |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 01 | 9:1, BOW, MultinomialNB | 0.68 | 0.68 | 0.68 | 0.68 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bow_nm.png) |
+| 01 | 9:1, BOW, SVN| 0.68 | 0.67 | 0.68 | 0.68 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bow_svn.png) |
+| 01 | 9:1, BOW, Linear | 0.65 | 0.65 | 0.65 | 0.66 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bow_linear.png) |
+| 01 | 9:1, TD-IDF, MultinomialNB | 0.69 | 0.68 | 0.69 | 0.69 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/tdidf_nm.png) |
+| 01 | 9:1, TD-IDF, SVN| 0.70 | 0.70 | 0.71 | 0.70 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/tdidf_svn.png) |
+| 01 | 9:1, TD-IDF, Linear | 0.68 | 0.68 | 0.68 | 0.68 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/tdidf_linear.png) |
+| | | | | | | |
+| | | | | | | |
 
 ## Experiment 01
 URL: [Google Colab 01](https://colab.research.google.com/drive/1DI19xV5qWZZzvfmiCjmibnzCLKATAiz-?authuser=1#scrollTo=CSxaMvb3Fxy9)
