@@ -12,3 +12,5 @@
 
 ## Phase 4: Time Series
 - XXX
+
+![](https://miro.medium.com/max/500/1*71i6vZLdrAf9Q2A-TwEDFw.png)
