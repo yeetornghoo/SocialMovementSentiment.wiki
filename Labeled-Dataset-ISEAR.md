@@ -69,7 +69,7 @@ From the image below, you can see the `joy` and `trust` has relatively high scor
 # Data Analysis
 This section is to understand the data
 
-File: [Google Colab](https://colab.research.google.com/drive/1KQV3B2b-DIeaWUWRQn5O6kWRdR8d2rdw?authuser=1)
+File: [Google Colab](https://colab.research.google.com/drive/1WIx3RXgc3-VM79UirN2ux5hiB6eG7Fe3?usp=sharing)
 
 ### Anger
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/anger_wordfreq.png)
@@ -93,7 +93,7 @@ File: [Google Colab](https://colab.research.google.com/drive/1KQV3B2b-DIeaWUWRQn
 This section will use the ISEAR dataset to test on Machine Leaning algorithm
 
 ## Experiment 01
-URL: [Google Colab 01](https://colab.research.google.com/drive/1DI19xV5qWZZzvfmiCjmibnzCLKATAiz-?authuser=1#scrollTo=CSxaMvb3Fxy9)
+URL: [Google Colab 01](https://colab.research.google.com/drive/1naPLFqVBpRgNq3Nkkuy3nLbiObXXNvfZ?usp=sharing)
 
 | Experiment | Methods | Accuracy | F1 | Precision | Recall | CM |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
