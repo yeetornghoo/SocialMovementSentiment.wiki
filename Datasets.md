@@ -95,5 +95,12 @@ on emotional events, written by 3000 people from different cultural backgrounds.
 ***
 
 # Baseline Dataset
-Following are the stratergy I am planning to create by baseline / training set.
+Please refer to the image below, this is the strategy for me construct my training dataset / baseline model
 
+![](https://github.com/yeetornghoo/SocialMovementSentiment/raw/master/wiki/page-dataset/baseline-stratergy.png)
+
+Following dataset will be added to training the model one by one.
+- [ISEAR (International Survey on Emotion Antecedents and Reactions)](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-ISEAR)
+- [Crowdflower](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-CROWDFLOWER)
+- [SemEval 2018 - Task 1](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SemEval-2018-Task-1)
+- [SemEval 2019 - Task3](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SemEval-2019-Task-3)
