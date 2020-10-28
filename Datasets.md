@@ -95,5 +95,5 @@ on emotional events, written by 3000 people from different cultural backgrounds.
 ***
 
 # Baseline Dataset
-
+Following are the stratergy I am planning to create by baseline / training set.
 
