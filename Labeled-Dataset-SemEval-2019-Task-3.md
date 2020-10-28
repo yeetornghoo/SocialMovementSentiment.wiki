@@ -47,3 +47,42 @@ The dataset is executed by using [Lexicon](https://github.com/yeetornghoo/Social
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/bar_sameval2019_vs_esn.png)
 
 ## References / Citation
+
+***
+
+# Data Analysis
+This section is to understand the data
+
+File: [Google Colab](https://colab.research.google.com/drive/1P3TDrU5E3oYhYc5WP0nkb_z1KtrUVqup?usp=sharing)
+
+### Anger
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/anger_wordfreq.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/anger_wordcloud.png)
+
+### joy
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/joy_wordfreq.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/joy_wordcloud.png)
+
+### sadness
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/sadness_wordfreq.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/sadness_wordcloud.png)
+
+***
+
+# Baseline Model Experiment
+This section will use the ISEAR dataset to test on Machine Leaning algorithm
+
+## Experiment 01
+URL: [Google Colab 01](https://colab.research.google.com/drive/1RXcPjj5fpRfWgcI_hSvgz9JezMNEYiko?usp=sharing)
+
+| Experiment | Methods | Accuracy | F1 | Precision | Recall | CM |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 01 | 9:1, BOW, MultinomialNB | 0.82 | 0.82 | 0.82 | 0.81 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/bow_MultinomialNB_confusion_matrix.png) |
+| 01 | 9:1, BOW, SVN| 0.83 | 0.83 | 0.83 | 0.83 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/bow_SVN_confusion_matrix.png) |
+| 01 | 9:1, BOW, Linear | 0.84 | 0.84 | 0.84 | 0.84 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/bow_LinearSVC_confusion_matrix.png) |
+| 01 | 9:1, TD-IDF, MultinomialNB | 0.79 | 0.79 | 0.81 | 0.78 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/tdidf_MultinomialNB_confusion_matrix.png) |
+| 01 | 9:1, TD-IDF, SVN| 0.84 | 0.84 | 0.84 | 0.85 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/tdidf_SVN_confusion_matrix.png) |
+| 01 | 9:1, TD-IDF, Linear | 0.84 | 0.84 | 0.84 | 0.84 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/tdidf_LinearSVC_confusion_matrix.png) |
+| | | | | | | |
+| | | | | | | |
+
