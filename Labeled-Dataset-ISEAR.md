@@ -97,12 +97,12 @@ URL: [Google Colab 01](https://colab.research.google.com/drive/1DI19xV5qWZZzvfmi
 
 | Experiment | Methods | Accuracy | F1 | Precision | Recall | CM |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 01 | 9:1, BOW, MultinomialNB | 0.68 | 0.68 | 0.68 | 0.68 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bow_nm.png) |
-| 01 | 9:1, BOW, SVN| 0.68 | 0.67 | 0.68 | 0.68 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bow_svn.png) |
-| 01 | 9:1, BOW, Linear | 0.65 | 0.65 | 0.65 | 0.66 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bow_linear.png) |
-| 01 | 9:1, TD-IDF, MultinomialNB | 0.69 | 0.68 | 0.69 | 0.69 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/tdidf_nm.png) |
-| 01 | 9:1, TD-IDF, SVN| 0.70 | 0.70 | 0.71 | 0.70 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/tdidf_svn.png) |
-| 01 | 9:1, TD-IDF, Linear | 0.68 | 0.68 | 0.68 | 0.68 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/tdidf_linear.png) |
+| 01 | 9:1, BOW, MultinomialNB | 0.68 | 0.68 | 0.68 | 0.68 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bow_MultinomialNB_confusion_matrix.png) |
+| 01 | 9:1, BOW, SVN| 0.68 | 0.67 | 0.68 | 0.68 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bow_SVN_confusion_matrix.png) |
+| 01 | 9:1, BOW, Linear | 0.65 | 0.65 | 0.65 | 0.66 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bow_LinearSVC_confusion_matrix.png) |
+| 01 | 9:1, TD-IDF, MultinomialNB | 0.69 | 0.68 | 0.69 | 0.69 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/tdidf_MultinomialNB_confusion_matrix.png) |
+| 01 | 9:1, TD-IDF, SVN| 0.70 | 0.70 | 0.71 | 0.70 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/tdidf_SVN_confusion_matrix.png) |
+| 01 | 9:1, TD-IDF, Linear | 0.68 | 0.68 | 0.68 | 0.68 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/tdidf_LinearSVC_confusion_matrix.png) |
 | | | | | | | |
 | | | | | | | |
 
