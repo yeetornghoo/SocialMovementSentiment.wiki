@@ -25,14 +25,14 @@ Following labeled datasets are examined (Please click on the link below to see t
 
 | Plutchik's | SemEval 2018 | SemEval 2019 | ISEAR | Crowdflower | Total |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| fear| 2,230 | - | 1,075 | 8,369 `worry` | 11,674 |
-| anger| 1,675 | 5,496 | 1,079 | 109 | 8,359 |
-| sadness| 1,523 | 5,453 | 1,082 | 5,114 | 13,172 |
+| fear| 2,230 | - | 1,075 | 8,369 `worry` | 🟢 11,674 |
+| anger| 1,675 | 5,496 | 1,079 | 109 | 🟢 8,359 |
+| sadness| 1,523 | 5,453 | 1,082 | 5,114 | 🟢 13,172 |
 | trust | - | - | - | - | - |
-| joy | 1,592 | 4,202 `happy` | 1,094 | 5,089 `happiness` | 11,977 |
+| joy | 1,592 | 4,202 `happy` | 1,094 | 5,089 `happiness` | 🟢 11,977 |
 | surprise | - | - | - | 2,159 | 2,159 |
 | anticipation | - | - | - | - | - |
-| disgust | - | - | 1,066 | 1,303 `hate` | 2,369 |
+| disgust | - | - | 1,066 | 1,303 `hate` | 🟢 2,369 |
 | | | | 1,071 `shame` | | |
 | | | | 1,050 `guilt` | | |
 | | | 14,982 `others` | | 8,348 `neutral` | |
