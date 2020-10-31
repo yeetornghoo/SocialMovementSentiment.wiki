@@ -23,25 +23,20 @@ Following labeled datasets are examined (Please click on the link below to see t
 - [Crowdflower](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-CROWDFLOWER)
 - ~~[SmileTwitters](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SMILE-Twitter-Emotion-dataset)~~
 
-| Plutchik's | SemEval 2018 | SemEval 2019 | ISEAR | Crowdflower | Total |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| fear| 2,230 | - | 1,075 | 8,369 `worry` | 🟢 11,674 |
-| anger| 1,675 | 5,496 | 1,079 | 109 | 🟢 8,359 |
-| sadness| 1,523 | 5,453 | 1,082 | 5,114 | 🟢 13,172 |
-| trust | - | - | - | - | - |
-| joy | 1,592 | 4,202 `happy` | 1,094 | 5,089 `happiness` | 🟢 11,977 |
-| surprise | - | - | - | 2,159 | 2,159 |
-| anticipation | - | - | - | - | - |
-| disgust | - | - | 1,066 | 1,303 `hate` | 🟢 2,369 |
-| | | | 1,071 `shame` | | |
-| | | | 1,050 `guilt` | | |
-| | | 14,982 `others` | | 8,348 `neutral` | |
-| | | | - | 178 `boredom` | |
-| | | | - | 795 `empty` | |
-| | | | - | 744 `enthusiasm` | |
-| | | | | 1,513 `relief` | |
-| | | | | 1,746 `fun` | |
-| | | | | 3,7963 `love` | |
+| Plutchik's | SemEval 2018 | SemEval 2019 | ISEAR | 🟢 Total | Flower | Smile |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| fear| 2,230 | - | 1,075 | 🟢 3,305 | 8,366 | - |
+| anger| 1,675 | 5,496 | 1,079 | 🟢 8,250 | 109 | 55 `angry` |
+| sadness| 1,523 | 5,453 | 1,082 | 🟢 8,058 | 5,112 | 32 `sad` |
+| trust | - | - | - | - | - | - |
+| joy | 1,592 | 4,202 `happy` | 1,091 | 🟢 6,885 | 5,089 | 1,089 `happy` |
+| surprise | - | - | - | - | 2,159 | 33 `surprise` |
+| anticipation | - | - | - | - | - | - |
+| disgust | - | - | 1,066 | 🟢 1,066 | 1,303 | 6 |
+| | | | 1,071 `shame` | | | |
+| | | | 1,050 `guilt` | | | |
+| | | 14,982 `others` | | | | |
+
 
 ## Raw / Unlabeled Datasets
 use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are those tweets (Experiment) labeled with mood by using 3 lexicon Libraries to compare the performance
