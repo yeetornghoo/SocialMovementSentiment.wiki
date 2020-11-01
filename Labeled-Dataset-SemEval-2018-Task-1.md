@@ -55,30 +55,6 @@ The dataset is executed by using [Lexicon](https://github.com/yeetornghoo/Social
 
 ## References / Citation
 
-
-***
-
-# Data Analysis
-This section is to understand the data
-
-File: [Google Colab](https://colab.research.google.com/drive/1Awt-k0JJQdXzVm2_qR3JhEoH1Gq55Y1B?usp=sharing)
-
-### Anger
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/anger_wordfreq.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/anger_wordcloud.png)
-
-### Fear
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/fear_wordfreq.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/fear_wordcloud.png)
-
-### joy
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/joy_wordfreq.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/joy_wordcloud.png)
-
-### sadness
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/sadness_wordfreq.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/sadness_wordcloud.png)
-
 ***
 
 # Baseline Model Experiment
