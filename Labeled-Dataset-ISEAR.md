@@ -4,9 +4,8 @@ Dataset: https://github.com/PoorvaRane/Emotion-Detector/blob/master/ISEAR.csv \
 Dataset Size: 7,516 Records \
 Repository Folder: dataset/labeled/ISEAR
 
-# Preliminary Check
-### Data Cleaning and NLP Tasks
-Perform [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning) and check the class
+# Generate Baseline Dataset
+### [Data Cleaning and NLP Tasks](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
 * Step 1: Translation (7,514 Records)
 * Step 2: Data Cleaning (7,514 Records)
 * Step 3: Spelling Correction (7,514 Records)
