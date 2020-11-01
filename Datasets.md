@@ -21,6 +21,7 @@ Following labeled datasets are examined (Please click on the link below to see t
 - [SemEval 2018 - Task 1](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SemEval-2018-Task-1)
 - [SemEval 2019 - Task3](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SemEval-2019-Task-3)
 - [Crowdflower](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-CROWDFLOWER)
+- [Emotion Cause](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-Emomtion-Cause)
 - ~~[SmileTwitters](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SMILE-Twitter-Emotion-dataset)~~
 
 | Plutchik's | SemEval 2018 | SemEval 2019 | ISEAR | 🟢 Total | Flower | Smile |
