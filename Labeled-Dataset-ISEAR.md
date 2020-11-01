@@ -10,10 +10,12 @@ Perform [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/w
 * Step 1: Translation (7,514 Records)
 * Step 2: Data Cleaning (7,514 Records)
 * Step 3: Spelling Correction (7,514 Records)
+* Step 4: Rename the columns name to Plutchik's (5,393 Records) 
+* Step 5: Generate Final [Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/baseline-dataset.csv)
 
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/count.jpg)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/data_access/0_dataset_sentiment_count.png)
 
-# Preliminary Test 
+# Lexicon Test
 The dataset is executed by using [Lexicon](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon). Table below shows the comparison of the original mood and newly labeled mood.
 
 | Dataset | NRC | DepecheMood++ | Emo SenticNet |
