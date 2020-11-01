@@ -85,29 +85,6 @@ From the image below, you can see the `joy` and `trust` has relatively high scor
 
 ***
 
-# Data Analysis
-This section is to understand the data
-
-File: [Google Colab](https://colab.research.google.com/drive/1WIx3RXgc3-VM79UirN2ux5hiB6eG7Fe3?usp=sharing)
-
-### Anger
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/anger_wordfreq.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/anger_wordcloud.png)
-### Disgust
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/disgust_wordfreq.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/disgust_wordcloud.png)
-### Fear
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/fear_wordfreq.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/fear_wordcloud.png)
-### Joy
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/joy_wordfreq.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/joy_wordcloud.png)
-### Sadness
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/sadness_wordfreq.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/sadness_wordcloud.png)
-
-***
-
 # Baseline Model Experiment
 This section will use the ISEAR dataset to test on Machine Leaning algorithm
 
