@@ -11,7 +11,27 @@ Repository Folder: dataset/labeled/crownflower
 * Step 4: Rename the columns name to Plutchik's (39,230 Records) 
 * Step 5: Generate Final [Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/baseline-dataset.csv)
 
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/data_access/0_dataset_sentiment_count.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/baseline/0_dataset_sentiment_count.png)
+
+# Baseline Dataset Visualization
+
+## Verb
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/baseline/verb_surprise_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/baseline/verb_anger_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/baseline/verb_sadness_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/baseline/verb_fear_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/baseline/verb_joy_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/baseline/verb_disgust_word_viz.png)
+
+## Adjective
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/baseline/adj_surprise_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/baseline/adj_anger_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/baseline/adj_sadness_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/baseline/adj_fear_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/baseline/adj_joy_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/baseline/adj_disgust_word_viz.png)
+
+
 
 # Lexicon Test
 The dataset is executed by using [Lexicon](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon). Table below shows the comparison of the original mood and newly labeled mood.
@@ -46,37 +66,6 @@ The dataset is executed by using [Lexicon](https://github.com/yeetornghoo/Social
 ## References / Citation
 
 
-***
-
-# Data Analysis
-This section is to understand the data
-
-File: [Google Colab](https://colab.research.google.com/drive/16oRybSswzjDxl7ktpxam345BsjdJRaxU?usp=sharing)
-
-
-### surprise 
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/surprise_wordfreq.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/surprise_wordcloud.png)
-
-### anger
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/anger_wordfreq.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/anger_wordcloud.png)
-
-### sadness
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/sadness_wordfreq.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/sadness_wordcloud.png)
-
-### fear
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/fear_wordfreq.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/fear_wordcloud.png)
-
-### joy
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/joy_wordfreq.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/joy_wordcloud.png)
-
-### disgust
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/disgust_wordfreq.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/disgust_wordcloud.png)
 
 ***
 
