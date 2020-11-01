@@ -3,20 +3,17 @@ Dataset: https://data.world/crowdflower/sentiment-analysis-in-text \
 Dataset Size: 40,000 Records \
 Repository Folder: dataset/labeled/crownflower
 
-# Preliminary Check
-### Data Cleaning and NLP Tasks
-[Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
+# Generate Baseline Dataset
+### [Data Cleaning and NLP Tasks](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
 * Step 1: Translation (39,230 Records)
 * Step 2: Data Cleaning (39,230 Records) 
 * Step 3: Spelling Correction (39,230 Records) 
-
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/count.jpg)
-
 * Step 4: Rename the columns name to Plutchik's (39,230 Records) 
+* Step 5: Generate Final [Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/baseline-dataset.csv)
 
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/count_p.jpg)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/data_access/0_dataset_sentiment_count.png)
 
-# Preliminary Test 
+# Lexicon Test
 The dataset is executed by using [Lexicon](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon). Table below shows the comparison of the original mood and newly labeled mood.
 
 | Dataset | NRC| DepecheMood++ | Emo SenticMood |
