@@ -4,20 +4,17 @@ Dataset: https://aka.ms/emocontextdata  \
 Dataset Size: 30,160 Records \
 Repository Folder: dataset/labeled/SemEval2019_Task3
 
-# Preliminary Check
-### Data Cleaning and NLP Tasks
-Perform [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning) and check the class
+# Generate Baseline Dataset
+### [Data Cleaning and NLP Tasks](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
 * Step 1: Translation (30,013 Records)
 * Step 2: Data Cleaning (30,013 Records)
 * Step 3: Spelling Correction (30,013 Records)
+* Step 4: Rename the columns name to Plutchik's (15,151 Records) 
+* Step 5: Generate Final [Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/baseline-dataset.csv)
 
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/count.jpg)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/data_access/0_dataset_sentiment_count.png)
 
-* Step 4: Rename the columns name to Plutchik's (30,013 Records)
-
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/count_p.jpg)
-
-# Preliminary Test 
+# Lexicon Test
 The dataset is executed by using [Lexicon](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon). Table below shows the comparison of the original mood and newly labeled mood.
 
 | Dataset | NRC| DepecheMood++ | Emo SenticMood |
