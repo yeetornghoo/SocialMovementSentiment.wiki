@@ -12,7 +12,25 @@ Repository Folder: dataset/labeled/SemEval2018_Task1
 * Step 4: Rename the columns name to Plutchik's (7,020 Records) 
 * Step 5: Generate Final [Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/baseline-dataset.csv)
 
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/data_access/0_dataset_sentiment_count.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/baseline/0_dataset_sentiment_count.png)
+
+# Baseline Dataset Visualization
+
+## Verb
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/baseline/verb_surprise_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/baseline/verb_anger_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/baseline/verb_sadness_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/baseline/verb_fear_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/baseline/verb_joy_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/baseline/verb_disgust_word_viz.png)
+
+## Adjective
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/baseline/adj_surprise_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/baseline/adj_anger_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/baseline/adj_sadness_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/baseline/adj_fear_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/baseline/adj_joy_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/baseline/adj_disgust_word_viz.png)
 
 # Lexicon Test
 The dataset is executed by using [Lexicon](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Gain-Sentiment-Classification-By-Lexicon). Table below shows the comparison of the original mood and newly labeled mood.
