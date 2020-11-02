@@ -8,8 +8,6 @@ Repository Folder: dataset/labeled/smile_twitter
 * Step 1: Translation (2,807 Records)
 * Step 2: Data Cleaning (2,807 Records)
 * Step 3: Spelling Correction (2,807 Records)
-* Step 4: Generate Final [Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/baseline-dataset.csv) (1,215 Records)
-
 
 | Plutchik's | Dataset | Remark |
 | ------------- | ------------- | ------------- |
@@ -30,7 +28,7 @@ Repository Folder: dataset/labeled/smile_twitter
 | | 2 `sad/disgust` | ❌ Discard |
 | | 1 `sad/disgust/angry` | ❌ Discard |
 
-
+* Step 4: Generate Final [Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/baseline-dataset.csv) (1,215 Records)
 
 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/baseline/0_dataset_sentiment_count.png)
