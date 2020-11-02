@@ -53,5 +53,22 @@ Repository Folder: dataset/labeled/emotioncause
 #### EmoSenticNet
 ## References / Citation
 
+***
+
+# Baseline Model Experiment
+This section will use the ISEAR dataset to test on Machine Leaning algorithm
+
+## Experiment 01
+URL: [Google Colab 01](https://colab.research.google.com/drive/1XA53WQoAra-jRrqxlFmYc9nuY2cEgMQD?usp=sharing)
+
+| Experiment | Methods | Accuracy | F1 | Precision | Recall | CM |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 01 | 9:1, BOW, MultinomialNB | 0.74 | 0.62 | 0.69 | 0.63 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/bow_MultinomialNB_confusion_matrix.png) |
+| 01 | 9:1, BOW, SVN| 0.70 | 0.58 | 0.66 | 0.60 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/bow_SVN_confusion_matrix.png) |
+| 01 | 9:1, BOW, Linear | 0.92 | 0.92 | 0.93 | 0.91 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/bow_LinearSVC_confusion_matrix.png) |
+| 01 | 9:1, TD-IDF, MultinomialNB | 0.68 | 0.68 | 0.68 | 0.68 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/tdidf_MultinomialNB_confusion_matrix.png) |
+| 01 | 9:1, TD-IDF, SVN| 0.70 | 0.60 | 0.69 | 0.60 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/tdidf_SVN_confusion_matrix.png) |
+| 01 | 9:1, TD-IDF, Linear | 0.91 | 0.89 | 0.92 | 0.80 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/tdidf_LinearSVC_confusion_matrix.png) |
+
 
 
