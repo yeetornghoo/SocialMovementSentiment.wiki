@@ -8,8 +8,7 @@ Repository Folder: dataset/labeled/smile_twitter
 * Step 1: Translation (2,807 Records)
 * Step 2: Data Cleaning (2,807 Records)
 * Step 3: Spelling Correction (2,807 Records)
-* Step 4: Rename the columns name to Plutchik's
-* Step 5: Generate Final [Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/baseline-dataset.csv)
+* Step 4: Generate Final [Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/baseline-dataset.csv) (1,215 Records)
 
 
 | Plutchik's | Dataset | Remark |
