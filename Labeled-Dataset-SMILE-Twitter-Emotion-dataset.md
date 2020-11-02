@@ -44,6 +44,8 @@ Repository Folder: dataset/labeled/smile_twitter
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/baseline/verb_fear_word_viz.png)
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/baseline/verb_joy_word_viz.png)
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/baseline/verb_disgust_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/baseline/verb_trust_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/baseline/verb_anticipation_word_viz.png)
 
 ## Adjective
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/baseline/adj_surprise_word_viz.png)
@@ -52,5 +54,7 @@ Repository Folder: dataset/labeled/smile_twitter
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/baseline/adj_fear_word_viz.png)
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/baseline/adj_joy_word_viz.png)
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/baseline/adj_disgust_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/baseline/adj_trust_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/baseline/adj_anticipation_word_viz.png)
 
 # Lexicon Test
