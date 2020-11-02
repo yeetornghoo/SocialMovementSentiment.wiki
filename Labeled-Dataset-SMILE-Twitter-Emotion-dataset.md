@@ -12,9 +12,9 @@ Repository Folder: dataset/labeled/smile_twitter
 * ~~Step 5: Generate Final [Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/baseline-dataset.csv)~~
 
 
-| Plutchik's | Dataset |
+| Plutchik's | Dataset | Remark |
 | ------------- | ------------- | ------------- |
-| fear| - | Remark |
+| fear| - | - |
 | anger| 55 | ✔️ Accept |
 | sadness| 32 `sad` | ✔️ Rename the mood from `sad` to `sadness` Accept |
 | trust | - |  |
