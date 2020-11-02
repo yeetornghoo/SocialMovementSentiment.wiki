@@ -6,9 +6,24 @@ Repository Folder: dataset/labeled/ISEAR
 
 # Generate Baseline Dataset
 ### [Data Cleaning and NLP Tasks](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
-* Step 1: Translation (7,514 Records)
-* Step 2: Data Cleaning (7,514 Records)
-* Step 3: Spelling Correction (7,514 Records)
+* Step 1: Translation (26,050 Records)
+* Step 2: Data Cleaning (16,782 Records)
+* Step 3: Spelling Correction (16,782 Records)
+
+| Plutchik's | Dataset | Remark |
+| ------------- | ------------- | ------------- |
+| fear| 1076 | ✔️ Usable |
+| anger| 1079 | ✔️ Usable |
+| sadness| 1081 | ✔️ Usable |
+| trust | - | - |
+| joy | 1092 | ✔️ Usable |
+| surprise | - | - |
+| anticipation | - |  |
+| disgust | 1066 | ✔️ Usable |
+| | 1049 `guilt` | ❌  |
+| | 1 `guit` | |
+| | 1071 `shame` | |
+
 * Step 4: Rename the columns name to Plutchik's (5,393 Records) 
 * Step 5: Generate Final [Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/baseline-dataset.csv)
 
