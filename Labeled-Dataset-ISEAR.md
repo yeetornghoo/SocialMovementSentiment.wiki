@@ -24,7 +24,7 @@ Repository Folder: dataset/labeled/ISEAR
 | | 1 `guit` | |
 | | 1071 `shame` | |
 
-* Step 4: Rename the columns name to Plutchik's (5,393 Records) 
+* Step 4: Rename the columns name to Plutchik's (5,373 Records) 
 * Step 5: Generate Final [Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/baseline-dataset.csv)
 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/baseline/0_dataset_sentiment_count.png)
