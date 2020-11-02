@@ -6,10 +6,22 @@ Repository Folder: dataset/labeled/SemEval2018_Task1
 
 # Generate Baseline Dataset
 ### [Data Cleaning and NLP Tasks](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
-* Step 1: Translation (7,020 Records)
-* Step 2: Data Cleaning (7,020 Records) 
-* Step 3: Spelling Correction (7,020 Records) 
-* Step 4: Rename the columns name to Plutchik's (7,020 Records) 
+* Step 1: Translation (7,022 Records)
+* Step 2: Data Cleaning (7,022 Records) 
+* Step 3: Spelling Correction (7,022 Records) 
+
+| Plutchik's | Dataset | Remark |
+| ------------- | ------------- | ------------- |
+| fear| 2,233 | ✔️ Usable |
+| anger| 1,674 | ✔️ Usable |
+| sadness| 1,523 | ✔️ Usable |
+| trust | - | - |
+| joy | 1,592 | ✔️ Usable |
+| surprise | - | - |
+| anticipation | - |  |
+| disgust | - | - |
+
+* Step 4: Removed Tweet less than 2 words and removed not Plutchik's Standard Mood (7,022 Records)
 * Step 5: Generate Final [Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/baseline-dataset.csv)
 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/baseline/0_dataset_sentiment_count.png)
