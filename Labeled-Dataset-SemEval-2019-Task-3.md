@@ -9,10 +9,23 @@ Repository Folder: dataset/labeled/SemEval2019_Task3
 * Step 1: Translation (30,013 Records)
 * Step 2: Data Cleaning (30,013 Records)
 * Step 3: Spelling Correction (30,013 Records)
-* Step 4: Rename the columns name to Plutchik's (15,151 Records) 
-* Step 5: Generate Final [Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/baseline-dataset.csv)
+* Step 4: Generate Final [Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/baseline-dataset.csv) (1,151 Records)
+
+
+| Plutchik's | Dataset | Remark |
+| ------------- | ------------- | ------------- |
+| fear| - | - |
+| anger| 5,496 `angry` | ✔️ Usable |
+| sadness| 5,453 `sad` | ✔️ Usable  |
+| trust | - | |
+| joy | 4202 `happy` | ✔️ Usable  |
+| surprise | - | |
+| anticipation | - | |
+| disgust | - | |
+| | 14862 `others` | ❌ Discard |
 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/baseline/0_dataset_sentiment_count.png)
+
 
 # Baseline Dataset Visualization
 
