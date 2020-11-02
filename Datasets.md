@@ -17,27 +17,25 @@ Due to the project is to do opinionated word on mood and do not have much simila
 
 ## Labeled / Benchmark Datasets
 Following labeled datasets are examined (Please click on the link below to see the result). Table below shows the mapping for each of the datasets to Rebert Plutchik's Emotion Wheel Standard
+- [Crowdflower](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-CROWDFLOWER)
+- [Emotion Cause](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-Emotion-Cause)
 - [ISEAR (International Survey on Emotion Antecedents and Reactions)](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-ISEAR)
 - [SemEval 2018 - Task 1](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SemEval-2018-Task-1)
 - [SemEval 2019 - Task3](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SemEval-2019-Task-3)
-- [Crowdflower](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-CROWDFLOWER)
-- [Emotion Cause](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-Emomtion-Cause)
-- ~~[SmileTwitters](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SMILE-Twitter-Emotion-dataset)~~
+- [SmileTwitters](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SMILE-Twitter-Emotion-dataset)
 
-| Plutchik's | SemEval 2018 | SemEval 2019 | ISEAR | 🟢 Total | Flower | Smile |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| fear| 2,230 | - | 1,075 | 🟢 3,305 | 8,366 | - |
-| anger| 1,675 | 5,496 | 1,079 | 🟢 8,250 | 109 | 55 `angry` |
-| sadness| 1,523 | 5,453 | 1,082 | 🟢 8,058 | 5,112 | 32 `sad` |
-| trust | - | - | - | - | - | - |
-| joy | 1,592 | 4,202 `happy` | 1,091 | 🟢 6,885 | 5,089 | 1,089 `happy` |
-| surprise | - | - | - | - | 2,159 | 33 `surprise` |
-| anticipation | - | - | - | - | - | - |
-| disgust | - | - | 1,066 | 🟢 1,066 | 1,303 | 6 |
-| | | | 1,071 `shame` | | | |
-| | | | 1,050 `guilt` | | | |
-| | | 14,982 `others` | | | | |
-
+### Final Baseline Dataset
+[Latest Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/baseline-dataset.csv)
+| Plutchik's | SemEval 2018 | SemEval 2019 | ISEAR | Crowdflower | SmileTwitters |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| fear| 2,233 | - | 1,076 | 8,366 | - |
+| anger| 1,674 | 5,496 | 1,079 | 109 | 55 |
+| sadness| 1,523 | 5,453 | 1,081 | 5,112 | 32 |
+| trust | - | - | - | - | - |
+| joy | 1,592 | 4,202 | 1,092 | 5,089 | 1,089 |
+| surprise | - | - | - | 2,159 | 33 |
+| anticipation | - | - | - | - | - |
+| disgust | - | - | 1,066 | 1,303 | 6 |
 
 ## Raw / Unlabeled Datasets
 use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are those tweets (Experiment) labeled with mood by using 3 lexicon Libraries to compare the performance
