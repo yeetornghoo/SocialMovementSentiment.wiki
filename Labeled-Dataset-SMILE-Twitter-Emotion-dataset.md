@@ -11,6 +11,29 @@ Repository Folder: dataset/labeled/smile_twitter
 * ~~Step 4: Rename the columns name to Plutchik's (15,151 Records) ~~
 * ~~Step 5: Generate Final [Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/baseline-dataset.csv)~~
 
+
+| Plutchik's | Dataset |
+| ------------- | ------------- | ------------- |
+| fear| - | Remark |
+| anger| 55 | ✔️ Accept |
+| sadness| 32 `sad` | ✔️ Rename the mood from `sad` to `sadness` Accept |
+| trust | - |  |
+| joy | 1,089 `happy` | ✔️ Rename the mood from `happy` to `joy` Accept |
+| surprise | 33 | ✔️ Accept |
+| anticipation | - |  |
+| disgust | 6 | ✔️ Accept |
+| | 7 `disgust/angry` | ❌ Discard |
+| | 9 `happy/sad` | ❌ Discard |
+| | 11 `happy/surprise | ❌ Discard |
+| | 1,364 `nocode` | ❌ Discard |
+| | 173 `no-relevant` | ❌ Discard |
+| | 2 `sad/angry` | ❌ Discard |
+| | 2 `sad/disgust` | ❌ Discard |
+| | 1 `sad/disgust/angry` | ❌ Discard |
+
+
+
+
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/baseline/0_dataset_sentiment_count.png)
 
 # Baseline Dataset Visualization
