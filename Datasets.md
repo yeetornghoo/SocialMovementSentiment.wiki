@@ -26,16 +26,16 @@ Following labeled datasets are examined (Please click on the link below to see t
 
 ### Final Baseline Dataset
 [Latest Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/baseline-dataset.csv)
-| Plutchik's | SE 2018 | SE 2019 | ISEAR | 🟢 | ~~Crowdflower~~ | SmileTwitters | 🟢 |
+| Plutchik's | SE 2018 | SE 2019 | ISEAR | 🟢 | Emotion Cause | Smile Twitter | 🟢 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| fear| 2,233 | - | 1,076 | 3,309 | ~~8,366~~ | - | |
-| anger| 1,674 | 5,496 | 1,079 | 8,249 | ~~109~~ | 55 | |
-| sadness| 1,523 | 5,453 | 1,081 | 8,057 | ~~5,112~~ | 32 | |
-| trust | - | - | - | 0 | - | - | - |
-| joy | 1,592 | 4,202 | 1,092 | 6,886 | ~~5,089~~ | 1,089 | |
-| surprise | - | - | - | 0 | ~~2,159~~ | 33 | |
-| anticipation | - | - | - | 0 | - | - | - |
-| disgust | - | - | 1,066 | 1,066 | ~~1,303~~ | 6 | - |
+| fear| 2,233 | - | 1,076 | 3,309 | 144 | - | 0 |
+| anger| 1,674 | 5,496 | 1,079 | 8,249 | 199 | 55 | 0 |
+| sadness| 1,523 | 5,453 | 1,081 | 8,057 | 107 | 32 | 0 |
+| trust | - | - | - | 0 | - | - | 0 |
+| joy | 1,592 | 4,202 | 1,092 | 6,886 | 211 | 1,089 | 0 |
+| surprise | - | - | - | 0 | 53 | 33 | 0 |
+| anticipation | - | - | - | 0 | - | - | 0 |
+| disgust | - | - | 1,066 | 1,066 | 38 | 6 | 0 |
 
 ## Raw / Unlabeled Datasets
 use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are those tweets (Experiment) labeled with mood by using 3 lexicon Libraries to compare the performance
