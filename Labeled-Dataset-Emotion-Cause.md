@@ -8,8 +8,22 @@ Repository Folder: dataset/labeled/emotioncause
 * Step 1: Translation (820 Records)
 * Step 2: Data Cleaning (820 Records) 
 * Step 3: Spelling Correction (820 Records) 
-* Step 4: Rename the columns name to Plutchik's (820 Records) 
-* Step 5: Generate Final [Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/baseline-dataset.csv)
+* Step 4: Removed Tweet less than 2 words and removed not Plutchik's Standard Mood (753 Records)
+* Step 5: Generate Final [Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/baseline-dataset.csv) (753 Records) 
+
+| Plutchik's | Dataset | Remark |
+| ------------- | ------------- | ------------- |
+| fear | 144 | ✔️ Usable |
+| anger | 199 | ✔️ Usable |
+| sadness | 107 `sad` | ✔️ Usable |
+| trust | - | - |
+| joy | 211 `happy` | ✔️ Usable |
+| surprise | 53 | ✔️ Usable |
+| anticipation | - |  |
+| disgust | 38 | ✔️ Usable |
+| | 68 `shame` | ❌  |
+
+
 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/baseline/0_dataset_sentiment_count.png)
 
