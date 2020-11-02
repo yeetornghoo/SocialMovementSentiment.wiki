@@ -24,12 +24,16 @@ Data Cleaning is one of the important steps in NLP. It helps to make sure the ba
 * Spelling Correction by Self Manage [Dictionary](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/lib/manual_correction/correction.csv)
 * Spelling Correction by [https://www.tu-darmstadt.de/](https://www.informatik.tu-darmstadt.de/ukp/research_6/data/spelling_correction/spelling_difficulty_prediction_/index.en.jsp) and the source is [here](https://github.com/yeetornghoo/SocialMovementSentiment/tree/master/lib/efc_spelling/EFC)
 
-## Step 4: Standardize Mood
-* Rename the mood according to Plutchik's Standard
-
 📁 Saved outcome as **03-post-spelling-dataset.csv**
 
-<br /><br />
+## Step 4: Standardize Mood
+* Rename the mood according to Plutchik's Standard
+* Filter out tweets with less than 2 words
+
+📁 Saved outcome as **baseline-dataset.csv**
+
+
+
 
 ## Sample Dataset
 
