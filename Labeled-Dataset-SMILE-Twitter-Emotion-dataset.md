@@ -15,13 +15,13 @@ Repository Folder: dataset/labeled/smile_twitter
 | Plutchik's | Dataset | Remark |
 | ------------- | ------------- | ------------- |
 | fear| - | - |
-| anger| 55 | ✔️ Accept |
-| sadness| 32 `sad` | ✔️ Rename the mood from `sad` to `sadness` Accept |
+| anger| 55 | ✔️ Usable |
+| sadness| 32 `sad` | ✔️ Usable  |
 | trust | - |  |
-| joy | 1,089 `happy` | ✔️ Rename the mood from `happy` to `joy` Accept |
-| surprise | 33 | ✔️ Accept |
+| joy | 1,089 `happy` | ✔️ Usable  |
+| surprise | 33 | ✔️ Usable |
 | anticipation | - |  |
-| disgust | 6 | ✔️ Accept |
+| disgust | 6 | ✔️ Usable |
 | | 7 `disgust/angry` | ❌ Discard |
 | | 9 `happy/sad` | ❌ Discard |
 | | 11 `happy/surprise` | ❌ Discard |
