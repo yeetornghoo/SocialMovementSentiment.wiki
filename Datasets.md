@@ -26,7 +26,7 @@ Following labeled datasets are examined (Please click on the link below to see t
 
 ### Final Baseline Dataset
 [Latest Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/baseline-dataset.csv)
-| Plutchik's | SemEval 2018 | SemEval 2019 | ISEAR | 🟢 SUB TOTAL | Crowdflower | SmileTwitters | 🟢 GRAND TOTAL |
+| Plutchik's | SemEval 2018 | SemEval 2019 | ISEAR | 🟢 | Crowdflower | SmileTwitters | 🟢 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | fear| 2,233 | - | 1,076 | 3,309 | 8,366 | - | |
 | anger| 1,674 | 5,496 | 1,079 | 8,249 | 109 | 55 | |
