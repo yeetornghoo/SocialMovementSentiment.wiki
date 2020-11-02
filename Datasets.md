@@ -26,16 +26,16 @@ Following labeled datasets are examined (Please click on the link below to see t
 
 ### Final Baseline Dataset
 [Latest Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/baseline-dataset.csv)
-| Plutchik's | SemEval 2018 | SemEval 2019 | ISEAR | Crowdflower | SmileTwitters | Total |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| fear| 2,233 | - | 1,076 | 8,366 | - | |
-| anger| 1,674 | 5,496 | 1,079 | 109 | 55 | |
-| sadness| 1,523 | 5,453 | 1,081 | 5,112 | 32 | |
-| trust | - | - | - | - | - | |
-| joy | 1,592 | 4,202 | 1,092 | 5,089 | 1,089 | |
-| surprise | - | - | - | 2,159 | 33 | |
-| anticipation | - | - | - | - | - | |
-| disgust | - | - | 1,066 | 1,303 | 6 | |
+| Plutchik's | SemEval 2018 | SemEval 2019 | ISEAR | 🟢 SUB TOTAL | Crowdflower | SmileTwitters | 🟢 GRAND TOTAL |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| fear| 2,233 | - | 1,076 | 3,309 | 8,366 | - | |
+| anger| 1,674 | 5,496 | 1,079 | 8,249 | 109 | 55 | |
+| sadness| 1,523 | 5,453 | 1,081 | 8,057 | 5,112 | 32 | |
+| trust | - | - | - | 0 | - | - | - |
+| joy | 1,592 | 4,202 | 1,092 | 6,886 | 5,089 | 1,089 | |
+| surprise | - | - | - | 0 | 2,159 | 33 | |
+| anticipation | - | - | - | 0 | - | - | - |
+| disgust | - | - | 1,066 | 1,066 | 1,303 | 6 | - |
 
 ## Raw / Unlabeled Datasets
 use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are those tweets (Experiment) labeled with mood by using 3 lexicon Libraries to compare the performance
@@ -49,13 +49,6 @@ use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are 
 #### Other Activities
 - [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
 - Experiment on Tweets data above with 3 Lexicon Libraries. [Ref](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Grained-Sentiment-Classification-By-Lexicon)
-
-#### ❓ Questions
-- It is okay to combined and ignored some mood we don't need or part of Plutchik's
-- Seem like NRC has better result, and some papers also mentioned that. it is okay to use NRC?
-
-
-
 
 
 
