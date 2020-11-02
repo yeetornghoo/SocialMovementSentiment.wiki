@@ -56,3 +56,20 @@ Repository Folder: dataset/labeled/smile_twitter
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/baseline/adj_anticipation_word_viz.png)
 
 # Lexicon Test
+
+***
+
+# Baseline Model Experiment
+This section will use the ISEAR dataset to test on Machine Leaning algorithm
+
+## Experiment 01
+URL: [Google Colab 01](https://colab.research.google.com/drive/11DMxaGpHWVbKwJp6WIYQV1drXX02hceX?usp=sharing)
+
+| Experiment | Methods | Accuracy | F1 | Precision | Recall | CM |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 01 | 9:1, BOW, MultinomialNB | 0.91 | 0.32 | 0.38 | 0.30 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/bow_MultinomialNB_confusion_matrix.png) |
+| 01 | 9:1, BOW, SVN| 0.89 | 0.25 | 0.38 | 0.23 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/bow_SVN_confusion_matrix.png) |
+| 01 | 9:1, BOW, Linear | 0.92 | 0.43 | 0.58 | 0.37 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/bow_LinearSVC_confusion_matrix.png) |
+| 01 | 9:1, TD-IDF, MultinomialNB | 0.89 | 0.19 | 0.18 | 0.20 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/tdidf_MultinomialNB_confusion_matrix.png) |
+| 01 | 9:1, TD-IDF, SVN| 0.89 | 0.25 | 0.38 | 0.23 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/tdidf_SVN_confusion_matrix.png) |
+| 01 | 9:1, TD-IDF, Linear | 0.93 | 0.45 | 0.58 | 0.40 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/tdidf_LinearSVC_confusion_matrix.png) |
