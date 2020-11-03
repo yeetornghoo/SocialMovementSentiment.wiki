@@ -76,12 +76,10 @@ This section will use the ISEAR dataset to test on Machine Leaning algorithm
 
 | Methods | Accuracy | F1 | Precision | Recall | CM |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 01 | 9:1, BOW, MultinomialNB | 0.47 | 0.24 | 0.33 | 0.26 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/bow_MultinomialNB_confusion_matrix.png) |
-| 01 | 9:1, BOW, SVN| 0.43 | 0.28 | 0.39 | 0.28 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/bow_SVN_confusion_matrix.png) |
-| 01 | 9:1, BOW, Linear | 0.45 | 0.32 | 0.33 | 0.31 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/bow_LinearSVC_confusion_matrix.png) |
-| 01 | 9:1, TD-IDF, MultinomialNB | 0.44 | 0.17 | 0.23 | 0.21 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/tdidf_MultinomialNB_confusion_matrix.png) |
-| 01 | 9:1, TD-IDF, SVN| 0.46 | 0.30 | 0.41 | 0.29 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/tdidf_SVN_confusion_matrix.png) |
-| 01 | 9:1, TD-IDF, Linear | 0.47 | 0.32 | 0.35 | 0.31 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/tdidf_LinearSVC_confusion_matrix.png) |
-| | | | | | | |
-| | | | | | | |
+| MultinomialNB with BOW |  0.5583 |  0.3227 |  0.5742 |  0.3214 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/validation/0_preliminary/bow_multinomialnb_confusion_matrix.png) |
+| SVN with BOW |  0.6459 |  0.4574 |  0.6265 |  0.4355 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/validation/0_preliminary/bow_svn_confusion_matrix.png) |
+| LinearSVC with BOW |  0.685 |  0.6549 |  0.6901 |  0.6291 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/validation/0_preliminary/bow_linearsvc_confusion_matrix.png) |
+| MultinomialNB with TF-IDF |  0.4563 |  0.1912 |  0.5096 |  0.2251 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/validation/0_preliminary/tf-idf_multinomialnb_confusion_matrix.png) |
+| SVN with TF-IDF |  0.6956 |  0.5238 |  0.6667 |  0.4872 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/validation/0_preliminary/tf-idf_svn_confusion_matrix.png) |
+| LinearSVC with TF-IDF |  0.6846 |  0.6528 |  0.7429 |  0.6041 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/validation/0_preliminary/tf-idf_linearsvc_confusion_matrix.png) |
 
