@@ -87,8 +87,8 @@ This section will use the ISEAR dataset to test on Machine Leaning algorithm
 ## Experiment 01
 URL: [Google Colab 01](https://colab.research.google.com/drive/1RXcPjj5fpRfWgcI_hSvgz9JezMNEYiko?usp=sharing)
 
-| Experiment | Methods | Accuracy | F1 | Precision | Recall | CM |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Methods | Accuracy | F1 | Precision | Recall | CM |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | MultinomialNB with BOW |  0.8558 |  0.8544 |  0.8637 |  0.8501 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/validation/0_preliminary/bow_multinomialnb_confusion_matrix.png) |
 | SVN with BOW |  0.8957 |  0.8954 |  0.8972 |  0.894 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/validation/0_preliminary/bow_svn_confusion_matrix.png) |
 | LinearSVC with BOW |  0.9112 |  0.9109 |  0.9114 |  0.9104 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/validation/0_preliminary/bow_linearsvc_confusion_matrix.png) |
