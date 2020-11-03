@@ -63,7 +63,6 @@ Repository Folder: dataset/labeled/smile_twitter
 This section will use the ISEAR dataset to test on Machine Leaning algorithm
 
 ## Experiment 01
-URL: [Google Colab 01](https://colab.research.google.com/drive/11DMxaGpHWVbKwJp6WIYQV1drXX02hceX?usp=sharing)
 
 | Methods | Accuracy | F1 | Precision | Recall | CM |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
