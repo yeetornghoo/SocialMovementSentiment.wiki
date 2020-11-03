@@ -73,10 +73,9 @@ The dataset is executed by using [Lexicon](https://github.com/yeetornghoo/Social
 This section will use the ISEAR dataset to test on Machine Leaning algorithm
 
 ## Experiment 01
-URL: [Google Colab 01](https://colab.research.google.com/drive/1jrXTKiU_7zgHq2qqQlOIpiAzroq2OIrh?usp=sharing)
 
-| Experiment | Methods | Accuracy | F1 | Precision | Recall | CM |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Methods | Accuracy | F1 | Precision | Recall | CM |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 01 | 9:1, BOW, MultinomialNB | 0.47 | 0.24 | 0.33 | 0.26 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/bow_MultinomialNB_confusion_matrix.png) |
 | 01 | 9:1, BOW, SVN| 0.43 | 0.28 | 0.39 | 0.28 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/bow_SVN_confusion_matrix.png) |
 | 01 | 9:1, BOW, Linear | 0.45 | 0.32 | 0.33 | 0.31 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/crownflower/img/bow_LinearSVC_confusion_matrix.png) |
