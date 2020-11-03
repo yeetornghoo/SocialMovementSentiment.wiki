@@ -48,5 +48,17 @@ The dataset is classified by the NRC Lexicon Libraries. Below are the several me
 #### Density Plot - Split by Mood & Focus On Social Movement Date (25 May 2020 - 05 June 2020)
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/individual/nrc/kdeplot/score_kdeplot_by_day_facetgrid.png)
 
+
+## Sentiment Score Distribution
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/fear_bell_curve.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/anger_bell_curve.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/sadness_bell_curve.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/trust_bell_curve.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/joy_bell_curve.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/surprise_bell_curve.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/anticipation_bell_curve.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/disgust_bell_curve.png)
+
+
 # Prepare Baseline Dataset
 
