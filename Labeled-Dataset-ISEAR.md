@@ -104,10 +104,9 @@ From the image below, you can see the `joy` and `trust` has relatively high scor
 This section will use the ISEAR dataset to test on Machine Leaning algorithm
 
 ## Experiment 01
-URL: [Google Colab 01](https://colab.research.google.com/drive/1naPLFqVBpRgNq3Nkkuy3nLbiObXXNvfZ?usp=sharing)
 
-| Experiment | Methods | Accuracy | F1 | Precision | Recall | CM |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Methods | Accuracy | F1 | Precision | Recall | CM |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | MultinomialNB with BOW |  0.756 |  0.7578 |  0.771 |  0.7557 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/validation/0_preliminary/bow_multinomialnb_confusion_matrix.png) |
 | SVN with BOW |  0.7258 |  0.7267 |  0.7313 |  0.7256 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/validation/0_preliminary/bow_svn_confusion_matrix.png) |
 | LinearSVC with BOW |  0.8137 |  0.8133 |  0.8135 |  0.8135 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/validation/0_preliminary/bow_linearsvc_confusion_matrix.png) |
