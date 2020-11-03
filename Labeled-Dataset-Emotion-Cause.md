@@ -44,15 +44,6 @@ Repository Folder: dataset/labeled/emotioncause
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/baseline/adj_joy_word_viz.png)
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/baseline/adj_disgust_word_viz.png)
 
-
-
-# Lexicon Test
-### Accuracy Check
-#### NRC
-#### DepecheMood++
-#### EmoSenticNet
-## References / Citation
-
 ***
 
 # Baseline Model Experiment
