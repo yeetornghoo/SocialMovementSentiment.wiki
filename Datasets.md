@@ -32,10 +32,10 @@ Following labeled datasets are examined (Please click on the link below to see t
 | anger| 1,674 | 5,496 | 1,079 | 8,249 | 199 | ~~105~~ | 0 |
 | sadness| 1,523 | 5,453 | 1,081 | 8,057 | 107 | ~~5,038~~ | 0 |
 | trust | - | - | - | 0 | - | - | 0 |
-| joy | 1,592 | 4,202 | 1,092 | 6,886 | 211 | ~~4,976~~ | 0 |
-| surprise | - | - | - | 0 | 53 | ~2,115~ | 0 |
+| joy | 1,592 | 4,202 | 1,092 | 6,886 | 211 | 4,976 | 0 |
+| surprise | - | - | - | 0 | 53 | 2,115 | 0 |
 | anticipation | - | - | - | 0 | - | - | 0 |
-| disgust | - | - | 1,066 | 1,066 | 38 | ~~1,284~~ | 0 |
+| disgust | - | - | 1,066 | 1,066 | 38 | 1,284 | 0 |
 
 ## Raw / Unlabeled Datasets
 use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are those tweets (Experiment) labeled with mood by using 3 lexicon Libraries to compare the performance
