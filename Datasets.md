@@ -17,7 +17,7 @@ Due to the project is to do opinionated word on mood and do not have much simila
 
 ## Labeled / Benchmark Datasets
 Following labeled datasets are examined (Please click on the link below to see the result). Table below shows the mapping for each of the datasets to Rebert Plutchik's Emotion Wheel Standard
-- ~~[Crowdflower](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-CROWDFLOWER)~~: 🤦‍♂️ The data quality is bad
+- [Crowdflower](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-CROWDFLOWER)
 - [Emotion Cause](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-Emotion-Cause)
 - [ISEAR (International Survey on Emotion Antecedents and Reactions)](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-ISEAR)
 - [SemEval 2018 - Task 1](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SemEval-2018-Task-1)
@@ -26,16 +26,16 @@ Following labeled datasets are examined (Please click on the link below to see t
 
 ### Final Baseline Dataset
 [Latest Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/baseline-dataset.csv)
-| Plutchik's | SE 2018 | SE 2019 | ISEAR | 🟢 | Emotion Cause | - | 🟢 |
+| Plutchik's | SE 2018 | SE 2019 | ISEAR | 🟢 | Emotion Cause | Crowd Flower | 🟢 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| fear| 2,233 | - | 1,076 | 3,309 | 144 | - | 0 |
-| anger| 1,674 | 5,496 | 1,079 | 8,249 | 199 | - | 0 |
-| sadness| 1,523 | 5,453 | 1,081 | 8,057 | 107 | - | 0 |
+| fear| 2,233 | - | 1,076 | 3,309 | 144 | 8,243 | 0 |
+| anger| 1,674 | 5,496 | 1,079 | 8,249 | 199 | ~~105~~ | 0 |
+| sadness| 1,523 | 5,453 | 1,081 | 8,057 | 107 | ~~5,038~~ | 0 |
 | trust | - | - | - | 0 | - | - | 0 |
-| joy | 1,592 | 4,202 | 1,092 | 6,886 | 211 | - | 0 |
-| surprise | - | - | - | 0 | 53 | - | 0 |
+| joy | 1,592 | 4,202 | 1,092 | 6,886 | 211 | ~~4,976~~ | 0 |
+| surprise | - | - | - | 0 | 53 | ~2,115~ | 0 |
 | anticipation | - | - | - | 0 | - | - | 0 |
-| disgust | - | - | 1,066 | 1,066 | 38 | - | 0 |
+| disgust | - | - | 1,066 | 1,066 | 38 | ~~1,284~~ | 0 |
 
 ## Raw / Unlabeled Datasets
 use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are those tweets (Experiment) labeled with mood by using 3 lexicon Libraries to compare the performance
