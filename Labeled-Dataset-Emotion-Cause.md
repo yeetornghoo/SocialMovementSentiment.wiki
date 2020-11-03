@@ -63,12 +63,13 @@ URL: [Google Colab 01](https://colab.research.google.com/drive/1XA53WQoAra-jRrqx
 
 | Experiment | Methods | Accuracy | F1 | Precision | Recall | CM |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 01 | 9:1, BOW, MultinomialNB | 0.74 | 0.62 | 0.69 | 0.63 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/bow_MultinomialNB_confusion_matrix.png) |
-| 01 | 9:1, BOW, SVN| 0.70 | 0.58 | 0.66 | 0.60 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/bow_SVN_confusion_matrix.png) |
-| 01 | 9:1, BOW, Linear | 0.92 | 0.92 | 0.93 | 0.91 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/bow_LinearSVC_confusion_matrix.png) |
-| 01 | 9:1, TD-IDF, MultinomialNB | 0.68 | 0.68 | 0.68 | 0.68 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/tdidf_MultinomialNB_confusion_matrix.png) |
-| 01 | 9:1, TD-IDF, SVN| 0.70 | 0.60 | 0.69 | 0.60 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/tdidf_SVN_confusion_matrix.png) |
-| 01 | 9:1, TD-IDF, Linear | 0.91 | 0.89 | 0.92 | 0.80 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/tdidf_LinearSVC_confusion_matrix.png) |
+| MultinomialNB with BOW |  0.8112 |  0.8007 |  0.8967 |  0.752 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/validation/0_preliminary/bow_multinomialnb_confusion_matrix.png) |
+| SVN with BOW |  0.7487 |  0.7669 |  0.8691 |  0.7261 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/validation/0_preliminary/bow_svn_confusion_matrix.png) |
+| LinearSVC with BOW |  0.9269 |  0.9262 |  0.9419 |  0.9138 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/validation/0_preliminary/bow_linearsvc_confusion_matrix.png) |
+| MultinomialNB with TF-IDF |  0.6423 |  0.4617 |  0.7142 |  0.4538 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/validation/0_preliminary/tf-idf_multinomialnb_confusion_matrix.png) |
+| SVN with TF-IDF |  0.7766 |  0.7917 |  0.9058 |  0.7456 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/validation/0_preliminary/tf-idf_svn_confusion_matrix.png) |
+| LinearSVC with TF-IDF |  0.9136 |  0.9105 |  0.9359 |  0.8933 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/validation/0_preliminary/tf-idf_linearsvc_confusion_matrix.png) |
+
 
 
 
