@@ -65,11 +65,11 @@ This section will use the ISEAR dataset to test on Machine Leaning algorithm
 ## Experiment 01
 URL: [Google Colab 01](https://colab.research.google.com/drive/11DMxaGpHWVbKwJp6WIYQV1drXX02hceX?usp=sharing)
 
-| Experiment | Methods | Accuracy | F1 | Precision | Recall | CM |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 01 | 9:1, BOW, MultinomialNB | 0.91 | 0.32 | 0.38 | 0.30 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/bow_MultinomialNB_confusion_matrix.png) |
-| 01 | 9:1, BOW, SVN| 0.89 | 0.25 | 0.38 | 0.23 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/bow_SVN_confusion_matrix.png) |
-| 01 | 9:1, BOW, Linear | 0.92 | 0.43 | 0.58 | 0.37 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/bow_LinearSVC_confusion_matrix.png) |
-| 01 | 9:1, TD-IDF, MultinomialNB | 0.89 | 0.19 | 0.18 | 0.20 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/tdidf_MultinomialNB_confusion_matrix.png) |
-| 01 | 9:1, TD-IDF, SVN| 0.89 | 0.25 | 0.38 | 0.23 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/tdidf_SVN_confusion_matrix.png) |
-| 01 | 9:1, TD-IDF, Linear | 0.93 | 0.45 | 0.58 | 0.40 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/tdidf_LinearSVC_confusion_matrix.png) |
+| Methods | Accuracy | F1 | Precision | Recall | CM |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| MultinomialNB with BOW |  0.9202 |  0.4344 |  0.9685 |  0.3574 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/validation/0_preliminary/bow_multinomialnb_confusion_matrix.png) |
+| SVN with BOW |  0.9095 |  0.2954 |  0.7817 |  0.2632 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/validation/0_preliminary/bow_svn_confusion_matrix.png) |
+| LinearSVC with BOW |  0.9514 |  0.7311 |  0.9842 |  0.6087 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/validation/0_preliminary/bow_linearsvc_confusion_matrix.png) |
+| MultinomialNB with TF-IDF |  0.8963 |  0.1891 |  0.1793 |  0.2 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/validation/0_preliminary/tf-idf_multinomialnb_confusion_matrix.png) |
+| SVN with TF-IDF |  0.9062 |  0.2617 |  0.381 |  0.2436 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/validation/0_preliminary/tf-idf_svn_confusion_matrix.png) |
+| LinearSVC with TF-IDF |  0.9481 |  0.7207 |  0.9891 |  0.5941 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/smile_twitter/img/validation/0_preliminary/tf-idf_linearsvc_confusion_matrix.png) |
