@@ -85,8 +85,9 @@ The dataset is executed by using [Lexicon](https://github.com/yeetornghoo/Social
 This section will use the ISEAR dataset to test on Machine Leaning algorithm
 
 ## Experiment 01
-URL: [Google Colab 01](https://colab.research.google.com/drive/1RXcPjj5fpRfWgcI_hSvgz9JezMNEYiko?usp=sharing)
 
+| Methods | Accuracy | F1 | Precision | Recall | CM |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Methods | Accuracy | F1 | Precision | Recall | CM |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | MultinomialNB with BOW |  0.8558 |  0.8544 |  0.8637 |  0.8501 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2019_Task3/img/validation/0_preliminary/bow_multinomialnb_confusion_matrix.png) |
