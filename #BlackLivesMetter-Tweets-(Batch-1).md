@@ -50,13 +50,21 @@ The dataset is classified by the NRC Lexicon Libraries. Below are the several me
 
 
 ## Sentiment Score Distribution
+#### Fear
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/fear_bell_curve.png)
+#### Anger
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/anger_bell_curve.png)
+#### Sadness
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/sadness_bell_curve.png)
+#### Trust
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/trust_bell_curve.png)
+#### Joy
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/joy_bell_curve.png)
+#### Surprise
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/surprise_bell_curve.png)
+#### Anticipation
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/anticipation_bell_curve.png)
+#### Disgust
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/disgust_bell_curve.png)
 
 
