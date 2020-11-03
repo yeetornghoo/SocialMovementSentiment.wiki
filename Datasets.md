@@ -28,14 +28,14 @@ Following labeled datasets are examined (Please click on the link below to see t
 [Latest Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/baseline-dataset.csv)
 | Plutchik's | SE 2018 | SE 2019 | ISEAR | 🟢 | Emotion Cause | Crowd Flower | 🟢 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| fear| 2,233 | - | 1,076 | 3,309 | 144 | 8,243 | 0 |
-| anger| 1,674 | 5,496 | 1,079 | 8,249 | 199 | ~~105~~ | 0 |
-| sadness| 1,523 | 5,453 | 1,081 | 8,057 | 107 | ~~5,038~~ | 0 |
+| fear| 2,233 | - | 1,076 | 3,309 | 144 | 8,243 | 11,696 |
+| anger| 1,674 | 5,496 | 1,079 | 8,249 | 199 | ~~105~~ | 8,448 |
+| sadness| 1,523 | 5,453 | 1,081 | 8,057 | 107 | ~~5,038~~ | 8,164 |
 | trust | - | - | - | 0 | - | - | 0 |
-| joy | 1,592 | 4,202 | 1,092 | 6,886 | 211 | 4,976 | 0 |
-| surprise | - | - | - | 0 | 53 | 2,115 | 0 |
+| joy | 1,592 | 4,202 | 1,092 | 6,886 | 211 | 4,976 | 12,073 |
+| surprise | - | - | - | 0 | 53 | 2,115 | 2,168 |
 | anticipation | - | - | - | 0 | - | - | 0 |
-| disgust | - | - | 1,066 | 1,066 | 38 | 1,284 | 0 |
+| disgust | - | - | 1,066 | 1,066 | 38 | 1,284 | 2,388 |
 
 ## Raw / Unlabeled Datasets
 use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are those tweets (Experiment) labeled with mood by using 3 lexicon Libraries to compare the performance
