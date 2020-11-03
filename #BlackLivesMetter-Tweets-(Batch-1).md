@@ -39,9 +39,14 @@ The dataset is classified by the NRC Lexicon Libraries. Below are the several me
 #### Line Plot (Log) - Focus On Social Movement Date (25 May 2020 - 05 June 2020)
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/individual/nrc/lineplot/score_lineplot_by_day_by_period_log.png)
 
-#### Line Plot - Split by Mood
+#### Line Plot - Split by Mood & Focus On Social Movement Date (25 May 2020 - 05 June 2020)
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/individual/nrc/lineplot/score_lineplot_by_day_by_period_facetgrid.png)
 
+#### Density Plot - Focus On Social Movement Date (25 May 2020 - 05 June 2020)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/individual/nrc/kdeplot/score_kdeplot_by_day.png)
+
+#### Density Plot - Split by Mood & Focus On Social Movement Date (25 May 2020 - 05 June 2020)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/blm_minesota/img/individual/nrc/kdeplot/score_kdeplot_by_day_facetgrid.png)
 
 
 # More Visualization
