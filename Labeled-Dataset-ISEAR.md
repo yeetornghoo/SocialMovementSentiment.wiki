@@ -108,13 +108,12 @@ URL: [Google Colab 01](https://colab.research.google.com/drive/1naPLFqVBpRgNq3Nk
 
 | Experiment | Methods | Accuracy | F1 | Precision | Recall | CM |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 01 | 9:1, BOW, MultinomialNB | 0.68 | 0.68 | 0.68 | 0.68 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bow_MultinomialNB_confusion_matrix.png) |
-| 01 | 9:1, BOW, SVN| 0.63 | 0.63 | 0.64 | 0.63 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bow_SVN_confusion_matrix.png) |
-| 01 | 9:1, BOW, Linear | 0.66 | 0.65 | 0.65 | 0.66 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/bow_LinearSVC_confusion_matrix.png) |
-| 01 | 9:1, TD-IDF, MultinomialNB | 0.68 | 0.68 | 0.68 | 0.68 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/tdidf_MultinomialNB_confusion_matrix.png) |
-| 01 | 9:1, TD-IDF, SVN| 0.72 | 0.72 | 0.73 | 0.72 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/tdidf_SVN_confusion_matrix.png) |
-| 01 | 9:1, TD-IDF, Linear | 0.69 | 0.69 | 0.69 | 0.69 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/tdidf_LinearSVC_confusion_matrix.png) |
-| | | | | | | |
-| | | | | | | |
+| MultinomialNB with BOW |  0.756 |  0.7578 |  0.771 |  0.7557 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/validation/0_preliminary/bow_multinomialnb_confusion_matrix.png) |
+| SVN with BOW |  0.7258 |  0.7267 |  0.7313 |  0.7256 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/validation/0_preliminary/bow_svn_confusion_matrix.png) |
+| LinearSVC with BOW |  0.8137 |  0.8133 |  0.8135 |  0.8135 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/validation/0_preliminary/bow_linearsvc_confusion_matrix.png) |
+| MultinomialNB with TF-IDF |  0.7653 |  0.766 |  0.7801 |  0.765 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/validation/0_preliminary/tf-idf_multinomialnb_confusion_matrix.png) |
+| SVN with TF-IDF |  0.8157 |  0.817 |  0.8213 |  0.8157 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/validation/0_preliminary/tf-idf_svn_confusion_matrix.png) |
+| LinearSVC with TF-IDF |  0.8245 |  0.8244 |  0.8246 |  0.8243 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/validation/0_preliminary/tf-idf_linearsvc_confusion_matrix.png) |
+
 
 
