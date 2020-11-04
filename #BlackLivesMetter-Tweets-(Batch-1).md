@@ -67,6 +67,31 @@ The dataset is classified by the NRC Lexicon Libraries. Below are the several me
 #### Disgust
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/disgust_bell_curve.png)
 
-
+## Word Distribution
+#### Fear
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/adj_fear_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/verb_fear_word_viz.png)
+#### Anger
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/adj_anger_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/verb_anger_word_viz.png)
+#### Sadness
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/adj_sadness_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/verb_sadness_word_viz.png)
+#### Trust
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/adj_trust_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/verb_trust_word_viz.png)
+#### Joy
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/adj_joy_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/verb_joy_word_viz.png)
+#### Surprise
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/adj_surprise_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/verb_surprise_word_viz.png)
+#### Anticipation
+![](https://github.com/yeetorngho
+o/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/adj_anticipation_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/verb_anticipation_word_viz.png)
+#### Disgust
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/adj_disgust_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/verb_disgust_word_viz.png)
 # Prepare Baseline Dataset
 
