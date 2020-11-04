@@ -22,67 +22,67 @@ The dataset is classified by the NRC Lexicon Libraries. Below are the several me
 ## Assess the NRC labeled Sentiment
 
 #### Line Plot - Full Dataset Date Range
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/individual/nrc/lineplot/score_lineplot_by_day_with_intensity_linear.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/individual/nrc/lineplot/score_lineplot_by_day_with_intensity_linear.png)
 
 #### Line Plot - Focus On Social Movement Date (25 May 2020 - 05 June 2020)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/individual/nrc/lineplot/score_lineplot_by_day_by_period_linear.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/individual/nrc/lineplot/score_lineplot_by_day_by_period_linear.png)
 
 #### Line Plot (Log) - Focus On Social Movement Date (25 May 2020 - 05 June 2020)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/individual/nrc/lineplot/score_lineplot_by_day_by_period_log.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/individual/nrc/lineplot/score_lineplot_by_day_by_period_log.png)
 
 #### Line Plot - Split by Mood & Focus On Social Movement Date (25 May 2020 - 05 June 2020)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/individual/nrc/lineplot/score_lineplot_by_day_by_period_facetgrid.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/individual/nrc/lineplot/score_lineplot_by_day_by_period_facetgrid.png)
 
 #### Density Plot - Focus On Social Movement Date (25 May 2020 - 05 June 2020)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/individual/nrc/kdeplot/score_kdeplot_by_day.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/individual/nrc/kdeplot/score_kdeplot_by_day.png)
 
 #### Density Plot - Split by Mood & Focus On Social Movement Date (25 May 2020 - 05 June 2020)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/individual/nrc/kdeplot/score_kdeplot_by_day_facetgrid.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/individual/nrc/kdeplot/score_kdeplot_by_day_facetgrid.png)
 
 
 ## Sentiment Score Distribution
 #### Fear
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/fear_bell_curve.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/fear_bell_curve.png)
 #### Anger
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/anger_bell_curve.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/anger_bell_curve.png)
 #### Sadness
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/sadness_bell_curve.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/sadness_bell_curve.png)
 #### Trust
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/trust_bell_curve.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/trust_bell_curve.png)
 #### Joy
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/joy_bell_curve.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/joy_bell_curve.png)
 #### Surprise
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/surprise_bell_curve.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/surprise_bell_curve.png)
 #### Anticipation
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/anticipation_bell_curve.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/anticipation_bell_curve.png)
 #### Disgust
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/disgust_bell_curve.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/disgust_bell_curve.png)
 
 ## Word Distribution
 #### Fear
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/adj_fear_word_viz.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/verb_fear_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/adj_fear_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/verb_fear_word_viz.png)
 #### Anger
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/adj_anger_word_viz.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/verb_anger_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/adj_anger_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/verb_anger_word_viz.png)
 #### Sadness
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/adj_sadness_word_viz.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/verb_sadness_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/adj_sadness_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/verb_sadness_word_viz.png)
 #### Trust
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/adj_trust_word_viz.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/verb_trust_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/adj_trust_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/verb_trust_word_viz.png)
 #### Joy
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/adj_joy_word_viz.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/verb_joy_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/adj_joy_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/verb_joy_word_viz.png)
 #### Surprise
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/adj_surprise_word_viz.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/verb_surprise_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/adj_surprise_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/verb_surprise_word_viz.png)
 #### Anticipation
 ![](https://github.com/yeetorngho
-o/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/adj_anticipation_word_viz.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/verb_anticipation_word_viz.png)
+o/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/adj_anticipation_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/verb_anticipation_word_viz.png)
 #### Disgust
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/adj_disgust_word_viz.png)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/verb_disgust_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/adj_disgust_word_viz.png)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/verb_disgust_word_viz.png)
 
 # Prepare Baseline Dataset
