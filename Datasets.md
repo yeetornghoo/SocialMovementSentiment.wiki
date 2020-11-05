@@ -103,3 +103,14 @@ Following dataset will be added to training the model one by one.
 - [Crowdflower](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-CROWDFLOWER)
 - [SemEval 2018 - Task 1](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SemEval-2018-Task-1)
 - [SemEval 2019 - Task3](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SemEval-2019-Task-3)
+
+| Plutchik's | Labeled Dataset | Unlabeled Dataset | 🟢 Total |
+| ------------- | ------------- | ------------- | ------------- |
+| fear| 11,696 | | |
+| anger| 8,448 | | |
+| sadness| 8,164 | | |
+| trust | 0 | | |
+| joy | 12,073 | | |
+| surprise | 2,168 | | |
+| anticipation | 0 | | |
+| disgust | 2,388 | | |
