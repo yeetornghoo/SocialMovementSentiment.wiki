@@ -96,3 +96,4 @@ o/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseli
 
 # Prepare Baseline Dataset
 
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/img/baseline/0_dataset_sentiment_count.png)
