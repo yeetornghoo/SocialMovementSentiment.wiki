@@ -24,7 +24,7 @@ Following labeled datasets are examined (Please click on the link below to see t
 - [SemEval 2019 - Task3](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SemEval-2019-Task-3)
 - ~~[SmileTwitters](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SMILE-Twitter-Emotion-dataset)~~: 🤦‍♂️ The data quality is bad
 
-### Final Baseline Dataset
+### Labeled Combined Baseline Dataset
 [Latest Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/baseline-dataset.csv)
 | Plutchik's | SE 2018 | SE 2019 | ISEAR | 🟢 | Emotion Cause | Crowd Flower | 🟢 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -37,11 +37,23 @@ Following labeled datasets are examined (Please click on the link below to see t
 | anticipation | - | - | - | 0 | - | - | 0 |
 | disgust | - | - | 1,066 | 1,066 | 38 | 1,284 | 2,388 |
 
-## Raw / Unlabeled Datasets
+## Unlabeled / Raw Datasets
 use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are those tweets (Experiment) labeled with mood by using 3 lexicon Libraries to compare the performance
 - [#BlackLivesMetter Minnesota](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-1))
 - [#BlackLivesMetter Washington D.C](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-2))
 
+### Unlabeled Combined Baseline Dataset
+[Latest Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/baseline-dataset.csv)
+| Plutchik's | Minnesota (0.5) |Washington D.C. | 🟢 |
+| ------------- | ------------- | ------------- | ------------- |
+| fear | 756 | | |
+| anger | 412 | | |
+| sadness | 700 | | |
+| trust | 4,260 | | |
+| joy | 1,226 | | |
+| surprise | 59 | | |
+| anticipation | 369 | | |
+| disgust | 56 | | |
 
 ****
 
