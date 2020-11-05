@@ -86,3 +86,5 @@ o/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/basel
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/verb_disgust_word_viz.png)
 
 # Prepare Baseline Dataset
+
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_washington/img/baseline/0_dataset_sentiment_count.png)
