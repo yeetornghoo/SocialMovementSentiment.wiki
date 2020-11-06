@@ -39,8 +39,10 @@ Following labeled datasets are examined (Please click on the link below to see t
 
 ## Unlabeled / Raw Datasets
 use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are those tweets (Experiment) labeled with mood by using 3 lexicon Libraries to compare the performance
-- [#BlackLivesMetter Minnesota](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-1))
-- [#BlackLivesMetter Washington D.C](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-(Batch-2))
+- [#BlackLivesMetter Minnesota](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-Minnesota)
+- [#BlackLivesMetter Washington D.C](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-WashingtonDC)
+- [#BlackLivesMetter Baltimore](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-Baltimore)
+- [#BlackLivesMetter by David Eantonio](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-David-Eantonio)
 
 ### Unlabeled Combined Baseline Dataset
 [Latest Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/baseline-dataset.csv)
