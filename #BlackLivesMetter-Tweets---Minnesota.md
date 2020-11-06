@@ -1,15 +1,15 @@
 # Dataset Detail
 The tweets were downloaded by using [Python](https://github.com/yeetornghoo/PythonTweetDownload). \
 Dataset Size: 16,874 Records \
-Repository Folder: [dataset/blm_minesota](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota) \
+Repository Folder: [dataset/blm_minnesota](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota) \
 Dataset: 
 - `Tweets from 15 May to 15 July`
-- `Retweet count and favarioute count larger than 20`
+- `Retweet count and favorite count larger than 20`
 - `From Minnesota`
 
 # Dataset Preparation
 ###  I. [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
-- Filtered by only english - [01-post-translate-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minesota/01-post-translate-dataset.csv)
+- Filtered by only English - [01-post-translate-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minesota/01-post-translate-dataset.csv)
 - Cleaned Tweets - [02-post-cleaning-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/02-post-cleaning-dataset.csv) 
 - Fixed Spelling - [03-post-spelling-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/03-post-spelling-dataset.csv) 
 - Tokenized and Lemmatized - [04-post-nlp-dataset.csv](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_minnesota/03-post-nlp-dataset.csv) 
