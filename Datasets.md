@@ -46,16 +46,16 @@ use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are 
 
 ### Unlabeled Combined Baseline Dataset
 [Latest Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/baseline-dataset.csv)
-| Plutchik's | Minnesota (0.5) |Washington D.C. | 🟢 |
-| ------------- | ------------- | ------------- | ------------- |
-| fear | 756 | | |
-| anger | 412 | | |
-| sadness | 700 | | |
-| trust | 4,260 | | |
-| joy | 1,226 | | |
-| surprise | 59 | | |
-| anticipation | 369 | | |
-| disgust | 56 | | |
+| Plutchik's | Minnesota (0.5) |Washington D.C. | David Eantonio | Baltimore | 🟢 |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| fear | 2,438 | 301 | 15,349 | | |
+| anger | 1,266 | 140 | 4,666 | | |
+| sadness | 1,615 | 225 | 2,616 | | |
+| trust | 1,0507 | 1,391 | 4,314 | | |
+| joy | 1,916 | 266 | 2,373 | | |
+| surprise | 2,25 | 33 | 454 | | |
+| anticipation | 1,286 | 146 | 1,351 | | |
+| disgust | 186 | 26 | 219 | | |
 
 ****
 
