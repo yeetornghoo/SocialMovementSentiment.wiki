@@ -47,16 +47,19 @@ use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are 
 
 ### Unlabeled Combined Baseline Dataset
 [Latest Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/baseline-dataset.csv)
-| Plutchik's | Minnesota (0.5) |Washington D.C. | David Eantonio | Baltimore | 🟢 |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| fear | 2,438 | 301 | 15,349 | | |
-| anger | 1,266 | 140 | 4,666 | | |
-| sadness | 1,615 | 225 | 2,616 | | |
-| trust | 1,0507 | 1,391 | 4,314 | | |
-| joy | 1,916 | 266 | 2,373 | | |
-| surprise | 2,25 | 33 | 454 | | |
-| anticipation | 1,286 | 146 | 1,351 | | |
-| disgust | 186 | 26 | 219 | | |
+
+| Pluntchik's | Baltimore | David Eantonio | Minnesota | 🟢 Total |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| fear | 3,891 | 15,768 | 2,438 | 22,097 |
+| anger | 4,746 | 4,638 | 1,266 | 10,650 | 
+| sadness | 3,841 | 2,614 | 1,615 | 8,070 |
+| trust | 10,692 | 3,804 | 10,507 | 25,003 |
+| joy | 13,208 | 2,421 | 1,916 | 17,545 |
+| surprise | 810 | 46 | 225 | 1,081 |
+| anticipation | 5,698 | 1,384 | 1,286 | 8,368 |
+| disgust | 2,853 | 296 | 186 | 3,335 |
+
+
 
 ****
 
