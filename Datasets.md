@@ -59,47 +59,7 @@ use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are 
 | anticipation | 5,698 | 1,384 | 1,286 | 8,368 |
 | disgust | 2,853 | 296 | 186 | 3,335 |
 
-
-
-****
-
-
-#### Other Activities
-- [Data Cleaning](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Data-Cleaning)
-- Experiment on Tweets data above with 3 Lexicon Libraries. [Ref](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Fine-Grained-Sentiment-Classification-By-Lexicon)
-
-
-
-
-## Secondary Dataset
-Secondary dataset download from internet, it can be used to train the model for prediction / classification.
-### Saint Paul
-- [Crime Incident Report](https://information.stpaul.gov/Public-Safety/Crime-Incident-Report-Dataset/gppb-g9cg)
-### Minneapolismn
-- https://opendata.minneapolismn.gov/datasets/police-stop-data/data
-- https://opendata.minneapolismn.gov/datasets/shots-fired/data
-- https://opendata.minneapolismn.gov/datasets/police-incidents-2020
-
-
-***
-
-### NOTE:
-We consider the nine benchmark datasets from Bostan and Klinger (2018)’s Unified Dataset, which vary in terms of their size, domain, quality and taxonomy. In the interest of space, we only discuss three of these datasets here, chosen based on their diversity of domains. In our experiments,
-we observe similar trends for the additional benchmarks
-1. The International Survey on Emotion Antecedents and Reactions (ISEAR) (Scherer and Wallbott, 1994) is a collection of personal reports
-on emotional events, written by 3000 people from different cultural backgrounds. The dataset contains 8k sentences, each labeled with a single emotion. The categories are anger, disgust, fear, guilt, joy, sadness and shame.
-2. EmoInt (Mohammad et al., 2018) is part of the SemEval 2018 benchmark, and it contains crowdsourced annotations for 7k tweets. The labels are intensity annotations for anger, joy, sadness, and fear. We obtain binary annotations for these emotions by using .5 as the cutoff.
-3. Emotion-Stimulus (Ghazi et al., 2015) contains annotations for 2.4k sentences generated based on FrameNet’s emotion-directed frames. Their taxonomy is anger, disgust, fear, joy, sadness, shame and surprise
-
-### Random Dataset To be Verifed
-* https://elephrame.com/
-* https://rmit.figshare.com/articles/dataset/2011_UK_Riots_Tweets/12356069
-* https://fatalencounters.org/
-* https://docs.google.com/spreadsheets/d/1dKmaV_JiWcG8XBoRgP8b4e9Eopkpgt7FL7nyspvzAsE/edit#gid=0
-
-***
-
-# Baseline Dataset
+# Final Baseline Dataset
 Please refer to the image below, this is the strategy for me construct my training dataset / baseline model
 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/raw/master/wiki/page-dataset/baseline-stratergy.png)
@@ -120,3 +80,22 @@ Following dataset will be added to training the model one by one.
 | surprise | 2,168 | | |
 | anticipation | 0 | | |
 | disgust | 2,388 | | |
+
+
+
+
+***
+
+### NOTE:
+We consider the nine benchmark datasets from Bostan and Klinger (2018)’s Unified Dataset, which vary in terms of their size, domain, quality and taxonomy. In the interest of space, we only discuss three of these datasets here, chosen based on their diversity of domains. In our experiments,
+we observe similar trends for the additional benchmarks
+1. The International Survey on Emotion Antecedents and Reactions (ISEAR) (Scherer and Wallbott, 1994) is a collection of personal reports
+on emotional events, written by 3000 people from different cultural backgrounds. The dataset contains 8k sentences, each labeled with a single emotion. The categories are anger, disgust, fear, guilt, joy, sadness and shame.
+2. EmoInt (Mohammad et al., 2018) is part of the SemEval 2018 benchmark, and it contains crowdsourced annotations for 7k tweets. The labels are intensity annotations for anger, joy, sadness, and fear. We obtain binary annotations for these emotions by using .5 as the cutoff.
+3. Emotion-Stimulus (Ghazi et al., 2015) contains annotations for 2.4k sentences generated based on FrameNet’s emotion-directed frames. Their taxonomy is anger, disgust, fear, joy, sadness, shame and surprise
+
+### Random Dataset To be Verifed
+* https://elephrame.com/
+* https://rmit.figshare.com/articles/dataset/2011_UK_Riots_Tweets/12356069
+* https://fatalencounters.org/
+* https://docs.google.com/spreadsheets/d/1dKmaV_JiWcG8XBoRgP8b4e9Eopkpgt7FL7nyspvzAsE/edit#gid=0
