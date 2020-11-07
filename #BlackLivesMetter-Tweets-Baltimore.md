@@ -95,3 +95,15 @@ o/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_baltimore/img/baseli
 # Prepare Baseline Dataset
 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_baltimore/img/baseline/0_dataset_sentiment_count.png)
+
+## Experiment 01
+
+| Methods | Accuracy | F1 | Precision | Recall | CM |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| MultinomialNB with BOW |  0.6872 |  0.5669 |  0.7764 |  0.5235 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_baltimore/img/validation/0_preliminary/bow_multinomialnb_confusion_matrix.png) |
+| SVN with BOW |  0.8211 |  0.7834 |  0.8615 |  0.7418 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_baltimore/img/validation/0_preliminary/bow_svn_confusion_matrix.png) |
+| LinearSVC with BOW |  0.9092 |  0.8977 |  0.9062 |  0.8902 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_baltimore/img/validation/0_preliminary/bow_linearsvc_confusion_matrix.png) |
+| MultinomialNB with TF-IDF |  0.5481 |  0.3507 |  0.7102 |  0.3424 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_baltimore/img/validation/0_preliminary/tf-idf_multinomialnb_confusion_matrix.png) |
+| SVN with TF-IDF |  0.8682 |  0.8423 |  0.8938 |  0.8102 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_baltimore/img/validation/0_preliminary/tf-idf_svn_confusion_matrix.png) |
+| LinearSVC with TF-IDF |  0.9034 |  0.8921 |  0.9097 |  0.8775 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/unlabeled/blm_baltimore/img/validation/0_preliminary/tf-idf_linearsvc_confusion_matrix.png) |
+
