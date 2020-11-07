@@ -59,10 +59,8 @@ use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are 
 | anticipation | 5,698 | 1,384 | 1,286 | 8,368 | 8,500 (0) |
 | disgust | 2,853 | 296 | 186 | 3,335 | 3,358 (0) |
 
-# Final Baseline Dataset
-Please refer to the image below, this is the strategy for me construct my training dataset / baseline model
-
-![](https://github.com/yeetornghoo/SocialMovementSentiment/raw/master/wiki/page-dataset/baseline-stratergy.png)
+# First Baseline Dataset
+Following dataset is the combination of labeled and unlabeled datasets from above. and the following is the process 
 
 | Plutchik's | Labeled Dataset | Unlabeled Dataset | 🟢 Total |
 | ------------- | ------------- | ------------- | ------------- |
@@ -75,6 +73,10 @@ Please refer to the image below, this is the strategy for me construct my traini
 | anticipation | - | 8,500 | 8,500 | 
 | disgust | 1,104 | 3,358 | 4,462 | 
 
+## Experiment 01
+
+| Methods | Accuracy | F1 | Precision | Recall | CM |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 
 
