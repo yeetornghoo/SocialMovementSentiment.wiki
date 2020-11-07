@@ -41,7 +41,7 @@ disgust | - | - | 1,066 | 38 | 1,104 |
 ## Unlabeled / Raw Datasets
 use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are those tweets (Experiment) labeled with mood by using 3 lexicon Libraries to compare the performance
 - [#BlackLivesMetter Minnesota](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-Minnesota)
-- [#BlackLivesMetter Washington D.C](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-WashingtonDC)
+- ~~[#BlackLivesMetter Washington D.C](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-WashingtonDC)~~: 🤦‍♂️ The data quality is not good, exclude for now
 - [#BlackLivesMetter Baltimore](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-Baltimore)
 - [#BlackLivesMetter by David Eantonio](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/%23BlackLivesMetter-Tweets-David-Eantonio)
 
@@ -63,12 +63,6 @@ use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are 
 Please refer to the image below, this is the strategy for me construct my training dataset / baseline model
 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/raw/master/wiki/page-dataset/baseline-stratergy.png)
-
-Following dataset will be added to training the model one by one.
-- [ISEAR (International Survey on Emotion Antecedents and Reactions)](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-ISEAR)
-- [Crowdflower](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-CROWDFLOWER)
-- [SemEval 2018 - Task 1](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SemEval-2018-Task-1)
-- [SemEval 2019 - Task3](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Labeled-Dataset-SemEval-2019-Task-3)
 
 | Plutchik's | Labeled Dataset | Unlabeled Dataset | 🟢 Total |
 | ------------- | ------------- | ------------- | ------------- |
