@@ -59,10 +59,8 @@ use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are 
 | anticipation | 5,698 | 1,384 | 1,286 | 8,368 | 8,500 (0) |
 | disgust | 2,853 | 296 | 186 | 3,335 | 3,358 (0) |
 
-***
-# Baseline
+# Final Dataset
 
-## Baseline Dataset
 | Plutchik's | Labeled Dataset | Unlabeled Dataset | 🟢 Total |
 | ------------- | ------------- | ------------- | ------------- |
 | fear | 3,453 | 4,944 | 8,397 | 
@@ -73,15 +71,6 @@ use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are 
 | surprise | 53 | 1,109 | 1,162 | 
 | anticipation | - | 8,500 | 8,500 | 
 | disgust | 1,104 | 3,358 | 4,462 | 
-
-## Baseline Model
-
-| Date | Version | Methods | Accuracy | F1 | Precision | Recall | CM |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| | | | | | | | |
-| 09 Nov 2020 | [1.1](https://github.com/yeetornghoo/SocialMovementSentiment/tree/1.1) | LinearSVC with BOW |  0.8959 |  0.8939 |  0.9026 |  0.8873 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/master/img/validation/0_preliminary/bow_linearsvc_confusion_matrix.png) |
-
-
 
 
 ***
