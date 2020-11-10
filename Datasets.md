@@ -59,9 +59,10 @@ use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are 
 | anticipation | 5,698 | 1,384 | 1,286 | 8,368 | 8,500 (0) |
 | disgust | 2,853 | 296 | 186 | 3,335 | 3,358 (0) |
 
-# First Baseline Dataset
-Following dataset is the combination of labeled and unlabeled datasets from above. and the following is the process 
+***
+# Baseline
 
+## Baseline Dataset
 | Plutchik's | Labeled Dataset | Unlabeled Dataset | 🟢 Total |
 | ------------- | ------------- | ------------- | ------------- |
 | fear | 3,453 | 4,944 | 8,397 | 
@@ -73,16 +74,13 @@ Following dataset is the combination of labeled and unlabeled datasets from abov
 | anticipation | - | 8,500 | 8,500 | 
 | disgust | 1,104 | 3,358 | 4,462 | 
 
-## Experiment 01
+## Baseline Model
 
-| Methods | Accuracy | F1 | Precision | Recall | CM |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| MultinomialNB with BOW |  0.689 |  0.6355 |  0.757 |  0.6306 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/master/img/validation/0_preliminary/bow_multinomialnb_confusion_matrix.png) |
-| SVN with BOW |  0.7538 |  0.7775 |  0.8059 |  0.7684 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/master/img/validation/0_preliminary/bow_svn_confusion_matrix.png) |
-| LinearSVC with BOW |  0.8959 |  0.8939 |  0.9026 |  0.8873 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/master/img/validation/0_preliminary/bow_linearsvc_confusion_matrix.png) |
-| MultinomialNB with TF-IDF |  0.6575 |  0.5658 |  0.7939 |  0.553 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/master/img/validation/0_preliminary/tf-idf_multinomialnb_confusion_matrix.png) |
-| SVN with TF-IDF |  0.8657 |  0.8785 |  0.8895 |  0.872 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/master/img/validation/0_preliminary/tf-idf_svn_confusion_matrix.png) |
-| LinearSVC with TF-IDF |  0.877 |  0.8726 |  0.8897 |  0.8617 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/master/img/validation/0_preliminary/tf-idf_linearsvc_confusion_matrix.png) |
+| Date | Version | Methods | Accuracy | F1 | Precision | Recall | CM |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| | | | | | | | |
+| 09 Nov 2020 | [1.1](https://github.com/yeetornghoo/SocialMovementSentiment/tree/1.1) | LinearSVC with BOW |  0.8959 |  0.8939 |  0.9026 |  0.8873 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/master/img/validation/0_preliminary/bow_linearsvc_confusion_matrix.png) |
+
 
 
 
