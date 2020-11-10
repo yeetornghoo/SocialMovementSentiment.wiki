@@ -11,3 +11,15 @@ There are many ways to represent words in NLP / Computational Linguistics. Two p
 - **Word Embeddings**: represent a word with a low-dimensional vector (e.g. 100 dimensions). The dimensions are usually latent, and often obtained using the information as in the distributional semantics approach (e.g. LSA, word2vec).
 
 These vectors are usually used to capture some notion of similarity through dot-products or other vectorial operations.
+
+***
+
+## Reference
+- How to use BERT/HuggingFace for Sentiment Analysis
+  - https://www.youtube.com/watch?v=Osj0Z6rwJB4
+  - https://www.youtube.com/watch?v=8N-nM3QW7O0&feature=youtu.be
+
+***
+
+## Notes
+- Type of Transformer: BERT, GPT, XLNET
