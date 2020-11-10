@@ -1,5 +1,5 @@
 # Table of Content
-- [Methodology](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Datasets/_edit#methodology)
+- [Methodology](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Datasets#methodology)
 - [Labeled / Benchmark Datasets](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Datasets/_edit#labeled--benchmark-datasets)
   - Labeled Combined Baseline Dataset
 - [Unlabeled / Raw Datasets](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Datasets/_edit#unlabeled--raw-datasets)
