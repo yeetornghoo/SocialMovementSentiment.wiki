@@ -70,6 +70,7 @@ use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are 
 | disgust | 2,853 | 296 | 186 | 3,335 | 3,358 (0) |
 
 # Baseline Dataset
+The baseline dataset here is the combination of the labeled dataset and the unlabeled dataset (Later labeled by NRC). Filtered by the intensity score to make the class to have balance number of instances
 
 | Plutchik's | Labeled Dataset | Unlabeled Dataset | 🟢 Total |
 | ------------- | ------------- | ------------- | ------------- |
