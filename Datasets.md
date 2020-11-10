@@ -83,6 +83,7 @@ The baseline dataset here is the combination of the labeled dataset and the unla
 | anticipation | - | 8,500 | 8,500 | 
 | disgust | 1,104 | 3,358 | 4,462 | 
 
+⚡ Every changes on the dataset will be verified by Machine Learning model. Refer to [Baseline Machine Learning Model](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Baseline-Model) to understand the performance
 
 ***
 
