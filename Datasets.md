@@ -1,3 +1,13 @@
+# Table of Content
+- [Methodology](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Datasets/_edit#methodology)
+- [Labeled / Benchmark Datasets](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Datasets/_edit#labeled--benchmark-datasets)
+  - Labeled Combined Baseline Dataset
+- [Unlabeled / Raw Datasets](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Datasets/_edit#unlabeled--raw-datasets)
+  - Unlabeled Combined Baseline Dataset
+- [Baseline Dataset](https://github.com/yeetornghoo/SocialMovementSentiment/wiki/Datasets/_edit#baseline-dataset)
+
+***
+
 # Training Datasets
 
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/raw/master/wiki/page-dataset/methodology-dataset.png)
@@ -59,7 +69,7 @@ use `getOldTweets` python, downloaded tweets from twitters. Wiki page below are 
 | anticipation | 5,698 | 1,384 | 1,286 | 8,368 | 8,500 (0) |
 | disgust | 2,853 | 296 | 186 | 3,335 | 3,358 (0) |
 
-# Final Dataset
+# Baseline Dataset
 
 | Plutchik's | Labeled Dataset | Unlabeled Dataset | 🟢 Total |
 | ------------- | ------------- | ------------- | ------------- |
