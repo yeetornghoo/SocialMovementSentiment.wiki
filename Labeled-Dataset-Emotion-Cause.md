@@ -53,13 +53,7 @@ This section will use the ISEAR dataset to test on Machine Leaning algorithm
 
 | Methods | Accuracy | F1 | Precision | Recall | CM |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| MultinomialNB with BOW |  0.8112 |  0.8007 |  0.8967 |  0.752 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/validation/0_preliminary/bow_multinomialnb_confusion_matrix.png) |
-| SVN with BOW |  0.7487 |  0.7669 |  0.8691 |  0.7261 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/validation/0_preliminary/bow_svn_confusion_matrix.png) |
-| LinearSVC with BOW |  0.9269 |  0.9262 |  0.9419 |  0.9138 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/validation/0_preliminary/bow_linearsvc_confusion_matrix.png) |
-| MultinomialNB with TF-IDF |  0.6423 |  0.4617 |  0.7142 |  0.4538 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/validation/0_preliminary/tf-idf_multinomialnb_confusion_matrix.png) |
-| SVN with TF-IDF |  0.7766 |  0.7917 |  0.9058 |  0.7456 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/validation/0_preliminary/tf-idf_svn_confusion_matrix.png) |
-| LinearSVC with TF-IDF |  0.9136 |  0.9105 |  0.9359 |  0.8933 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/validation/0_preliminary/tf-idf_linearsvc_confusion_matrix.png) |
-
-
-
+| MultinomialNB with TF-IDF |  0.5446 |  0.284 |  0.3528 |  0.3461 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/C:/workspace/SocialMovementSentiment/dataset/labeled/emotioncause/img/validation/0_preliminary//img/validation/0_preliminary/tf-idf_multinomialnb_confusion_matrix.png) |
+| SVN with TF-IDF |  0.6217 |  0.4093 |  0.6508 |  0.4336 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/C:/workspace/SocialMovementSentiment/dataset/labeled/emotioncause/img/validation/0_preliminary//img/validation/0_preliminary/tf-idf_svn_confusion_matrix.png) |
+| LinearSVC with TF-IDF |  0.8856 |  0.8554 |  0.9187 |  0.8345 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/C:/workspace/SocialMovementSentiment/dataset/labeled/emotioncause/img/validation/0_preliminary//img/validation/0_preliminary/tf-idf_linearsvc_confusion_matrix.png) |
 
