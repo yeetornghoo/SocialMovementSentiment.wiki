@@ -82,3 +82,16 @@ This section will use the ISEAR dataset to test on Machine Leaning algorithm
 | MultinomialNB with TF-IDF |  0.6987 |  0.6892 |  0.8018 |  0.6691 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/validation/0_preliminary/tf-idf_multinomialnb_confusion_matrix.png) |
 | SVN with TF-IDF |  0.8495 |  0.8481 |  0.8606 |  0.8411 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/validation/0_preliminary/tf-idf_svn_confusion_matrix.png) |
 | LinearSVC with TF-IDF |  0.8872 |  0.8859 |  0.8887 |  0.8839 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/SemEval2018_Task1/img/validation/0_preliminary/tf-idf_linearsvc_confusion_matrix.png) |
+
+***
+
+# Measurement
+Run latest ML model on this dataset to check the classification accuracy
+
+### Model without "Surprise" and "Disgust"
+Overall Accuracy:0.88 \
+[Google Colab](https://colab.research.google.com/drive/1pMFCFenL3ziNawhBPXk2qPx1UlvDnvMV?authuser=1#scrollTo=6wpX70DoCllX)
+
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/wiki/page-dataset/sameval2018-summary.jpg)
+
+### Model with all classes
