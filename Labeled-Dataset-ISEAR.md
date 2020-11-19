@@ -120,8 +120,9 @@ This section will use the ISEAR dataset to test on Machine Leaning algorithm
 Run latest ML model on this dataset to check the classification accuracy
 
 ### Model without "Surprise" and "Disgust"
-Overall Accuracy:0.89
+Overall Accuracy:0.89 \
 [Google Colab](https://colab.research.google.com/drive/1Nw_gcNojRZMmDGuXPB9ZRfXGsVOBfL4l?authuser=1#scrollTo=7I_C2RpBimUB)
+
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/wiki/page-dataset/isear-summary.jpg)
 
 ### Model with all classes
