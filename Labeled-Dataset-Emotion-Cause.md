@@ -67,6 +67,7 @@ This section will use the ISEAR dataset to test on Machine Leaning algorithm
 Run latest ML model on this dataset to check the classification accuracy
 
 ### Model without "Surprise" and "Disgust"
+Overall Accuracy:0.97
 [Google Colab](https://colab.research.google.com/drive/10KgoMmtY7KyupEhpxdLIkBVGfYE1jGQG?authuser=1#scrollTo=8TcsSOKUZDZ6)
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/wiki/page-dataset/emotioncause-summary.jpg)
 
