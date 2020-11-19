@@ -61,3 +61,14 @@ This section will use the ISEAR dataset to test on Machine Leaning algorithm
 | LinearSVC with TF-IDF |  0.8856 |  0.8554 |  0.9187 |  0.8345 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/emotioncause/img/validation/0_preliminary/tf-idf_linearsvc_confusion_matrix.png) |
 
 
+***
+
+# Measurement
+Run latest ML model on this dataset to check the classification accuracy
+
+### Model without "Surprise" and "Disgust"
+[Google Colab](https://colab.research.google.com/drive/10KgoMmtY7KyupEhpxdLIkBVGfYE1jGQG?authuser=1#scrollTo=8TcsSOKUZDZ6)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/wiki/page-dataset/isear-summary.jpg)
+
+### Model with all classes
+
