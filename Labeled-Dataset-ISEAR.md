@@ -114,4 +114,12 @@ This section will use the ISEAR dataset to test on Machine Leaning algorithm
 | SVN with TF-IDF |  0.6582 |  0.6605 |  0.6722 |  0.6584 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/validation/0_preliminary/tf-idf_svn_confusion_matrix.png) |
 | LinearSVC with TF-IDF |  0.6743 |  0.6731 |  0.6735 |  0.6743 | ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/dataset/labeled/ISEAR/img/validation/0_preliminary/tf-idf_linearsvc_confusion_matrix.png) |
 
+***
+
+# Measurement
+Run latest ML model on this dataset to check the classification accuracy
+
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/wiki/page-dataset/isear-summary.jpg)
+![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/wiki/page-dataset/isear-cm.jpg)
+
 
