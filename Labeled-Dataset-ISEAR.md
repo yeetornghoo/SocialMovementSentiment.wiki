@@ -121,6 +121,6 @@ Run latest ML model on this dataset to check the classification accuracy
 
 ### Model without "Surprise" and "Disgust"
 ![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/wiki/page-dataset/isear-summary.jpg)
-![](https://github.com/yeetornghoo/SocialMovementSentiment/blob/master/wiki/page-dataset/isear-cm.jpg)
+
 ### Model with all classes
 
